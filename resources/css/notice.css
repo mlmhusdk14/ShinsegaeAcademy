@@ -1,0 +1,106 @@
+/* 시안 콘텐츠 폭 1600px : 좌우 여백 160px */
+main {
+	padding-bottom:140px;
+}
+.location {
+	@media (min-width:1600px) {
+		padding:0 160px;
+	}
+}
+
+/**************************** .noticeWrap ****************************/
+.noticeWrap {
+	width:100%;
+	min-width:1280px;
+	max-width:1920px;
+	margin:56px auto 0;
+	padding:0 60px;
+	letter-spacing:-0.2px;
+	transition:.5s;
+	@media (min-width:1600px) {
+		padding:0 160px;
+	}
+	table {
+		border-collapse:separate;
+		border-top:2px solid #222;
+		border-bottom:2px solid #222;
+		th,
+		td {
+			padding:0 0 0 16px;
+			text-align:center;
+			&:first-child {
+				padding:0 16px 0 0;
+			}
+			&:nth-child(2) {
+				padding:0;
+				text-align:left;
+			}
+		}
+		thead tr th {
+			height:36px;
+			color:#666;
+			font-size:12px;
+			font-weight:400;
+			line-height:12px;
+			border-bottom:none;
+			background:#F8F7F5;
+		}
+		tbody tr {
+			td {
+				height:64px;
+				color:#222;
+				font-size:16px;
+				font-weight:600;
+				line-height:20px;
+				border-top:none;
+				border-bottom:1px solid #ECECEC;
+			}
+			&:nth-child(even) td {
+				background:none;
+			}
+		}
+		em {
+			display:inline-block;
+			width:60px;
+			height:22px;
+			color:#666;
+			font-size:12px;
+			font-weight:500;
+			line-height:22px;
+			text-align:center;
+			border-radius:4px;
+			background:#ECECEC;
+			&.academy {
+				color:#7A602F;
+				background:#F1E7D4;
+			}
+			&.salon {
+				color:#ECECEC;
+				background:#222;
+			}
+		}
+		a {
+			display:flex;
+			align-items:center;
+			gap:0 4px;
+			color:#222;
+			font-size:16px;
+			font-weight:600;
+			line-height:20px;
+			span {
+				overflow:hidden;
+				text-overflow:ellipsis;
+				white-space:nowrap;
+			}
+			strong {
+				flex:none;
+				color:#F22C2D;
+				font-size:10px;
+				font-weight:700;
+			}
+		}
+	}
+	.paging {
+		gap:0;
+	}
+}

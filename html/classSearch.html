@@ -322,101 +322,114 @@
 						<div class="blind">
 							<input type="text" placeholder="콘텐츠명이나 마스터 이름으로 찾아보세요.">
 							<button type="button" class="searchBtn">검색</button>
-							<button type="button" class="fillterOpenMb on">필터펼치기<strong>9</strong></button>
+							<button type="button" class="fillterOpenMb on">필터 펼치기<strong>9</strong></button>
 							<button type="button" class="fillterCloseMb">접기</button>
 						</div>
 						<div class="searchFixed">
-							<button type="button" class="fillterClose webHidden">필터접기</button>
-							<div class="title">
-								<p><span class="webHidden">필터</span><span class="blind">강좌검색</span></p>
-								<button type="button">초기화</button>
+							<div class="filterScroll">
+								<div class="title">
+									<button type="button" class="fillterClose" aria-label="필터 접기">접기</button>
+									<button type="button" class="reset">초기화</button>
+								</div>
+								<div class="spot fold on">
+									<button type="button" class="foldBtn" aria-expanded="true">학기 · 점포</button>
+									<select id="branch" title="학기 선택">
+										<option>봄</option>
+										<option>여름</option>
+										<option>가을</option>
+										<option>겨울</option>
+									</select>
+									<select title="점포 선택" class="branch">
+										<option>강남점</option>
+										<option>본점</option>
+										<option>타임스퀘어 &amp; ON</option>
+										<option>마산점</option>
+										<option>센텀시티</option>
+										<option>의정부점</option>
+										<option>김해점</option>
+										<option>스타필드 하남점</option>
+										<option>대구신세계</option>
+										<option>대전신세계</option>
+										<option value="online">온라인 줌 아카데미</option>
+									</select>
+								</div>
+								<dl class="fold on">
+									<dt><button type="button" class="foldBtn" aria-expanded="true">요일<strong>999</strong></button></dt>
+									<dd class="box wide">
+										<input id="monday" type="checkbox" />
+										<label for="monday">월</label>
+										<input id="tuesday" type="checkbox" />
+										<label for="tuesday">화</label>
+										<input id="wednesday" type="checkbox" checked />
+										<label for="wednesday">수</label>
+										<input id="thursday" type="checkbox" />
+										<label for="thursday">목</label>
+										<input id="friday" type="checkbox" />
+										<label for="friday">금</label>
+										<input id="saturday" type="checkbox" />
+										<label for="saturday">토</label>
+										<input id="sunday" type="checkbox" />
+										<label for="sunday">일</label>
+									</dd>
+									<dd>
+										<input type="checkbox" class="default" id="day1">
+										<label for="day1">평일만</label>
+										<input type="checkbox" class="default" id="day2">
+										<label for="day2">주말만</label>
+									</dd>
+								</dl>
+								<dl class="fold on">
+									<dt><button type="button" class="foldBtn" aria-expanded="true">시간<strong>999</strong></button></dt>
+									<dd class="box wide time">
+										<input id="time1" type="checkbox" />
+										<label for="time1">오전<br>~12시</label>
+										<input id="time2" type="checkbox" />
+										<label for="time2">오후<br>12~18시</label>
+										<input id="time3" type="checkbox" checked />
+										<label for="time3">저녁<br>(18시 이후)</label>
+									</dd>
+								</dl>
+								<dl class="fold on">
+									<dt><button type="button" class="foldBtn" aria-expanded="true">수강 대상<strong>999</strong></button></dt>
+									<dd class="wide half">
+										<input id="free" type="checkbox" />
+										<label for="free">성인</label>
+										<input id="senior" type="checkbox" />
+										<label for="senior">시니어</label>
+										<input id="man" type="checkbox" />
+										<label for="man">남성</label>
+										<input id="couple" type="checkbox" />
+										<label for="couple">커플</label>
+										<input id="family1" type="checkbox" />
+										<label for="family1">임산부</label>
+										<input id="daddy" type="checkbox" checked />
+										<label for="daddy">위드맘<br>(대디)</label>
+										<input id="kids" type="checkbox" checked />
+										<label for="kids">키즈</label>
+										<input id="family" type="checkbox" />
+										<label for="family">패밀리</label>
+									</dd>
+								</dl>
+								<div class="other fold on">
+									<button type="button" class="foldBtn" aria-expanded="true">신청 조건<strong>999</strong></button>
+									<input type="checkbox" class="switch" id="other1">
+									<label for="other1">신청가능</label>
+									<input type="checkbox" class="switch" id="other2">
+									<label for="other2">동반가능</label>
+									<input type="checkbox" class="switch" id="other3">
+									<label for="other3">무료체험권</label>
+									<input type="checkbox" class="switch" id="other4">
+									<label for="other4">One day only</label>
+								</div>
 							</div>
-							<div class="spot">
-								<label for="branch">학기 · 점포</label>
-								<select id="branch">
-									<option>봄</option>
-									<option>여름</option>
-									<option>가을</option>
-									<option>겨울</option>
-								</select>
-								<select>
-									<option>온라인 줌 아카데미</option>
-								</select>
-							</div>
-							<dl>
-								<dt>요일<strong>999</strong></dt>
-								<dd class="box wide">
-									<input id="monday" type="checkbox" disabled />
-									<label for="monday">월</label>
-									<input id="tuesday" type="checkbox" disabled />
-									<label for="tuesday">화</label>
-									<input id="wednesday" type="checkbox" disabled checked />
-									<label for="wednesday">수</label>
-									<input id="thursday" type="checkbox" disabled />
-									<label for="thursday">목</label>
-									<input id="friday" type="checkbox" disabled />
-									<label for="friday">금</label>
-									<input id="saturday" type="checkbox" disabled />
-									<label for="saturday">토</label>
-									<input id="sunday" type="checkbox" disabled />
-									<label for="sunday">일</label>
-								</dd>
-								<dd>
-									<input type="checkbox" class="default" id="day1" disabled>
-									<label for="day1">평일만</label>
-									<input type="checkbox" class="default" id="day2" disabled>
-									<label for="day2">주말만</label>
-								</dd>
-							</dl>
-							<dl>
-								<dt>시간<strong>999</strong></dt>
-								<dd class="box wide">
-									<input id="time1" type="checkbox" disabled />
-									<label for="time1">오전<br>~12시</label>
-									<input id="time2" type="checkbox" disabled />
-									<label for="time2">오후<br>12~18시</label>
-									<input id="time3" type="checkbox" disabled checked />
-									<label for="time3">저녁<br>(18시 이후)</label>
-								</dd>
-							</dl>
-							<dl>
-								<dt>수강대상<strong>999</strong></dt>
-								<dd class="wide half">
-									<input id="free" type="checkbox" disabled />
-									<label for="free">프리맘</label>
-									<input id="senior" type="checkbox" disabled />
-									<label for="senior">시니어</label>
-									<input id="man" type="checkbox" disabled />
-									<label for="man">남성</label>
-									<input id="couple" type="checkbox" disabled />
-									<label for="couple">커플</label>
-									<input id="family1" type="checkbox" disabled />
-									<label for="family1">임산부</label>
-									<input id="daddy" type="checkbox" disabled checked />
-									<label for="daddy">위드맘<br>(대디)</label>
-									<input id="kids" type="checkbox" disabled checked />
-									<label for="kids">키즈</label>
-									<input id="family" type="checkbox" disabled />
-									<label for="family">패밀리</label>
-								</dd>
-							</dl>
-							<div class="other">
-								<input type="checkbox" class="default" id="other1" disabled>
-								<label for="other1">신청가능</label>
-								<input type="checkbox" class="default" id="other2" disabled>
-								<label for="other2">동반가능</label>
-								<input type="checkbox" class="default" id="other3" disabled>
-								<label for="other3">무료체험권</label>
-								<input type="checkbox" class="default" id="other4" disabled>
-								<label for="other4">One day only</label>
-							</div>
+							<div class="filterBar" aria-hidden="true"><span></span></div>
 							<button type="button" class="searchBtn">필터 적용</button>
 						</div>
 					</fieldset>
 				</div>
 				<div class="list">
 					<fieldset class="webHidden">
-						<button type="button" class="fillterOpen on">필터펼치기<strong>9</strong></button>
+						<button type="button" class="fillterOpen on" aria-label="필터 펼치기">펼치기</button>
 						<input type="text" placeholder="콘텐츠명이나 마스터 이름으로 찾아보세요.">
 						<button type="button" class="searchBtn">검색</button>
 					</fieldset>
@@ -427,7 +440,7 @@
 								<strong>Cooking & Tasting</strong>
 								<dl>
 									<dt>재즈 밴드 라이브 공연 재즈 밴드 라이브 공연 재즈 밴드 라이브 공연 재즈 밴드 라이브 공연 재즈 밴드 라이브 공연 재즈 밴드 라이브 공연</dt>
-									<dd><span>11.12 − 11.19</span><span>10:30 − 12:00</span><span>12회</span><span>김하늘</span></dd>
+									<dd><span>11.12 − 11.19</span><span>목 10:30 − 12:00</span><span>12회</span><span>김하늘</span></dd>
 								</dl>
 								<div class="choice">
 									<strong>87,000원</strong>
@@ -440,7 +453,7 @@
 								<strong>Cooking & Tasting</strong>
 								<dl>
 									<dt>재즈 밴드 라이브 공연</dt>
-									<dd><span>11.12 − 11.19</span><span>10:30 − 12:00</span><span>12회</span><span>김하늘</span></dd>
+									<dd><span>11.12 − 11.19</span><span>목 10:30 − 12:00</span><span>12회</span><span>김하늘</span></dd>
 								</dl>
 								<div class="choice">
 									<strong>87,000원</strong>
@@ -453,7 +466,7 @@
 								<strong>Cooking & Tasting</strong>
 								<dl>
 									<dt>재즈 밴드 라이브 공연</dt>
-									<dd><span>11.12 − 11.19</span><span>10:30 − 12:00</span><span>12회</span><span>김하늘</span></dd>
+									<dd><span>11.12 − 11.19</span><span>목 10:30 − 12:00</span><span>12회</span><span>김하늘</span></dd>
 								</dl>
 								<div class="choice">
 									<strong>87,000원</strong>
@@ -466,7 +479,7 @@
 								<strong>Cooking & Tasting</strong>
 								<dl>
 									<dt>재즈 밴드 라이브 공연</dt>
-									<dd><span>11.12 − 11.19</span><span>10:30 − 12:00</span><span>12회</span><span>김하늘</span></dd>
+									<dd><span>11.12 − 11.19</span><span>목 10:30 − 12:00</span><span>12회</span><span>김하늘</span></dd>
 								</dl>
 								<div class="choice">
 									<strong>87,000원</strong>
@@ -536,7 +549,6 @@
 							</div>
 							<div class="price">
 								<strong>87,000원</strong>
-								<span>정원마감, 대기가능</span>
 							</div>
 							<div class="choice">
 								<a href="#">마감</a>
@@ -597,7 +609,6 @@
 							</div>
 							<div class="price">
 								<strong>87,000원</strong>
-								<span>정원마감, 대기가능</span>
 							</div>
 							<div class="choice">
 								<button>담기</button>
@@ -647,7 +658,7 @@
 					<div class="noData">
 						<dl>
 							<dt>조건에 맞는 콘텐츠가 없습니다</dt>
-							<dd>요일이나 시간 조건을 줄이면<br class="blind"> 더 많은 콘텐츠를 볼 수 있습니다.</dd>
+							<dd>요일이나 시간 조건을 변경해 더 많은 콘텐츠를 만나보세요.</dd>
 						</dl>
 						<button type="button">필터 초기화</button>
 					</div>
@@ -696,7 +707,7 @@
 					<ul>
 						<li>(주)신세계 대표이사 : 박주형</li>
 						<li><adress>주소 : 서울특별시 중구 소공로 63(충무로 1가)</adress></li>
-						<li>개인정보보호책임자 : 이성환 상무</li>
+						<li>개인정보보호책임자 : 이상환 상무</li>
 					</ul>
 					<ul>
 						<li>대표전화 : 1588-1234 (유료)</li>
@@ -717,7 +728,13 @@
 	<script>
 		var widthChk = document.querySelector('.nav').offsetWidth;
 		var tabWidth = document.querySelector('.explore .thumbnail');
-		document.querySelector('.explore .tab').style.width = tabWidth.offsetWidth + 'px';
+		var fitTab = function () {
+			var area = tabWidth.getBoundingClientRect();
+			var tab = document.querySelector('.explore .tab');
+			tab.style.width = area.width + 'px';
+			tab.style.left = area.left + 'px';
+		};
+		fitTab();
 		if (widthChk > 1279){
 			var fillterOpen = document.querySelector('.fillterOpen');
 			var fillterClose = document.querySelector('.fillterClose');
@@ -731,6 +748,97 @@
 				searchWrap.classList.add('on');
 				fillterOpen.classList.remove('on');
 			});
+			// 필터 항목 아코디언
+			document.querySelectorAll('.searchFixed .foldBtn').forEach(function (btn) {
+				var fold = btn.closest('.fold');
+				var motion = null;
+				btn.addEventListener('click', function () {
+					var startHeight = fold.offsetHeight;
+					if (motion) motion.cancel();
+					var isOpen = fold.classList.toggle('on');
+					btn.setAttribute('aria-expanded', isOpen);
+					if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+					// 움직이는 동안 내용을 유지하고 높이만 변경
+					fold.classList.add('moving');
+					var endHeight = isOpen ? fold.offsetHeight : btn.offsetHeight;
+					var current = fold.animate(
+						[{ height: startHeight + 'px' }, { height: endHeight + 'px' }],
+						{ duration: 400, easing: 'ease-in-out' }
+					);
+					motion = current;
+					current.onfinish = function () {
+						fold.classList.remove('moving');
+						motion = null;
+					};
+				});
+			});
+			// 온라인 줌 아카데미 선택 시 : 하단 항목 비활성, 소제목 숫자 미노출
+			var branch = document.querySelector('.spot .branch');
+			var setBranch = function () {
+				var isOnline = branch.value === 'online';
+				document.querySelector('.searchFixed').classList.toggle('online', isOnline);
+				document.querySelectorAll('.searchFixed input[type=checkbox]').forEach(function (input) {
+					input.disabled = isOnline;
+				});
+			};
+			branch.addEventListener('change', setBranch);
+			setBranch();
+			// 필터 높이 : 화면 하단과 페이지네이션 중 가까운 쪽에 맞춤 (필터 적용 버튼 항상 노출)
+			var filterPanel = document.querySelector('.searchFixed');
+			var filterScroll = document.querySelector('.filterScroll');
+			var filterTop = parseFloat(getComputedStyle(filterPanel.parentNode).top);
+			var fitFilter = function () {
+				var area = searchWrap.getBoundingClientRect();
+				var top = Math.max(area.top, filterTop);
+				var bottom = Math.min(area.bottom, window.innerHeight - 20);
+				var minHeight = filterPanel.offsetHeight - filterScroll.offsetHeight + 80;
+				filterPanel.style.maxHeight = Math.max(bottom - top, minHeight) + 'px';
+				drawBar();
+			};
+			// 필터 스크롤바 : 막대 최대 높이 245px
+			var filterBar = document.querySelector('.filterBar');
+			var filterThumb = filterBar.querySelector('span');
+			var drawBar = function () {
+				var view = filterScroll.clientHeight;
+				var range = filterScroll.scrollHeight - view;
+				filterBar.classList.toggle('on', range > 1);
+				if (range <= 1) return;
+				var thumb = Math.min(245, Math.max(30, view * view / filterScroll.scrollHeight));
+				filterBar.style.height = view + 'px';
+				filterThumb.style.height = thumb + 'px';
+				filterThumb.style.transform = 'translateY(' + (filterScroll.scrollTop / range * (view - thumb)) + 'px)';
+			};
+			filterScroll.addEventListener('scroll', drawBar, { passive: true });
+			filterBar.addEventListener('pointerdown', function (e) {
+				e.preventDefault();
+				var thumb = filterThumb.getBoundingClientRect();
+				var isThumb = e.clientY >= thumb.top && e.clientY <= thumb.bottom;
+				var grab = isThumb ? e.clientY - thumb.top : thumb.height / 2;
+				var move = function (ev) {
+					var bar = filterBar.getBoundingClientRect();
+					var ratio = (ev.clientY - bar.top - grab) / (bar.height - filterThumb.offsetHeight);
+					filterScroll.scrollTop = ratio * (filterScroll.scrollHeight - filterScroll.clientHeight);
+				};
+				var end = function () {
+					filterBar.removeEventListener('pointermove', move);
+					filterBar.removeEventListener('pointerup', end);
+					filterBar.removeEventListener('pointercancel', end);
+				};
+				filterBar.setPointerCapture(e.pointerId);
+				filterBar.addEventListener('pointermove', move);
+				filterBar.addEventListener('pointerup', end);
+				filterBar.addEventListener('pointercancel', end);
+				move(e);
+			});
+			var barObserver = new ResizeObserver(drawBar);
+			barObserver.observe(filterScroll);
+			Array.prototype.forEach.call(filterScroll.children, function (item) {
+				barObserver.observe(item);
+			});
+			fitFilter();
+			window.addEventListener('scroll', fitFilter, { passive: true });
+			window.addEventListener('resize', fitFilter);
+			new ResizeObserver(fitFilter).observe(searchWrap);
 			// Swiper
 			var swiper = new Swiper('.thumList', {
 				slidesPerView:'auto',
@@ -738,31 +846,18 @@
 			});
 
 			var tabFixed = document.querySelector('.explore');
-			var searchFixed = document.querySelector('.search');
-			var searchHeight = document.querySelector('.searchWrap .list');
 			window.addEventListener('scroll', function() {
 				var scrollTop = window.scrollY;
-				console.log(scrollTop + ' = ' + searchHeight.offsetHeight + 105);
 				if (scrollTop > 745) {
 					tabFixed.classList.add('on');
 				} else {
 					tabFixed.classList.remove('on');
 				}
-
-				if (scrollTop > 800 && !searchWrap.classList.contains('on')) {
-					searchFixed.classList.add('on');
-					if (searchHeight.offsetHeight > scrollTop + 105) {
-						searchFixed.style.top = (scrollTop - 800) + 'px';
-					}
-				} else {
-					searchFixed.classList.remove('on');
-					searchFixed.style.top = '0px';
-				}
 			});
 
-			window.addEventListener('resize', function() {
-				document.querySelector('.explore .tab').style.width = tabWidth.offsetWidth + 'px';
-			});
+			new ResizeObserver(fitTab).observe(tabWidth);
+			window.addEventListener('resize', fitTab);
+			window.addEventListener('scroll', fitTab, { passive: true });
 		};
 	</script>
 

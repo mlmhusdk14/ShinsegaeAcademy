@@ -1,0 +1,303 @@
+.location {
+	position:fixed;
+	top:16px;
+	left:20px;
+	z-index:11;
+	display:block !important;
+	h2 {
+		font-size:16px;
+		font-weight:600;
+		line-height:23px;
+		letter-spacing:-0.2px;
+	}
+	ul {
+		display:none;
+	}
+}
+
+/**************************** .scheduleWrap ****************************/
+.scheduleWrap {
+	padding:56px 0 64px;
+	letter-spacing:-0.2px;
+	.scheduleSearch {
+		display:flex;
+		flex-wrap:wrap;
+		gap:10px 8px;
+		padding:16px 20px;
+		border:1px solid #EEE5D6;
+		background:#F7F1E6;
+		select {
+			flex:0 0 calc(50% - 4px);
+			min-width:0;
+			height:44px;
+			color:#222;
+			font-size:14px;
+			font-weight:500;
+			&:last-of-type {
+				flex:0 0 calc(100% - 88px);
+			}
+			&::picker-icon {
+				background:url(../images/select_picker24.svg) no-repeat 50% 50%;
+				background-size:20px;
+			}
+		}
+		button {
+			width:80px;
+			height:44px;
+			color:#fff;
+			font-family:inherit;
+			font-size:14px;
+			font-weight:500;
+			letter-spacing:inherit;
+			border-radius:8px;
+			background:#6A4F37;
+		}
+	}
+	.tab {
+		display:flex;
+		margin-top:8px;
+		padding:8px 8px 0;
+		border-bottom:1px solid #E3DAC8;
+		li {
+			flex:1;
+			a {
+				display:block;
+				height:52px;
+				color:#888;
+				font-size:14px;
+				font-weight:400;
+				line-height:52px;
+				text-align:center;
+				border-bottom:2px solid transparent;
+			}
+			&.on {
+				a {
+					color:#222;
+					font-weight:600;
+					border-bottom-color:#A38348;
+				}
+			}
+		}
+	}
+	.table {
+		overflow-x:auto;
+		overflow-y:hidden;
+		overscroll-behavior-x:contain;
+		scrollbar-width:none;
+		margin:16px 0 0 8px;
+		padding-right:8px;
+		border-radius:8px 0 0 8px;
+		&::-webkit-scrollbar {
+			display:none;
+		}
+		table {
+			width:952px;
+			table-layout:fixed;
+			/* 고정 열의 선이 함께 움직이도록 collapse 대신 separate 사용 */
+			border-collapse:separate;
+		}
+		.room {
+			width:100px;
+		}
+		th,
+		tbody tr td,
+		tbody tr:nth-child(even) td {
+			border:solid #EEE6D8;
+			border-width:0 1px 1px 0;
+		}
+		th {
+			color:#222;
+			font-size:12px;
+			font-weight:500;
+			line-height:12px;
+			text-align:center;
+			vertical-align:middle;
+			background:#FFFBF2;
+			/* 강의실 열 고정 */
+			&:first-child {
+				position:sticky;
+				left:0;
+				z-index:2;
+				border-left-width:1px;
+				&:after {
+					content:'';
+					position:absolute;
+					top:0;
+					bottom:-1px;
+					left:100%;
+					width:10px;
+					background:linear-gradient(to right, rgba(164, 134, 79, 0.16), rgba(181, 161, 121, 0.15) 25%, rgba(206, 186, 167, 0.1) 50%, rgba(237, 219, 200, 0.05) 75%, rgba(255, 255, 255, 0));
+					pointer-events:none;
+				}
+			}
+		}
+		thead tr th {
+			position:relative;
+			height:38px;
+			padding:0;
+			color:#222;
+			text-align:center;
+			border-top-width:1px;
+			border-bottom-color:#EEE6D8;
+			background:#FFFBF2;
+			&:before {
+				content:'';
+				position:absolute;
+				top:100%;
+				left:0;
+				right:-1px;
+				height:10px;
+				background:linear-gradient(to bottom, rgba(164, 134, 79, 0.16), rgba(181, 161, 121, 0.15) 25%, rgba(206, 186, 167, 0.1) 50%, rgba(237, 219, 200, 0.05) 75%, rgba(255, 255, 255, 0));
+				pointer-events:none;
+			}
+			&:first-child {
+				z-index:3;
+				border-top-left-radius:8px;
+				&:before {
+					display:none;
+				}
+			}
+			&:last-child {
+				border-top-right-radius:8px;
+			}
+		}
+		tbody {
+			tr td,
+			tr:nth-child(even) td {
+				height:97px;
+				padding:16px;
+				vertical-align:top;
+				background:#fff;
+			}
+			tr:last-child {
+				th {
+					border-bottom-left-radius:8px;
+				}
+				td:last-child {
+					border-bottom-right-radius:8px;
+				}
+			}
+		}
+		ul {
+			display:flex;
+			flex-direction:column;
+			gap:24px 0;
+		}
+		li {
+			color:#222;
+			strong {
+				display:block;
+				color:#F22C2D;
+				font-size:10px;
+				font-weight:400;
+				line-height:10px;
+			}
+			dt {
+				margin-top:6px;
+				font-size:16px;
+				font-weight:600;
+				line-height:23px;
+				word-break:keep-all;
+			}
+			dd {
+				display:flex;
+				flex-wrap:wrap;
+				gap:0 16px;
+				margin-top:8px;
+				span {
+					position:relative;
+					color:#666;
+					font-size:12px;
+					font-weight:400;
+					line-height:17px;
+					white-space:nowrap;
+					&:before {
+						content:'';
+						position:absolute;
+						top:3px;
+						left:-8px;
+						width:1px;
+						height:12px;
+						background:#ECECEC;
+					}
+					&:first-of-type {
+						&:before {
+							display:none;
+						}
+					}
+				}
+			}
+		}
+	}
+	.swiperBtn {
+		display:flex;
+		justify-content:center;
+		align-items:center;
+		gap:0 16px;
+		margin-top:24px;
+		&.off {
+			display:none;
+		}
+		.swiper-pagination {
+			overflow:hidden;
+			width:64px;
+			height:2px;
+			border-radius:2px;
+			background:#E3DAC8;
+			span {
+				display:block;
+				width:28px;
+				height:2px;
+				border-radius:2px;
+				background:#6A4F37;
+			}
+		}
+		button {
+			position:relative;
+			width:14px;
+			height:14px;
+			text-indent:-9999em;
+			background:#666;
+			&:disabled {
+				background:#BDBDBD;
+				cursor:auto;
+			}
+			&.swiperPrev {
+				mask:url(../images/mobile_arrow_left14.svg) no-repeat 50% 50%;
+			}
+			&.swiperNext {
+				mask:url(../images/mobile_arrow_right14.svg) no-repeat 50% 50%;
+			}
+		}
+	}
+	.noSearch {
+		display:none;
+		flex-direction:column;
+		justify-content:center;
+		align-items:center;
+		gap:16px;
+		height:150px;
+		margin-top:8px;
+		color:#999;
+		font-size:12px;
+		font-weight:400;
+		line-height:17px;
+		&:before {
+			content:'';
+			width:60px;
+			height:60px;
+			background:url(../images/icon_no_search80g.svg) no-repeat 50% 50%;
+			background-size:60px;
+		}
+	}
+	/* 콘텐츠 일정이 없을 때 : .scheduleWrap에 empty 클래스 추가 */
+	&.empty {
+		.noSearch {
+			display:flex;
+		}
+		.table,
+		.swiperBtn {
+			display:none;
+		}
+	}
+}
