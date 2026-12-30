@@ -421,13 +421,13 @@
 					</div>
 				</div>
 			</section>
-			<div class="floting off">
-				<div>
-					<a href="#">수강신청 하기</a>
-					<a href="#">카탈로그 보기</a>
+			<div class="floting off" data-floating-menu>
+				<div id="floatingLinks">
+					<a data-brand="onlyShinsegae" aria-disabled="true"><img src="../resources/images/icon_float_only.png" alt="Only Shinsegae" /></a>
+					<a data-brand="longBlack" aria-disabled="true"><img src="../resources/images/icon_float_longblack.png" alt="LongBlack" /></a>
 				</div>
-				<button type="button" class="close">닫기</button>
-				<button type="button" class="top">위로</button>
+				<button type="button" class="close" aria-expanded="false" aria-controls="floatingLinks">플로팅 메뉴 열기</button>
+				<button type="button" class="top">맨 위로</button>
 			</div>
 		</main>
 
@@ -492,6 +492,7 @@
 	</div>
 	
 	<script src="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.js"></script>
+	<script src="../resources/js/floatingMenu.js"></script>
 	<script src="../resources/js/common.js"></script>
 	<script>
 		// Swiper

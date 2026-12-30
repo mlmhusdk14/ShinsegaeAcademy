@@ -108,8 +108,8 @@ searchBox.addEventListener('blur', function() {
 
 
 //플로팅 메뉴
-var flotingBtn = document.querySelector('.floting .close');
-flotingBtn.addEventListener('click', function(e){
+var flotingBtn = document.querySelector('.floting:not([data-floating-menu]) .close');
+if (flotingBtn) flotingBtn.addEventListener('click', function(e){
 	e.preventDefault();
 	document.querySelector('.floting').classList.toggle('off');
 });
