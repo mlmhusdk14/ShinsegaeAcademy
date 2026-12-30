@@ -13,10 +13,14 @@
 	<link rel="stylesheet" href="../resources/css/myPagSecurity_mobile.css" />
 
 	<title>신세계 아카데미</title>
+	<link rel="stylesheet" href="../resources/css/myPageHistoryPopups.css" />
+	<link rel="stylesheet" href="../resources/css/mobileExperience.css" />
+
+	<link rel="stylesheet" href="../resources/css/mobileTypography.css" />
 </head>
 
-<body>
-	<div id="wrap">
+<body class="mobileExperience">
+	<div id="wrap" class="mobileExperience mobileCheckout" data-mobile-page="myPagSecurity">
 		<header>
 			<div>
 				<div class="nav">
@@ -233,7 +237,7 @@
 							</dd>
 						</dl>
 					</div>
-					<div class="learning"> 
+					<div class="learning">
 						<div class="state">
 							<dl>
 								<dt>신청 내역</dt>
@@ -304,7 +308,7 @@
 						</div>
 					</nav>
 					<div class="infoContent">
-						<a href="#" class="blind">로그인 보안설정</a>
+						<a href="myPage_mobile.html" class="mobileBack" data-mobile-back>로그인 보안설정</a>
 						<div class="security">
 							<div>
 								<div>
@@ -375,6 +379,10 @@
 	<script src="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.js"></script>
 	<script src="../resources/js/common_mobile.js"></script>
 	<script src="../resources/js/myPage.js"></script>
+
+	<script src="../resources/js/pcCheckout.js"></script>
+	<script src="../resources/js/mobileExperience.js"></script>
+	<script src="../resources/js/myPageHistory.js"></script>
 
 	<script src="../resources/js/mobileFloating.js"></script>
 

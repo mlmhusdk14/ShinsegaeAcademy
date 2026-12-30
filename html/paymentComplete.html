@@ -11,12 +11,14 @@
 
 	<link rel="stylesheet" href="../resources/css/common.css" />
 	<link rel="stylesheet" href="../resources/css/paymentComplete.css" />
+	<link rel="stylesheet" href="../resources/css/pcCheckout.css" />
+	<link rel="stylesheet" href="../resources/css/myPageHistoryPopups.css" />
 
 	<title>신세계 아카데미</title>
 </head>
 
 <body>
-	<div id="wrap">
+	<div id="wrap" class="pcCheckout checkoutDone">
 		<header>
 			<div>
 				<div class="nav">
@@ -211,103 +213,68 @@
 			</div>
 			<div class="paymentCheck">
 				<ul class="flow">
-					<li class="complete"><span>1</span>신청정보 확인</li>
-					<li class="complete"><span>2</span>결제 정보 입력</li>
-					<li class="complete"><span>3</span>신청완료</li>
+				<li class="complete"><span>1</span>신청 정보 확인</li>
+				<li class="complete"><span>2</span>결제 정보 입력</li>
+				<li class="complete"><span>3</span>신청 완료</li>
 				</ul>
-				<div>
-					<dl class="endTitle">
-						<dt>신청이 완료되었습니다.</dt>
-						<dd>신청하신 콘텐츠에 대한 상세 내역은 <br class="blind">‘마이페이지’에서 확인하실 수 있습니다.</dd>
-					</dl>
-					<div class="list">
-						<div class="listTitle">
-							<h4>본점<span>겨울<em>99</em></span></h4>
-						</div>
-						<ul>
-							<li>
-								<div class="subject">
-									<span><em>아카데미</em></span>
-									<dl>
-										<dt>내 몸과 가까워지는 클래식 매트 필라테스</dt>
-										<dd><span>12.02 − 01.20</span><span>수 10:32 − 02:00</span><span>8회</span><span>박지윤</span></dd>
-									</dl>
-								</div>
-								<div class="price">
-									<strong>45,000원</strong>
-									<span>참가비</span>
-								</div>
-							</li>
-							<li>
-								<div class="subject">
-									<span><em>아카데미</em></span>
-									<dl>
-										<dt>내 몸과 가까워지는 클래식 매트 필라테스</dt>
-										<dd><span>12.02 − 01.20</span><span>수 10:32 − 02:00</span><span>8회</span><span>박지윤</span></dd>
-									</dl>
-									<div>
-										<strong>참여하는 분</strong>
-										<div>
-											<span>본인</span>
-											<strong>이세계</strong>
-											<span>자녀</span>
-											<strong>2인</strong>
-										</div>
-									</div>
-								</div>
-								<div class="price">
-									<strong>45,000원</strong>
-									<span>수강료 300,000원+준비물 987,000원</span>
-								</div>
-							</li>
-							<li>
-								<div class="subject">
-									<span><em>아카데미</em></span>
-									<dl>
-										<dt>내 몸과 가까워지는 클래식 매트 필라테스</dt>
-										<dd><span>12.02 − 01.20</span><span>수 10:32 − 02:00</span><span>8회</span><span>박지윤</span></dd>
-									</dl>
-									<div>
-										<strong>참여하는 분</strong>
-										<div>
-											<span>본인</span>
-											<strong>이세계</strong>
-											<span>자녀</span>
-											<strong>홍마음(7세), 홍자녀(5세)</strong>
-										</div>
-									</div>
-								</div>
-								<div class="price">
-									<strong>45,000원</strong>
-									<span>수강료 300,000원+준비물 987,000원</span>
-								</div>
-							</li>
-							<li class="salon">
-								<div class="subject">
-									<span><em>살롱</em></span>
-									<dl>
-										<dt>내 몸과 가까워지는 클래식 매트 필라테스</dt>
-										<dd><span>12.02 − 01.20</span><span>수 10:32 − 02:00</span><span>8회</span><span>박지윤</span></dd>
-									</dl>
-								</div>
-								<div class="price">
-									<strong>45,000원</strong>
-									<span>참가비</span>
-								</div>
-							</li>
-						</ul>
-						<div class="total">
-							<span>SSGPAY</span>
-							<strong>결제금액</strong>
-							<strong>999,999원</strong>
-						</div>
-						<div class="btnWrap">
-							<button type="button">홈으로</button>
-							<button type="button" class="active">마이페이지</button>
-						</div>
-					</div>
+				<div class="checkoutCompleteBody">
+				<dl class="endTitle">
+				<dt>신청이 완료되었습니다.</dt>
+				<dd>신청하신 콘텐츠에 대한 상세 내역은 ‘마이페이지’에서 확인하실 수 있습니다.</dd>
+				</dl>
+				<div class="checkoutListTitle">
+				<h4>본점<span>겨울<em>3</em></span>
+				</h4>
 				</div>
-			</div>
+				<ul class="checkoutCourses">
+				<li class="academy">
+				<div class="checkoutCourseInfo">
+				<div class="checkoutBadges"><em>아카데미</em>
+				</div>
+				<h5>내 몸과 가까워지는 클래식 매트 필라테스</h5>
+				<div class="checkoutMeta"><span>12.02 − 01.20</span><span>수 10:30 − 12:00</span><span>8회</span><span>박지윤</span>
+				</div>
+				</div>
+				<div class="checkoutCoursePrice"><strong>87,000원</strong><span>참가비</span>
+				</div>
+				</li>
+				<li class="academy">
+				<div class="checkoutCourseInfo">
+				<div class="checkoutBadges"><em>아카데미</em>
+				</div>
+				<h5>프라이빗 와인 살롱 : 부르고뉴의 겨울</h5>
+				<div class="checkoutMeta"><span>12.02 − 01.20</span><span>수 10:30 − 12:00</span><span>8회</span><span>박지윤</span>
+				</div>
+				<div class="checkoutParticipants"><span>참여하는 분</span>
+				<div><span>본인</span><strong>이세계</strong><i aria-hidden="true"></i><span>동반</span><strong>2인</strong>
+				</div>
+				</div>
+				</div>
+				<div class="checkoutCoursePrice"><strong>87,000원</strong><span>참가비 300,000원 + 준비물 987,000원</span>
+				</div>
+				</li>
+				<li class="academy">
+				<div class="checkoutCourseInfo">
+				<div class="checkoutBadges"><em>아카데미</em>
+				</div>
+				<h5>아이와 함께 굽는 크리스마스 쿠키</h5>
+				<div class="checkoutMeta"><span>12.02 − 01.20</span><span>수 10:30 − 12:00</span><span>8회</span><span>박지윤</span>
+				</div>
+				<div class="checkoutParticipants"><span>참여하는 분</span>
+				<div><span>본인</span><strong>이세계</strong><i aria-hidden="true"></i><span>자녀</span><strong>홍마음(7세), 홍자녀(5세)</strong>
+				</div>
+				</div>
+				</div>
+				<div class="checkoutCoursePrice"><strong>87,000원</strong><span>참가비 300,000원 + 준비물 987,000원</span>
+				</div>
+				</li>
+				</ul>
+				<div class="checkoutPaid"><span>SSGPAY</span><strong>결제금액 90,000원</strong>
+				</div>
+				<div class="checkoutEndActions"><button type="button" data-go="index.html">홈으로</button><button type="button" class="active" data-go="myPage.html">마이페이지</button>
+				</div>
+				</div>
+				</div>
 			<div class="floting off" data-floating-menu>
 				<div id="floatingLinks">
 					<a data-brand="onlyShinsegae" aria-disabled="true"><img src="../resources/images/icon_float_only.png" alt="Only Shinsegae" /></a>
@@ -359,6 +326,8 @@
 	<script src="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.js"></script>
 	<script src="../resources/js/floatingMenu.js"></script>
 	<script src="../resources/js/common.js"></script>
+	<script src="../resources/js/pcCheckout.js"></script>
+	<script src="../resources/js/myPageHistory.js"></script>
 
 </body>
 

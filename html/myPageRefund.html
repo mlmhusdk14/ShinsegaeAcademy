@@ -11,12 +11,13 @@
 
 	<link rel="stylesheet" href="../resources/css/common.css" />
 	<link rel="stylesheet" href="../resources/css/myPageRefund.css" />
+	<link rel="stylesheet" href="../resources/css/myPageHistoryPopups.css" />
 
 	<title>신세계 아카데미</title>
 </head>
 
 <body>
-	<div id="wrap">
+	<div id="wrap" class="refundPage">
 		<header>
 			<div>
 				<div class="nav">
@@ -304,309 +305,324 @@
 						</div>
 					</nav>
 					<div class="infoContent">
-						<a href="#" class="blind">취소 · 환불 요청</a>
-						<div>
-							<div class="list">
+						<div class="refundLayout">
+							<div class="list" id="refundCourseList">
 								<div class="listTitle">
-									<h4>본점<span>겨울<em>99</em></span></h4>
+									<h4>본점<span>겨울<em>3</em></span></h4>
+									<a href="myPagePayment.html" class="backToPayment">결제내역으로 돌아가기</a>
 								</div>
-								<ul>
-									<li>
-										<div class="subject">
-											<p>2026.11.03 결제</p>
-											<span><em>아카데미</em></span>
-											<dl>
-												<dt>내 몸과 가까워지는 클래식 매트 필라테스</dt>
-												<dd><span>12.02 − 01.20</span><span>수 10:30 - 12:00</span><span>8회</span><span>박지윤</span></dd>
-											</dl>
-										</div>
-										<div class="price">
-											<dl class="total">
-												<dt>재결제금액</dt>
-												<dd>999,999원</dd>
-											</dl>
-											<dl class="refund">
-												<dt>환불금액</dt>
-												<dd>999,999원</dd>
-											</dl>
-											<dl>
-												<dt>참가비</dt>
-												<dd>999,999원</dd>
-											</dl>
-											<dl>
-												<dt>최초 결제금액</dt>
-												<dd>999,999원</dd>
-											</dl>
-										</div>
-									</li>
-									<li class="salon">
-										<div class="subject">
-											<p>2026.11.03 결제</p>
-											<span><em class="salon">살롱</em></span>
-											<dl>
-												<dt>내 몸과 가까워지는 클래식 매트 필라테스</dt>
-												<dd><span>12.02 − 01.20</span><span>수 10:30 - 12:00</span><span>8회</span><span>박지윤</span></dd>
-											</dl>
-											<div>
-												<strong>참여하는 분</strong>
-												<div>
-													<span>본인</span>
-													<strong>이세계</strong>
-													<span>자녀</span>
-													<strong>2인</strong>
+								<ul class="refundCourses">
+										<li class="academy">
+											<div class="courseInfo">
+												<div class="courseHeader">
+													<p class="paymentDate">2026.11.03 결제</p>
+													<div class="courseBadges"><em>아카데미</em></div>
+													<h5>내 몸과 가까워지는 클래식 매트 필라테스</h5>
+													<div class="courseMeta"><span>12.02 − 01.20</span><span>수 10:30 − 12:00</span><span>8회</span><span>박지윤</span></div>
 												</div>
 											</div>
-										</div>
-										<div class="price">
-											<dl class="total">
-												<dt>재결제금액</dt>
-												<dd>999,999원</dd>
-											</dl>
-											<dl class="refund">
-												<dt>환불금액</dt>
-												<dd>999,999원</dd>
-											</dl>
-											<dl>
-												<dt>참가비</dt>
-												<dd>999,999원</dd>
-											</dl>
-											<dl>
-												<dt>최초 결제금액</dt>
-												<dd>999,999원</dd>
-											</dl>
-										</div>
-									</li>
-									<li class="salon">
-										<div class="subject">
-											<p>2026.11.03 결제</p>
-											<span><em class="salon">살롱</em><em class="online">Online</em></span>
-											<dl>
-												<dt>내 몸과 가까워지는 클래식 매트 필라테스</dt>
-												<dd><span>12.02 − 01.20</span><span>수 10:30 - 12:00</span><span>8회</span><span>박지윤</span></dd>
-											</dl>
-											<div>
-												<strong>참여하는 분</strong>
-												<div>
-													<span>본인</span>
-													<strong>이세계</strong>
-													<span>자녀</span>
-													<div>
-														<strong>홍마음(7세)</strong>
-														<strong>홍자녀(5세)</strong>
-														<strong>홍자녀(5세)</strong>
-														<strong>홍자녀(5세)</strong>
-														<strong>홍자녀(5세)</strong>
-													</div>
+											<div class="price">
+												<dl class="total"><dt>재결제금액</dt><dd>144,000원</dd></dl>
+												<dl class="refund"><dt>환불금액</dt><dd>96,000원</dd></dl>
+												<dl><dt>참가비</dt><dd>240,000원</dd></dl>
+												<dl><dt>최초 결제금액</dt><dd>300,000원</dd></dl>
+											</div>
+										</li>
+										<li class="salon withParticipants">
+											<div class="courseInfo">
+												<div class="courseHeader">
+													<p class="paymentDate">2026.11.03 결제</p>
+													<div class="courseBadges"><em>살롱</em></div>
+													<h5>살롱 드 아트: 컬렉터와 함께 보는 동시대 회화</h5>
+													<div class="courseMeta"><span>12.02 − 01.20</span><span>수 10:30 − 12:00</span><span>8회</span><span>박지윤</span></div>
+												</div>
+												<div class="courseParticipants">
+													<span>참여하는 분</span>
+													<div class="participantGroup"><span>본인</span><strong>이세계</strong><span class="participantPlus" aria-hidden="true"></span><span>동반</span><strong>2인</strong></div>
 												</div>
 											</div>
-										</div>
-										<div class="price">
-											<dl class="total">
-												<dt>재결제금액</dt>
-												<dd>999,999원</dd>
-											</dl>
-											<dl class="refund">
-												<dt>환불금액</dt>
-												<dd>999,999원</dd>
-											</dl>
-											<dl>
-												<dt>참가비</dt>
-												<dd>999,999원</dd>
-											</dl>
-											<dl>
-												<dt>최초 결제금액</dt>
-												<dd>999,999원</dd>
-											</dl>
-										</div>
-									</li>
+											<div class="price">
+												<dl class="total"><dt>재결제금액</dt><dd>0원</dd></dl>
+												<dl class="refund"><dt>환불금액</dt><dd>150,000원</dd></dl>
+												<dl><dt>참가비</dt><dd>150,000원</dd></dl>
+												<dl><dt>최초 결제금액</dt><dd>150,000원</dd></dl>
+											</div>
+										</li>
+										<li class="salon withParticipants">
+											<div class="courseInfo">
+												<div class="courseHeader">
+													<p class="paymentDate">2026.11.03 결제</p>
+													<div class="courseBadges"><em>살롱</em><em class="online">Online</em></div>
+													<h5>살롱 드 아트: 컬렉터와 함께 보는 동시대 회화</h5>
+													<div class="courseMeta"><span class="onlineCode">abcde(******)</span><span>12.02 − 01.20</span><span>수 10:30 − 12:00</span><span>1회</span><span>박지윤</span></div>
+												</div>
+												<div class="courseParticipants">
+													<span>참여하는 분</span>
+													<div class="participantGroup"><span>본인</span><strong>이세계</strong><span class="participantPlus" aria-hidden="true"></span><span>동반</span><strong>2인</strong></div>
+												</div>
+											</div>
+											<div class="price">
+												<dl class="total"><dt>재결제금액</dt><dd>0원</dd></dl>
+												<dl class="refund"><dt>환불금액</dt><dd>150,000원</dd></dl>
+												<dl><dt>참가비</dt><dd>150,000원</dd></dl>
+												<dl><dt>최초 결제금액</dt><dd>150,000원</dd></dl>
+											</div>
+										</li>
 								</ul>
-								<div class="method">
-									<div class="title">
-										<h4>결제수단 · 할인선택</h4>
-										<input type="checkbox" class="default" id="pmt">
-										<label for="pmt">결제수단 저장</label>
+								<section class="method" id="refundPayment" aria-label="결제수단 및 포인트 입력">
+									<div class="paymentHeading">
+										<h4>
+											결제수단 · 할인선택
+										</h4>
+										<label>
+											<input type="checkbox" class="default" id="refundSaveMethod">
+											결제수단 저장
+										</label>
 									</div>
-									<div class="methodSelect">
-										<div class="cardSelect">
+									<div class="paymentChoices">
+										<label class="paymentChoice">
+											<input type="radio" class="paymentRadio" name="refundMethod" value="ssg" checked>
+											<span>
+												<img src="../resources/images/img_ssgpay.svg" alt="SSGPAY">
+												<small>
+													휴대 전화로 간편하게 결제
+												</small>
+											</span>
+										</label>
+										<label class="paymentChoice">
+											<input type="radio" class="paymentRadio" name="refundMethod" value="card">
+											<span>
+												<strong class="creditCardTitle">
+													일반 신용 카드
+												</strong>
+												<small>
+													카드 선택 후 결제
+												</small>
+											</span>
+										</label>
+									</div>
+									<div class="paymentDetails" data-payment-panel="ssg">
+										<div class="paymentField phoneField">
+											<label for="refundPhonePrefix">
+												수신 휴대전화번호
+											</label>
 											<div>
-												<input type="radio" class="default" id="ssg" name="cardSelect" checked="">
-												<label for="ssg">
-													<dl>
-														<dt><img src="../resources/images/img_ssgpay.svg" alt="에스에스지페이"></dt>
-														<dd>휴대 전화로 간편하게 결제</dd>
-													</dl>
-												</label>
-											</div>
-											<div>
-												<input type="radio" class="default" id="general" name="cardSelect">
-												<label for="general">
-													<dl>
-														<dt>일반 신용 카드</dt>
-														<dd>카드 선택 후 결제</dd>
-													</dl>
-												</label>
+												<div class="inputRow">
+													<select id="refundPhonePrefix" aria-label="수신 휴대전화 국번" required>
+														<option value="">
+															선택
+														</option>
+														<option>
+															010
+														</option>
+														<option>
+															011
+														</option>
+														<option>
+															016
+														</option>
+														<option>
+															017
+														</option>
+														<option>
+															018
+														</option>
+														<option>
+															019
+														</option>
+													</select>
+													<input type="text" inputmode="numeric" maxlength="4" id="refundPhoneMiddle" aria-label="수신 휴대전화 중간번호" placeholder="전화번호 입력" required>
+													<input type="text" inputmode="numeric" maxlength="4" id="refundPhoneLast" aria-label="수신 휴대전화 끝번호" placeholder="전화번호 입력" required>
+													<button type="button" id="refundSendRequest" disabled>
+														결제요청 전송
+													</button>
+												</div>
+												<p class="fieldHint" id="refundPhoneHint" role="status">
+													입력하신 전화번호로 결제 요청이 전송됩니다.
+												</p>
 											</div>
 										</div>
-										<dl class="sns">
-											<dt>수신 휴대전화번호</dt>
-											<dd>
-												<select title="전화번호 국번 선택">
-													<option>010</option>
+										<div class="receiptSection">
+											<label>
+												<input type="checkbox" class="default" id="refundCashReceipt">
+												현금영수증 발급신청
+											</label>
+											<div class="receiptFields inputRow" id="refundReceiptFields" hidden>
+												<select id="refundReceiptType" aria-label="현금영수증 발급 유형">
+													<option value="personal">
+														개인 소득 공제
+													</option>
+													<option value="business">
+														사업자 증빙 지출
+													</option>
+													<option value="receiptCard">
+														현금영수증 카드
+													</option>
+													<option value="mobileCard">
+														모바일 카드
+													</option>
 												</select>
-												<input type="text" placeholder="번호입력" title="번호입력">
-												<input type="text" placeholder="번호입력" title="번호입력">
-												<button type="button">결제요청 전송</button>
-											</dd>
-											<dd>입력하신 전화번호로 결제 요청이 전송됩니다.</dd>
-										</dl>
-										<p>50,000원 이상 결제 시 할부 선택이 가능합니다.</p>
-										<dl class="card">
-											<dt>카드 및 할부 개월</dt>
-											<dd>
-												<select title="신용카드 선택" class="wide">
-													<option>신용카드를 선택</option>
-													<option>삼성카드</option>
-													<option>현대카드</option>
-													<option>롯데카드</option>
-												</select>
-												<select title="할부 개월 선택">
-													<option>할부 개월</option>
-													<option>3</option>
-													<option>6</option>
-													<option>12</option>
-												</select>
-											</dd>
-										</dl>
-										<div class="cashSelect">
-											<input type="checkbox" class="default" id="cash">
-											<label for="cash">현금영수증 발급신청</label>
-											<div>
-												<select title="현금영수증 발급 선택">
-													<option>개인 소득 공제</option>
-													<option>사업자 증빙 지출</option>
-													<option>현금영수증 카드</option>
-													<option>모바일 카드</option>
-												</select>
-												<select title="전화번호 국번 선택">
-													<option>010</option>
-													<option>011</option>
-													<option>019</option>
-												</select>
-												<input type="text" placeholder="번호입력" title="번호입력">
-												<input type="text" placeholder="번호입력" title="번호입력">
+												<div class="receiptNumbers inputRow" data-receipt-type="personal">
+													<select aria-label="현금영수증 전화번호 국번" required>
+														<option>
+															010
+														</option>
+														<option>
+															011
+														</option>
+														<option>
+															019
+														</option>
+													</select>
+													<input type="text" inputmode="numeric" maxlength="4" aria-label="현금영수증 전화번호 중간번호" placeholder="전화번호 입력" required>
+													<input type="text" inputmode="numeric" maxlength="4" aria-label="현금영수증 전화번호 끝번호" placeholder="전화번호 입력" required>
+												</div>
+												<div class="receiptNumbers inputRow" data-receipt-type="business" hidden>
+													<input type="text" inputmode="numeric" maxlength="3" aria-label="사업자등록번호 앞자리" placeholder="번호 입력" required>
+													<input type="text" inputmode="numeric" maxlength="2" aria-label="사업자등록번호 중간자리" placeholder="번호 입력" required>
+													<input type="text" inputmode="numeric" maxlength="5" aria-label="사업자등록번호 끝자리" placeholder="번호 입력" required>
+												</div>
+												<div class="receiptNumbers inputRow" data-receipt-type="receiptCard" hidden>
+													<input type="text" inputmode="numeric" maxlength="4" aria-label="현금영수증 카드 번호 1번째 자리" placeholder="번호 입력" required>
+													<input type="text" inputmode="numeric" maxlength="4" aria-label="현금영수증 카드 번호 2번째 자리" placeholder="번호 입력" required>
+													<input type="text" inputmode="numeric" maxlength="4" aria-label="현금영수증 카드 번호 3번째 자리" placeholder="번호 입력" required>
+													<input type="text" inputmode="numeric" maxlength="4" aria-label="현금영수증 카드 번호 4번째 자리" placeholder="번호 입력" required>
+												</div>
+												<div class="receiptNumbers inputRow" data-receipt-type="mobileCard" hidden>
+													<input type="text" inputmode="numeric" maxlength="4" aria-label="모바일 카드 번호 1번째 자리" placeholder="번호 입력" required>
+													<input type="text" inputmode="numeric" maxlength="4" aria-label="모바일 카드 번호 2번째 자리" placeholder="번호 입력" required>
+													<input type="text" inputmode="numeric" maxlength="4" aria-label="모바일 카드 번호 3번째 자리" placeholder="번호 입력" required>
+													<input type="text" inputmode="numeric" maxlength="4" aria-label="모바일 카드 번호 4번째 자리" placeholder="번호 입력" required>
+												</div>
 											</div>
-											<div>
-												<select title="현금영수증 발급 선택">
-													<option>개인 소득 공제</option>
-													<option>사업자 증빙 지출</option>
-													<option>현금영수증 카드</option>
-													<option>모바일 카드</option>
-												</select>
-												<input type="text" placeholder="번호입력" title="번호입력">
-												<input type="text" placeholder="번호입력" title="번호입력">
-												<input type="text" placeholder="번호입력" title="번호입력">
-											</div>
-											<div class="fore">
-												<select title="현금영수증 발급 선택">
-													<option>개인 소득 공제</option>
-													<option>사업자 증빙 지출</option>
-													<option>현금영수증 카드</option>
-													<option>모바일 카드</option>
-												</select>
-												<input type="text" placeholder="번호입력" title="번호입력">
-												<input type="text" placeholder="번호입력" title="번호입력">
-												<input type="text" placeholder="번호입력" title="번호입력">
-												<input type="text" placeholder="번호입력" title="번호입력">
-											</div>
-											<div class="fore">
-												<select title="현금영수증 발급 선택">
-													<option>개인 소득 공제</option>
-													<option>사업자 증빙 지출</option>
-													<option>현금영수증 카드</option>
-													<option>모바일 카드</option>
-												</select>
-												<input type="text" placeholder="번호입력" title="번호입력">
-												<input type="text" placeholder="번호입력" title="번호입력">
-												<input type="text" placeholder="번호입력" title="번호입력">
-												<input type="text" placeholder="번호입력" title="번호입력">
-											</div>
-										</div>
-										<div class="pointCheck">
-											<h4>신세계포인트 사용 · 적립</h4>
-											<dl>
-												<dt>포인트 적립</dt>
-												<dd>
-													<div>
-														<select title="신용카드 선택" class="wide">
-															<option>적립카드 선택</option>
-															<option>삼성카드</option>
-															<option>현대카드</option>
-															<option>롯데카드</option>
-														</select>
-													</div>
-													<div>
-														<input type="text" disabled="">
-														<input type="text" disabled="">
-														<input type="text" disabled="">
-														<input type="text" disabled="">
-													</div>
-												</dd>
-											</dl>
-											<dl class="break">
-												<dt>포인트 사용</dt>
-												<dd>
-													<input type="text" class="wide">
-													<span>원</span>
-													<button type="button">조회</button>
-													<dl>
-														<dt>잔액</dt>
-														<dd><strong>5,000</strong>원</dd>
-													</dl>
-												</dd>
-												<dd>
-													<input type="checkbox" class="default" id="all">
-													<label for="all">전액 사용</label>
-												</dd>
-											</dl>
-										</div>
-										<div class="guide blind">
-											<ul>
-												<li>개강 이후 콘텐츠 취소 시 전체 결제가 취소되며, 참가비 일부가 재결제됩니다. (평생교육법 시행령 23조 4 − 학습비 반환 기준에 의거)</li>
-												<li>온라인 결제 후 90일이 지난 콘텐츠는 방문 후 현금 취소만 가능합니다.</li>
-											</ul>
-										</div>
-										<div class="agree blind">
-											<input type="checkbox" class="default" id="agree">
-											<label for="agree">구매동의</label>
-											<p>주문할 상품의 상품명, 상품가격, 배송 정보, <strong>교재·재료비 환불기준</strong>을 확인하였으며, 구매에 동의하시겠습니까?<br>(전자상거래법 제 8조 2항)</p>
-											<p>온라인 결제 후 90일이 지난 강좌는 방문 후 현금 취소만 가능합니다.</p>
 										</div>
 									</div>
-								</div>
+									<div class="paymentDetails" data-payment-panel="card" hidden>
+										<p class="fieldHint">
+											50,000원 이상 결제 시 할부 선택이 가능합니다.
+										</p>
+										<div class="inputRow cardFields">
+											<select id="refundCreditCard" aria-label="신용카드 선택" required>
+												<option value="">
+													신용카드 선택
+												</option>
+												<option>
+													삼성카드
+												</option>
+												<option>
+													현대카드
+												</option>
+												<option>
+													신한카드
+												</option>
+												<option>
+													롯데카드
+												</option>
+											</select>
+											<select id="refundInstallment" aria-label="할부 개월 선택" required disabled>
+												<option value="">
+													할부 개월
+												</option>
+												<option value="1">
+													일시불
+												</option>
+												<option value="3">
+													3개월
+												</option>
+												<option value="6">
+													6개월
+												</option>
+												<option value="12">
+													12개월
+												</option>
+											</select>
+										</div>
+									</div>
+									<section class="refundPoints" aria-labelledby="refundPointsTitle">
+										<h4 id="refundPointsTitle">
+											<img src="../resources/images/img_point_text.svg" alt="SHINSEGAE Point">
+											신세계포인트 사용 · 적립
+										</h4>
+										<div class="paymentField pointsEarn">
+											<label for="refundEarnCard">
+												포인트 적립
+											</label>
+											<div class="inputRow">
+												<select id="refundEarnCard">
+													<option value="">
+														적립카드 선택
+													</option>
+													<option value="0000">
+														0000-****-****-0000
+													</option>
+													<option value="1111">
+														1111-****-****-1111
+													</option>
+													<option value="2222">
+														2222-****-****-2222
+													</option>
+												</select>
+												<div class="pointCardDigits inputRow">
+													<input type="text" aria-label="적립카드 번호 1번째 자리" data-point-card-digit disabled>
+													<input type="text" aria-label="적립카드 번호 2번째 자리" data-point-card-digit disabled>
+													<input type="text" aria-label="적립카드 번호 3번째 자리" data-point-card-digit disabled>
+													<input type="text" aria-label="적립카드 번호 4번째 자리" data-point-card-digit disabled>
+												</div>
+											</div>
+										</div>
+										<div class="paymentField pointsUse">
+											<label for="refundPointsInput">
+												포인트 사용
+											</label>
+											<div>
+												<div class="inputRow">
+													<input type="text" inputmode="numeric" id="refundPointsInput" placeholder="0" aria-label="사용할 포인트">
+													<span>
+														원
+													</span>
+													<button type="button" data-popup-open="refundPointPopup">
+														조회
+													</button>
+													<span class="pointsBalance">
+														잔액
+														<strong>
+															5,000
+														</strong>
+														원
+													</span>
+												</div>
+												<label class="useAllPoints">
+													<input type="checkbox" class="default" id="refundAllPoints">
+													전액 사용
+												</label>
+											</div>
+										</div>
+									</section>
+								</section>
 							</div>
 							<div class="lastPrice">
 								<h6>결제예정금액</h6>
 								<div class="spot">본점 겨울<span>3개</span></div>
 								<dl>
 									<dt>취소금액 합계</dt>
-									<dd>87,000원</dd>
+									<dd>390,000원</dd>
 								</dl>
 								<dl>
 									<dt>환불 예정 금액</dt>
-									<dd>15,000원</dd>
+									<dd>-246,000원</dd>
 								</dl>
 								<dl>
 									<dt>포인트 사용</dt>
-									<dd>-10,000원</dd>
+									<dd class="refundPointsAmount" id="refundSummaryPoints">-0원</dd>
 								</dl>
 								<dl class="total">
-									<dt>총 결제예정 금액</dt>
-									<dd>92,000원</dd>
+									<dt>총 결제 예정 금액</dt>
+									<dd id="refundSummaryTotal" data-base-amount="144000">144,000원</dd>
 								</dl>
-								<button type="button">콘텐츠 취소 / 재결제</button>
+								<button type="button" id="refundSubmit" disabled>콘텐츠 취소 / 재결제</button>
 								<div class="agree">
-									<input type="checkbox" class="default" id="agree">
-									<label for="agree">구매동의</label>
+									<input type="checkbox" class="default" id="refundAgree">
+									<label for="refundAgree">구매동의</label>
 									<p>주문할 상품의 상품명, 상품가격, 배송 정보, <strong>교재·재료비 환불기준</strong>을 확인하였으며, 구매에 동의하시겠습니까?<br>(전자상거래법 제 8조 2항)</p>
 									<p>온라인 결제 후 90일이 지난 콘텐츠는 방문 후 현금 취소만 가능합니다.</p>
 								</div>
@@ -669,10 +685,52 @@
 		</footer>
 	</div>
 
+	<div id="refundPointPopup" class="popup style01 historyPopup" style="width:460px; display:none;">
+		<div>
+			<div class="popContents">
+				<h5>신세계포인트 조회</h5>
+				<div class="point">
+					<dl>
+						<dt>포인트카드</dt>
+						<dd>
+							<select id="refundLookupCard" aria-label="조회할 포인트카드" required><option value="">선택하세요.</option><option value="0000">0000-****-****-0000</option><option value="1111">1111-****-****-1111</option><option value="2222">2222-****-****-2222</option>
+							</select>
+						</dd>
+					</dl>
+					<dl>
+						<dt>비밀번호</dt>
+						<dd>
+							<input type="password" id="refundPointPassword" aria-label="포인트 비밀번호" autocomplete="off" placeholder="입력해 주세요." required>
+							<button type="button" id="refundLookupPoints" data-popup-cta="refundPointPopup" disabled>조회</button>
+						</dd>
+					</dl>
+					<dl>
+						<dt>잔액</dt>
+						<dd><strong id="refundLookupBalance">0</strong>원</dd>
+					</dl>
+				</div>
+				<div class="consent type01">
+					<ul>
+						<li>신세계포인트 조회는 비밀번호를 입력한 후 조회 버튼을 클릭하시면 됩니다.</li>
+						<li>신세계포인트는 10점부터 사용이 가능합니다.</li>
+						<li>비밀번호를 모르실 경우, 비밀번호 등록을 클릭해 주세요.</li>
+					</ul>
+				</div>
+			</div>
+			<div class="btnWrap line">
+				<button type="button" class="cancel">취소</button>
+				<button type="button" data-popup-cta="refundPointPopup" disabled>확인</button>
+			</div>
+			<button type="button">닫기</button>
+		</div>
+	</div>
+
 	<script src="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.js"></script>
 	<script src="../resources/js/floatingMenu.js"></script>
 	<script src="../resources/js/common.js"></script>
 	<script src="../resources/js/myPage.js"></script>
+	<script src="../resources/js/myPageRefund.js"></script>
+	<script src="../resources/js/myPageHistory.js"></script>
 
 </body>
 

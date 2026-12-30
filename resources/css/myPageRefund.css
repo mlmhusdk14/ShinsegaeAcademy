@@ -361,6 +361,7 @@
 		display:flex;
 		justify-content:space-between;
 		align-items:start;
+		gap:0 24px;
 		width:100%;
 		min-width:1280px;
 		max-width:1920px;
@@ -374,14 +375,11 @@
 		}
 		nav {
 			position:relative;
-			overflow:hidden;
-			width:0;
+			flex:0 0 248px;
+			width:248px;
 			background:#F7F1E6;
 			white-space:nowrap;
 			transition:.5s;
-			@media (min-width:1800px) {
-				width:248px;
-			}
 			> div {
 				display:flex;
 				flex-direction:column;
@@ -440,6 +438,7 @@
 		}
 		.infoContent {
 			flex:1;
+			min-width:0;
 			position:relative;
 			padding-top:40px;
 			h4 {
@@ -464,729 +463,12 @@
 				gap:0 40px;
 				.list {
 					flex:1;
-					.listTitle {
-						display:flex;
-						justify-content:space-between;
-						align-items:center;
-						h4 {
-							display:flex;
-							align-items:center;
-							font-size:24px;
-							line-height:34px;
-							font-weight:600;
-							span {
-								margin-left:12px;
-								color:#888;
-								font-size:18px;
-								font-weight:400;
-								em {
-									margin-left:4px;
-									color:#F22C2D;
-									font-size:18px;
-									font-weight:400;
-								}
-							}
-						}
-						button {
-							position:relative;
-							margin-left:17px;
-							color:#888;
-							font-size:16px;
-							font-weight:500;
-							text-decoration:underline;
-							text-underline-offset:2px;
-						}
-					}
-					> ul {
-						display:flex;
-						flex-direction:column;
-						margin-top:18px;
-						border-top:2px solid #1C1A19;
-						> li {
-							display:flex;
-							justify-content:space-between;
-							align-items:center;
-							gap:0 40px;
-							padding:20px 24px;
-							border-left:4px solid #E3DAC8;
-							border-bottom:1px solid #E3DAC8;
-							> input[type=text] {
-								margin-right:24px;
-							}
-							.subject {
-								flex:1;
-								display:flex;
-								flex-direction:column;
-								> p {
-									color:#666;
-									font-size:14px;
-									font-weight:400;
-									line-height:17px;
-								}
-								> span {
-									display:flex;
-									align-items:center;
-									margin-top:8px;
-									color:#BDBDBD;
-									font-size:14px;
-									font-weight:500;
-									em {
-										width:60px;
-										height:22px;
-										margin-right:8px;
-										color:#7A602F;
-										font-size:12px;
-										font-weight:500;
-										line-height:22px;
-										text-align:center;
-										border-radius:4px;
-										background:#F1E7D4;
-										&.online {
-											color:#666;
-											font-weight:700;
-											line-height:20px;
-											border:1px solid #DBDBDB;
-											background:#fff;
-										}
-									}
-								}
-								> dl {
-									margin-top:4px;
-									dt {
-										font-size:20px;
-										font-weight:600;
-										line-height:26px;
-									}
-									dd {
-										display:flex;
-										align-items:center;
-										gap:0 17px;
-										margin-top:8px;
-										span {
-											position:relative;
-											color:#666;
-											font-size:14px;
-											font-weight:400;
-											line-height:17px;
-											&:before {
-												content:'';
-												position:absolute;
-												top:3px;
-												left:-9px;
-												width:1px;
-												height:12px;
-												background:#ECECEC;
-											}
-											&:first-child {
-												&:before {
-													display:none;
-												}
-											}
-										}
-									}
-								}
-								> div {
-									display:flex;
-									flex-wrap:wrap;
-									align-items:center;
-									margin-top:17px;
-									padding-top:16px;
-									border-top:1px dotted #DDD0BD;
-									> strong {
-										color:#666;
-										font-size:14px;
-										font-weight:400;
-									}
-									> div {
-										flex:1;
-										display:flex;
-										align-items:center;
-										margin-left:32px;
-										white-space:nowrap;
-										span {
-											color:#666;
-											font-size:14px;
-											font-weight:400;
-										}
-										> strong {
-											position:relative;
-											margin-left:4px;
-											color:#222;
-											font-size:18px;
-											font-weight:500;
-											&:first-of-type {
-												margin:0 40px 0 4px;
-												&:after {
-													content:'';
-													position:absolute;
-													top:3px;
-													right:-28px;
-													width:16px;
-													height:16px;
-													background:url(../images/icon_plus16.svg) no-repeat 50% 50%;
-												}
-											}
-										}
-										div {
-											display:flex;
-											flex-wrap:wrap;
-											align-items:center;
-											strong {
-												position:relative;
-												margin-left:4px;
-												color:#222;
-												font-size:18px;
-												font-weight:500;
-												&:after {
-													content:', ';
-												}
-												&:last-of-type {
-													&:after {
-														display:none;
-													}
-												}
-											}
-										}
-										select {
-											margin-left:12px;
-										}
-										button {
-											margin-left:12px;
-											width:87px;
-											height:44px;
-											font-size:15px;
-											font-weight:500;
-											line-height:42px;
-											border:1px solid #DBDBDB;
-											border-radius:8px;
-											background:#fff;
-										}
-										a {
-											position:relative;
-											margin-left:16px;
-											color:#A38348;
-											font-size:15px;
-											font-weight:400;
-											line-height:16px;
-											text-decoration:underline;
-											text-underline-offset:2px;
-											&:after {
-												content:'';
-												position:absolute;
-												top:0;
-												right:-24px;
-												width:16px;
-												height:16px;
-												background:url(../images/arrow_right16.svg) no-repeat 50% 50%;
-											}
-										}
-									}
-									p {
-										width:100%;
-										margin-top:8px;
-										color:#F22C2D;
-										font-size:14px;
-										font-weight:400;
-										line-height:17px;
-									}
-								}
-							}
-							.price {
-								display:flex;
-								flex-direction:column;
-								gap:6px 0;
-								margin-left:auto;
-								dl {
-									display:flex;
-									justify-content:space-between;
-									align-items:center;
-									gap:0 10px;
-									dt {
-										width:70px;
-										color:#888;
-										font-size:12px;
-										font-weight:400;
-										line-height:17px;
-									}
-									dd {
-										color:#888;
-										font-size:14px;
-										font-weight:400;
-										line-height:17px;
-									}
-									&.total {
-										dt {
-											color:#F22C2D;
-											font-size:12px;
-											font-weight:500;
-											line-height:22px;
-										}
-										dd {
-											color:#F22C2D;
-											font-size:18px;
-											font-weight:600;
-											line-height:22px;
-										}
-									}
-									&.refund {
-										dt {
-											color:#222;
-											line-height:22px;
-										}
-										dd {
-											color:#222;
-											font-size:18px;
-											font-weight:600;
-											line-height:22px;
-										}
-									}
-								}
-							}
-							.delete {
-								width:16px;
-								height:16px;
-								margin-left:40px;
-								text-indent:-9999em;
-								background:url(../images/icon_close16.svg) no-repeat 50% 50%;
-							}
-							&:has(input[type=checkbox]:checked){
-								background:#FFFBF2;
-							}
-							&.salon {
-								border-left:4px solid #222;
-								input[type=checkbox] {
-									&:checked {
-										border: 1px solid #222;
-										&:after {
-											background-image:url(../images/checkbox_checked02.svg);
-										}
-									}
-								}
-								.subject {
-									> span {
-										em.salon {
-											color:#ECECEC;
-											background:#222;
-										}
-									}
-								}
-								&:has(input[type=checkbox]:checked){
-									background:#F4F3F0;
-								}
-							}
-							&.impos {
-								border-left:4px solid #ECECEC;
-								border-bottom:1px solid #ECECEC;
-								.subject {
-									> span {
-										em {
-											color:#ECECEC;
-											background:#DBDBDB;
-										}
-									}
-									dl {
-										dt {
-											color:#DBDBDB;
-										}
-										dd {
-											span {
-												color:#DBDBDB;
-											}
-										}
-									}
-								}
-								.price {
-									strong {
-										color:#DBDBDB;
-									}
-									span {
-										color:#DBDBDB;
-									}
-								}
-								.delete {
-									background-image:url(../images/icon_close16gray.png);
-									cursor:auto;
-								}
-							}
-							&.disabled {
-								border: 1px solid #DBDBDB !important;
-								background:#F7F6F4 !important;
-								input[type=checkbox] {
-									pointer-events:none;
-									background:#ECECEC;
-								}
-								* {
-									color:#BDBDBD !important;
-								}
-								span {
-									em {
-										display:block;
-										height:20px;
-										margin-left:14px;
-										padding:0 7px;
-										color:#55504C !important;
-										font-size:10px;
-										line-height:20px;
-										font-weight:700;
-										border-radius:4px;
-										background:#D9D5D1;
-									}
-								}
-								.price {
-									display:none;
-								}
-								.end {
-									margin-left:auto;
-								}
-							}
-						}
-					}
-					.method {
-						margin-top:40px;
-						padding-top:40px;
-						border-top:2px solid #222;
-						.title {
-							display:flex;
-							justify-content:space-between;
-							align-items:center;
-							gap:0 8px;
-							h4 {
-								font-size:24px;
-								font-weight:600;
-								line-height:34px;
-							}
-							input {
-								margin-left:auto;
-							}
-						}
-						.methodSelect {
-							margin-top:16px;
-							.cardSelect {
-								display:flex;
-								justify-content:space-between;
-								align-items:center;
-								gap:0 16px;
-								> div {
-									flex:1;
-									display:flex;
-									align-items:center;
-									height:144px;
-									padding-left:24px;
-									border:1px solid #DBDBDB;
-									border-radius:8px;
-									label {
-										flex:1;
-										height:auto;
-										padding-left:60px;
-										dl {
-											dt {
-												font-size:24px;
-												font-weight:600;
-												line-height:34px;
-											}
-											dd {
-												margin-top:16px;
-												color:#666;
-												font-size:14px;
-												font-weight:400;
-												line-height:17px;
-											}
-										}
-										&:before {
-											top:50%;
-											transform:translateY(-50%);
-										}
-										&:after {
-											top:50%;
-											transform:translateY(-50%);
-										}
-									}
-									&:last-of-type {
-										dl {
-											dt {
-												padding-left:36px;
-												background:url(../images/icon_card.svg) no-repeat 0 50%;
-											}
-										}
-									}
-									&:has(input[type=radio]:checked) {
-										border:1px solid #F22C2D;
-										&:last-of-type {
-											dt {
-												background:url(../images/icon_card01.svg) no-repeat 0 50%;
-											}
-										}
-									}
-								}
-							}
-							> p {
-								margin-top:40px;
-								padding-left:24px;
-								color:#666;
-								font-size:14px;
-								font-weight:400;
-								line-height:17px;
-								& + dl {
-									margin-top:24px;
-								}
-							}
-							.sns {
-								position:relative;
-								margin-top:40px;
-								dt {
-									position:absolute;
-									top:0;
-									left:0;
-									width:125px;
-									padding-left:24px;
-									font-size:12px;
-									font-weight:600;
-									line-height:56px;
-								}
-								dd {
-									display:flex;
-									align-items:center;
-									gap:0 8px;
-									padding-left:125px;
-									color:#666;
-									font-size:14px;
-									font-weight:400;
-									line-height:17px;
-									select {
-										width:87px;
-									}
-									input[type=text] {
-										width:calc((100% - 232px) / 2);
-										&:disabled {
-											color:#888;
-											border:#ECECEC;
-											background:#ECECEC;
-											cursor:auto;
-										}
-									}
-									button {
-										margin-left:8px;
-										width:113px;
-										height:56px;
-										color:#fff;
-										font-size:15px;
-										font-weight:500;
-										line-height:56px;
-										text-align:center;
-										border-radius:8px;
-										background:#222;
-									}
-									& + dd {
-										margin-top:8px;
-									}
-								}
-							}
-							.card {
-								position:relative;
-								margin-top:24px;
-								dt {
-									display:none;
-								}
-								dd {
-									display:flex;
-									align-items:center;
-									gap:0 8px;
-									padding-left:24px;
-									color:#666;
-									font-size:14px;
-									font-weight:400;
-									line-height:17px;
-									select, input {
-										width:160px;
-										&.wide {
-											width:320px;
-										}
-										&:disabled {
-											color:#888;
-											border:#ECECEC;
-											background:#ECECEC;
-											cursor:auto;
-										}
-									}
-									button {
-										margin-left:8px;
-										width:113px;
-										height:56px;
-										color:#fff;
-										font-size:15px;
-										font-weight:500;
-										line-height:56px;
-										text-align:center;
-										border-radius:8px;
-										background:#222;
-									}
-									& + dd {
-										margin-top:8px;
-									}
-								}
-								&.card {
-									dt {
-										display:none;
-									}
-									dd {
-										padding-left:24px;
-									}
-								}
-							}
-							.cashSelect {
-								margin-top:16px;
-								padding-top:24px;
-								border-top:1px solid #ECECEC;
-								transition:.5s;
-								@media (min-width:1725px) {
-									padding-left:125px;
-								}
-								> div {
-									display:flex;
-									flex-wrap:wrap;
-									align-items:center;
-									gap:0 8px;
-									margin-top:8px;
-									select, input {
-										width:calc((100% - 196px) / 4);
-									}
-									select {
-										width:95px;
-										&:first-child {
-											width:164px;
-										}
-									}
-								}
-							}
-						}
-					}
-					.pointCheck {
-						margin-top:40px;
-						padding-top:40px;
-						border-top:2px solid #222;
-						h4 {
-							margin-bottom:24px;
-							padding-left:224px;
-							font-size:24px;
-							font-weight:600;
-							line-height:36px;
-							background:url(../images/img_point_text.svg) no-repeat 0 50%;
-						}
-						> dl {
-							display:flex;
-							align-items:center;
-							padding:16px 0 16px 24px;
-							&.break {
-								white-space:nowrap;
-								flex-wrap:wrap;
-								> dt {
-									font-size:12px;
-									font-weight:600;
-								}
-								> dd {
-									font-size:16px;
-									font-weight:500;
-									input[type=text] {
-										width:160px;
-									}
-									button {
-										width:80px;
-										height:48px;
-										margin:0 8px;
-										color:#fff;
-										font-size:15px;
-										font-weight:500;
-										line-height:48px;
-										text-align:center;
-										border-radius:8px;
-										background:#222;
-									}
-									&:last-of-type {
-										gap:0;
-										width:100%;
-										margin-top:8px;
-										padding-left:94px;
-									}
-									dl {
-										display:flex;
-										align-items:center;
-										gap:0 24px;
-										dt {
-											color:#666;
-											font-size:12px;
-											font-weight:400;
-										}
-										dd {
-											font-size:16px;
-											font-weight:500;
-											strong {
-												color:#F22C2D;
-												font-size:16px;
-												font-weight:600;
-											}
-										}
-									}
-								}
-							}
-							> dt {
-								width:94px;
-								font-size:12px;
-								font-weight:600;
-							}
-							> dd {
-								display:flex;
-								flex-wrap:wrap;
-								align-items:center;
-								gap:8px;
-								width:calc(100% - 94px);
-								@media (min-width:1600px) {
-									flex-wrap:nowrap;
-								}
-								> div {
-									display:flex;
-									align-items:center;
-									gap:8px;
-									&:first-child {
-										width:100%;
-									}
-									@media (min-width:1600px) {
-										&:first-child {
-											width:auto;
-										}
-									}
-									select {
-										min-width:158px;
-									}
-									input[type=text] {
-										width:calc((100% - 24px) / 4);
-										&.wide {
-											width:160px;
-										}
-									}
-									span {
-										font-size:16px;
-										font-weight:500;
-									}
-									button {
-										width:80px;
-										height:48px;
-										margin:0 8px;
-										color:#fff;
-										font-size:15px;
-										font-weight:500;
-										line-height:48px;
-										text-align:center;
-										border-radius:8px;
-										background:#222;
-									}
-								}
-							}
-						}
-					}
+					min-width:0;
 				}
 				.lastPrice {
 					align-self:self-start;
-					width:350px;
+					width:400px;
+					flex:0 0 400px;
 					padding:40px 32px;
 					border:1px solid #DBDBDB;
 					transition:.5s;
@@ -1217,10 +499,12 @@
 							color:#888;
 							font-size:15px;
 							font-weight:500;
+							line-height:18px;
 						}
 						dd {
 							font-size:22px;
 							font-weight:600;
+							line-height:1.2;
 							strong {
 								color:#F22C2D;
 								font-weight:600;
@@ -1232,6 +516,7 @@
 								color:#222;
 								font-size:18px;
 								font-weight:600;
+								line-height:1.4;
 							}
 							dd {
 								font-size:24px;
@@ -1239,7 +524,7 @@
 							}
 						}
 						&:first-of-type {
-							margin-top:28px;
+							margin-top:12px;
 						}
 					}
 					button {
@@ -1247,8 +532,8 @@
 						height:48px;
 						margin-top:20px;
 						color:#fff;
-						font-size:16px;
-						font-weight:600;
+						font-size:15px;
+						font-weight:500;
 						line-height:48px;
 						text-align:center;
 						border-radius:8px;
@@ -1280,5 +565,601 @@
 				}
 			}
 		}
+	}
+}
+
+/* PC 콘텐츠취소 화면의 상세 수정사항 */
+#wrap.refundPage .myLearning > div,
+#wrap.refundPage .maInfo > div {
+	padding-inline:clamp(60px, calc(15.625vw - 140px), 160px);
+}
+#refundCourseList .listTitle {
+	display:flex;
+	justify-content:space-between;
+	align-items:center;
+	gap:16px;
+	min-height:34px;
+}
+#refundCourseList .listTitle h4 {
+	display:flex;
+	align-items:center;
+	font-size:24px;
+	line-height:34px;
+}
+#refundCourseList .listTitle h4 span {
+	margin-left:12px;
+	color:#888;
+	font-size:18px;
+	font-weight:400;
+}
+#refundCourseList .listTitle h4 em {
+	margin-left:4px;
+	color:#F22C2D;
+}
+#refundCourseList .backToPayment {
+	flex-shrink:0;
+	color:#888;
+	font-size:16px;
+	font-weight:500;
+	line-height:22.5px;
+	text-decoration:underline;
+	text-underline-offset:3px;
+}
+#refundCourseList .refundCourses {
+	margin-top:16px;
+	border-top:2px solid #222;
+}
+#refundCourseList .refundCourses > li {
+	display:flex;
+	align-items:center;
+	gap:24px;
+	min-height:146px;
+	padding:20px 24px;
+	border-left:4px solid #E3DAC8;
+	border-bottom:1px solid #E3DAC8;
+}
+#refundCourseList .refundCourses > .salon {
+	border-left-color:#222;
+}
+#refundCourseList .refundCourses > .withParticipants {
+	min-height:200px;
+}
+#refundCourseList .courseInfo {
+	flex:1;
+	min-width:0;
+}
+#refundCourseList .paymentDate {
+	margin-bottom:8px;
+	color:#666;
+	font-size:14px;
+	line-height:17px;
+}
+#refundCourseList .courseBadges {
+	display:flex;
+	gap:8px;
+}
+#refundCourseList .courseBadges em {
+	display:flex;
+	justify-content:center;
+	align-items:center;
+	width:60px;
+	height:22px;
+	border-radius:4px;
+	color:#7A602F;
+	background:#F1E7D4;
+	font-size:12px;
+	font-weight:500;
+	line-height:14px;
+}
+#refundCourseList .salon .courseBadges em {
+	color:#ECECEC;
+	background:#222;
+}
+#refundCourseList .courseBadges em.online {
+	width:56px;
+	border:1px solid #DBDBDB;
+	color:#666;
+	background:#fff;
+	font-weight:700;
+}
+#refundCourseList .courseHeader h5 {
+	margin-top:4px;
+	font-size:20px;
+	font-weight:600;
+	line-height:26px;
+	letter-spacing:-.2px;
+	white-space:normal;
+	word-break:keep-all;
+	overflow-wrap:anywhere;
+}
+#refundCourseList .courseMeta {
+	display:flex;
+	flex-wrap:wrap;
+	align-items:center;
+	gap:4px 17px;
+	margin-top:8px;
+	color:#666;
+	font-size:14px;
+	line-height:17px;
+}
+#refundCourseList .courseMeta span {
+	position:relative;
+	white-space:nowrap;
+}
+#refundCourseList .courseMeta span + span::before {
+	content:'';
+	position:absolute;
+	top:2px;
+	left:-9px;
+	width:1px;
+	height:12px;
+	background:#ECECEC;
+}
+#refundCourseList .withParticipants .courseHeader {
+	padding-bottom:16px;
+	border-bottom:.5px dashed #DDD0BD;
+}
+#refundCourseList .courseParticipants {
+	display:flex;
+	align-items:center;
+	gap:32px;
+	padding-top:16px;
+	color:#666;
+	font-size:14px;
+	line-height:17px;
+}
+#refundCourseList .participantGroup {
+	display:flex;
+	align-items:center;
+	gap:4px;
+}
+#refundCourseList .participantGroup strong {
+	color:#222;
+	font-size:18px;
+	font-weight:500;
+	line-height:22px;
+}
+#refundCourseList .participantPlus {
+	width:16px;
+	height:16px;
+	margin-inline:8px;
+	background:url(../images/icon_plus16.svg) no-repeat center;
+}
+#refundCourseList .price {
+	display:flex;
+	flex:0 0 200px;
+	flex-direction:column;
+	align-items:flex-end;
+	gap:6px;
+}
+#refundCourseList .price dl {
+	display:flex;
+	justify-content:space-between;
+	align-items:center;
+	width:160px;
+	color:#888;
+}
+#refundCourseList .price dt {
+	font-size:12px;
+	font-weight:400;
+	line-height:12px;
+}
+#refundCourseList .price dd {
+	font-size:14px;
+	font-weight:400;
+	line-height:17px;
+	text-align:right;
+}
+#refundCourseList .price .total {
+	color:#F22C2D;
+}
+#refundCourseList .price .total dt {
+	font-weight:500;
+}
+#refundCourseList .price .refund {
+	color:#222;
+}
+#refundCourseList .price .total dd,
+#refundCourseList .price .refund dd {
+	font-size:18px;
+	font-weight:600;
+	line-height:22px;
+}
+.maInfo .infoContent .lastPrice .agree p {
+	line-height:17px;
+}
+/* overflow:clip confines horizontal content without creating a sticky scroll container. */
+#wrap.refundPage {
+	min-width:1280px;
+	overflow:clip;
+}
+.maInfo .infoContent > .refundLayout {
+	align-items:flex-start;
+}
+.maInfo .infoContent .refundLayout > .lastPrice {
+	position:sticky;
+	top:24px;
+	max-height:calc(100dvh - 48px);
+	overflow-y:auto;
+	overscroll-behavior:contain;
+	background:#fff;
+	transition:none;
+}
+.maInfo .infoContent .lastPrice .refundPointsAmount {
+	color:#F22C2D;
+}
+#refundPayment {
+	margin-top:40px;
+	border-top:0;
+	padding-top:0;
+	color:#222;
+	font-size:14px;
+	line-height:17px;
+}
+#refundPayment [hidden] {
+	display:none !important;
+}
+#refundPayment .paymentHeading {
+	display:flex;
+	justify-content:space-between;
+	align-items:center;
+	gap:16px;
+	margin-bottom:16px;
+}
+#refundPayment .paymentHeading label {
+	font-size:12px;
+	white-space:nowrap;
+}
+#refundPayment .paymentChoices {
+	display:flex;
+	gap:16px;
+}
+#refundPayment .paymentChoice {
+	display:flex;
+	flex:1;
+	align-items:center;
+	gap:40px;
+	min-width:0;
+	height:144px;
+	padding:24px;
+	border:1px solid #DBDBDB;
+	border-radius:8px;
+	cursor:pointer;
+}
+#refundPayment .paymentChoice:has(input:checked) {
+	border-color:#F22C2D;
+}
+#refundPayment .paymentChoice > span {
+	min-width:0;
+}
+#refundPayment .paymentRadio {
+	appearance:none;
+	flex:0 0 20px;
+	width:20px;
+	height:20px;
+	border:1.5px solid #DBDBDB;
+	border-radius:50%;
+	background:#fff;
+	cursor:pointer;
+}
+#refundPayment .paymentRadio:checked {
+	border-color:#A38348;
+	background:#A38348;
+	box-shadow:inset 0 0 0 4px #fff;
+}
+#refundPayment .paymentRadio:focus-visible {
+	outline:2px solid #6A4F37;
+	outline-offset:3px;
+}
+#refundPayment .paymentChoice img {
+	max-width:100%;
+	object-fit:contain;
+}
+#refundPayment .paymentChoice small {
+	display:block;
+	margin-top:16px;
+	color:#666;
+	font-size:14px;
+}
+#refundPayment .creditCardTitle {
+	display:block;
+	padding-left:36px;
+	font-size:24px;
+	line-height:34px;
+	font-weight:600;
+	background:url(../images/icon_card.svg) no-repeat left center;
+}
+#refundPayment .paymentChoice:has(input:checked) .creditCardTitle {
+	background-image:url(../images/icon_card01.svg);
+}
+#refundPayment .paymentDetails {
+	padding:24px 24px 40px;
+	border-bottom:1px solid #DBDBDB;
+}
+#refundPayment .paymentField {
+	display:grid;
+	grid-template-columns:100px minmax(0, 1fr);
+	align-items:center;
+	gap:25px;
+}
+#refundPayment .paymentField > label {
+	font-size:12px;
+	font-weight:600;
+	line-height:17px;
+	white-space:nowrap;
+}
+#refundPayment .inputRow {
+	display:flex;
+	align-items:center;
+	gap:8px;
+	min-width:0;
+}
+#refundPayment input[type=text],
+#refundPayment select {
+	height:48px;
+	min-width:0;
+	color:#222;
+	font-size:16px;
+	font-weight:500;
+	border:1px solid #DBDBDB;
+	border-radius:8px;
+	background-color:#fff;
+}
+#refundPayment input[type=text] {
+	flex:1;
+	width:160px;
+	padding:0 16px;
+}
+#refundPayment select {
+	flex-shrink:0;
+	padding-inline:16px 8px;
+	white-space:nowrap;
+}
+#refundPayment input:disabled,
+#refundPayment select:disabled {
+	border:1px solid #DBDBDB;
+	background-color:#ECECEC;
+	cursor:default;
+}
+#refundPayment button {
+	flex-shrink:0;
+	min-width:80px;
+	height:48px;
+	padding:0 16px;
+	border-radius:8px;
+	color:#fff;
+	background:#222;
+	font-size:15px;
+	font-weight:500;
+}
+#refundPayment button:disabled {
+	color:#888;
+	background:#ECECEC;
+	cursor:default;
+}
+#refundPayment .fieldHint {
+	margin-top:8px;
+	color:#666;
+	font-size:14px;
+	line-height:17px;
+}
+#refundPayment .cardFields {
+	margin-top:24px;
+}
+#refundCreditCard {
+	width:160px;
+}
+#refundInstallment {
+	width:160px;
+}
+#refundPayment .receiptSection {
+	margin-top:16px;
+	padding:24px 0 0 125px;
+	border-top:1px solid #ECECEC;
+}
+#refundPayment .receiptSection > label {
+	display:inline-flex;
+	align-items:center;
+	gap:8px;
+	color:#222;
+	font-size:12px;
+	font-weight:600;
+	line-height:17px;
+	letter-spacing:-.2px;
+	white-space:nowrap;
+}
+#refundPayment .receiptFields {
+	margin-top:8px;
+	align-items:flex-start;
+	flex-wrap:wrap;
+	gap:8px 16px;
+}
+#refundReceiptType {
+	width:164px;
+}
+#refundPayment .receiptNumbers {
+	flex:1 1 376px;
+	min-width:376px;
+}
+#refundPayment .receiptNumbers[data-receipt-type="personal"],
+#refundPayment .receiptNumbers[data-receipt-type="business"] {
+	flex-basis:280px;
+	min-width:280px;
+}
+#refundPayment .receiptNumbers input {
+	width:0;
+	min-width:88px;
+}
+#refundPayment .refundPoints {
+	margin-top:40px;
+}
+#refundPayment .refundPoints h4 {
+	display:flex;
+	align-items:center;
+	gap:16px;
+	font-size:24px;
+	line-height:34px;
+	white-space:nowrap;
+}
+#refundPayment .refundPoints h4 img {
+	flex-shrink:0;
+}
+#refundPayment .refundPoints .paymentField {
+	grid-template-columns:70px minmax(0, 1fr);
+	column-gap:24px;
+	margin:0 24px;
+	padding:16px 0;
+}
+#refundPayment .pointsEarn {
+	margin-top:24px;
+	border-bottom:1px solid #ECECEC;
+}
+#refundEarnCard {
+	width:146px;
+}
+#refundPayment #refundEarnCard,
+#refundPointPopup #refundLookupCard {
+	appearance:none;
+	display:block;
+	min-width:0;
+	overflow:hidden;
+	padding-inline-end:40px;
+	background:#fff url(../images/select_picker24.svg) no-repeat right 8px center;
+	text-overflow:ellipsis;
+	white-space:nowrap;
+}
+#refundLookupCard {
+	width:100%;
+}
+#refundPointPopup #refundPointPassword {
+	flex:1;
+	min-width:0;
+	width:0;
+	height:48px;
+	padding:0 16px;
+	border:1px solid #DBDBDB;
+	border-radius:8px;
+	color:#222;
+	background:#fff;
+	font:500 16px/20px Pretendard, sans-serif;
+}
+#refundPointPopup #refundPointPassword::placeholder {
+	color:#BDBDBD;
+	font-weight:400;
+}
+#refundPayment .pointCardDigits {
+	flex:1 1 376px;
+	min-width:376px;
+}
+#refundPayment .pointCardDigits input {
+	width:0;
+	min-width:88px;
+	text-align:center;
+}
+#refundPayment .pointsEarn > .inputRow {
+	flex-wrap:wrap;
+}
+/* Keep all three phone-number controls equal, with the send button on the same line. */
+#refundPayment .phoneField .inputRow {
+	display:grid;
+	grid-template-columns:repeat(3, minmax(88px, 1fr)) max-content;
+}
+#refundPayment .receiptNumbers[data-receipt-type="personal"] {
+	display:grid;
+	grid-template-columns:repeat(3, minmax(88px, 1fr));
+}
+#refundPayment #refundPhonePrefix,
+#refundPayment .phoneField input[type=text],
+#refundPayment .receiptNumbers[data-receipt-type="personal"] > select,
+#refundPayment .receiptNumbers[data-receipt-type="personal"] > input {
+	width:100%;
+	min-width:88px;
+}
+#refundPayment .phoneField button {
+	white-space:nowrap;
+}
+#refundPayment .pointsUse input[type=text] {
+	flex:0 1 160px;
+	text-align:right;
+}
+#refundPayment .pointsUse .pointsBalance {
+	margin-left:8px;
+	color:#666;
+	font-size:12px;
+	white-space:nowrap;
+}
+#refundPayment .pointsBalance strong {
+	margin-left:16px;
+	color:#F22C2D;
+	font-size:16px;
+}
+#refundPayment .useAllPoints {
+	display:block;
+	margin-top:8px;
+	font-size:12px;
+}
+.refundPage .infoContent > .guide {
+	margin-top:40px;
+	padding:16px 24px;
+	background:#F7F1E6;
+	color:#666;
+	font-size:12px;
+	line-height:17px;
+}
+.refundPage .infoContent > .guide li + li {
+	margin-top:4px;
+}
+@media (max-width:1599px) {
+	#wrap.refundPage .maInfo > div > nav {
+		flex-basis:208px;
+		width:208px;
+	}
+	.maInfo .infoContent > .refundLayout {
+		column-gap:24px;
+	}
+	.maInfo .infoContent .refundLayout > .lastPrice {
+		flex-basis:300px;
+		width:300px;
+		padding:24px;
+	}
+	.maInfo .infoContent .lastPrice dl dt {
+		font-size:14px;
+	}
+	.maInfo .infoContent .lastPrice dl dd {
+		font-size:20px;
+	}
+	.maInfo .infoContent .lastPrice dl.total dt {
+		font-size:16px;
+	}
+	.maInfo .infoContent .lastPrice dl.total dd {
+		font-size:22px;
+	}
+	#refundCourseList .refundCourses > li {
+		gap:16px;
+		padding-inline:16px;
+	}
+	#refundCourseList .price {
+		flex-basis:160px;
+	}
+	#refundPayment .paymentChoice {
+		gap:16px;
+		padding-inline:16px;
+	}
+	#refundPayment .creditCardTitle {
+		font-size:20px;
+	}
+	#refundPayment .paymentField {
+		gap:16px;
+	}
+	#refundPayment .receiptSection {
+		padding-left:116px;
+	}
+	#refundPayment .refundPoints .paymentField {
+		gap:16px;
+	}
+	#refundPayment .refundPoints h4 {
+		flex-wrap:wrap;
+		font-size:20px;
+		white-space:normal;
 	}
 }

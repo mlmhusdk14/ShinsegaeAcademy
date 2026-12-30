@@ -11,6 +11,7 @@
 
 	<link rel="stylesheet" href="../resources/css/common.css" />
 	<link rel="stylesheet" href="../resources/css/myPageWaiting.css" />
+	<link rel="stylesheet" href="../resources/css/myPageHistoryPopups.css" />
 
 	<title>신세계 아카데미</title>
 </head>
@@ -306,17 +307,17 @@
 					<div class="infoContent">
 						<ul class="blind">
 							<li class="on">
-								<a href="#">나의 현황<span>1</span></a>
+								<a href="myPage.html">나의 현황<span>1</span></a>
 							</li>
 							<li>
-								<a href="#">대기 내역<span>2</span></a>
+								<a href="myPageWaiting.html">대기 내역<span>2</span></a>
 							</li>
 							<li>
-								<a href="#">결제 내역<span>3</span></a>
+								<a href="myPagePayment.html">결제 내역<span>3</span></a>
 							</li>
 						</ul>
-						<h4>대기 내역<span>99</span></h4>
-						<button type="button">미선정/마감 콘텐츠 삭제</button>
+						<h4 class="blind">대기 내역</h4>
+						<button type="button">마감 콘텐츠 삭제</button>
 						<div class="lectureList">
 							<ul>
 								<li>
@@ -384,24 +385,7 @@
 									</div>
 									<div class="btnWrap">
 										<p class="price">999,000원</p>
-										<button type="button" class="cancel">대기 취소</button>
-									</div>
-								</li>
-								<li class="salon disabled">
-									<div class="day">
-										<strong>11.05</strong>
-										<em>목요일</em>
-									</div>
-									<div class="subject">
-										<div><em class="salon">살롱</em></div>
-										<dl>
-											<dt>초급 스페인어, 살아있는 회화 12주</dt>
-											<dd><span>19:00 − 20:30</span><span>8회</span><span>정승현</span><span>본점 아카데미 라운지</span></dd>
-										</dl>
-									</div>
-									<div class="btnWrap">
-										<p class="price">999,000원</p>
-										<button type="button">미선정</button>
+										<button type="button" class="cancel" data-popup-open="waitingCancelPopup">대기 취소</button>
 									</div>
 								</li>
 								<li class="disabled">
@@ -418,7 +402,7 @@
 									</div>
 									<div class="btnWrap">
 										<p class="price">999,000원</p>
-										<button type="button" class="end">마감</button>
+										<button type="button" class="end" disabled>마감</button>
 									</div>
 								</li>
 							</ul>
@@ -475,10 +459,25 @@
 		</footer>
 	</div>
 	
+	<div id="waitingCancelPopup" class="popup style01 historyPopup" style="width:488px; display:none;">
+		<div>
+			<div class="popContents">
+				<h5>대기 취소</h5>
+				<p>선택하신 콘텐츠의 대기를 취소하시겠습니까?</p>
+			</div>
+			<div class="btnWrap line">
+				<button type="button" class="cancel">취소</button>
+				<button type="button">확인</button>
+			</div>
+			<button type="button">닫기</button>
+		</div>
+	</div>
+
 	<script src="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.js"></script>
 	<script src="../resources/js/floatingMenu.js"></script>
 	<script src="../resources/js/common.js"></script>
 	<script src="../resources/js/myPage.js"></script>
+	<script src="../resources/js/myPageHistory.js"></script>
 
 </body>
 
