@@ -8,6 +8,71 @@ main {
 	}
 }
 
+/**************************** header ****************************/
+/* 서브 헤더 가이드 : 좌우 314px 고정, 메뉴 가운데 정렬 */
+header {
+	> div {
+		.nav {
+			h1 {
+				width:314px;
+			}
+			nav {
+				.navList {
+					> ul {
+						> li {
+							> a {
+								color:#222;
+								font-size:18px;
+								letter-spacing:-0.2px;
+							}
+							&:nth-child(1) {
+								> div {
+									div {
+										padding-right:418px;
+										@media (min-width:1600px) {
+											padding-right:598px;
+										}
+									}
+								}
+							}
+							&:nth-child(3) {
+								> div {
+									div {
+										padding-left:136px;
+										@media (min-width:1600px) {
+											padding-left:196px;
+										}
+									}
+								}
+							}
+							&:nth-child(4) {
+								> div {
+									div {
+										padding-left:434px;
+										@media (min-width:1600px) {
+											padding-left:614px;
+										}
+									}
+								}
+							}
+						}
+					}
+				}
+			}
+			> ul {
+				justify-content:flex-end;
+				width:314px;
+				li {
+					a {
+						color:#A38348;
+						font-size:16px;
+					}
+				}
+			}
+		}
+	}
+}
+
 /**************************** .noticeWrap ****************************/
 .noticeWrap {
 	width:100%;
