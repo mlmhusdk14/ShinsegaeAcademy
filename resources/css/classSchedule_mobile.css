@@ -1,3 +1,8 @@
+/* 표 제목 줄 상단 고정(sticky)을 위해 hidden 대신 clip 사용 */
+#wrap {
+	overflow:clip;
+}
+
 .location {
 	position:fixed;
 	top:16px;
@@ -84,12 +89,27 @@
 		overflow-y:hidden;
 		overscroll-behavior-x:contain;
 		scrollbar-width:none;
-		margin:16px 0 0 8px;
+		margin:-48px 0 0 8px;
 		padding-right:8px;
 		border-radius:8px 0 0 8px;
 		&::-webkit-scrollbar {
 			display:none;
 		}
+	}
+	/* 세로 스크롤 시 헤더 아래에 고정되는 제목 줄 : 표의 thead를 복사해 같은 자리에 겹침 (아래 10px은 그림자 영역) */
+	.tableHead {
+		position:sticky;
+		top:56px;
+		z-index:5;
+		overflow:hidden;
+		height:56px;
+		margin:8px 0 0 8px;
+		padding:8px 8px 10px 0;
+		background:linear-gradient(#fff, #fff) no-repeat 0 0 / 100% 16px;
+		pointer-events:none;
+	}
+	.table,
+	.tableHead {
 		table {
 			width:952px;
 			table-layout:fixed;
@@ -295,7 +315,7 @@
 		.noSearch {
 			display:flex;
 		}
-		.table,
+		.tableBox,
 		.swiperBtn {
 			display:none;
 		}
