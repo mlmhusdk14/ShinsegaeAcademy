@@ -24,7 +24,7 @@ if(document.querySelector('header .nav').scrollWidth >= 1280){
 };
 
 //플로팅 메뉴
-var flotingBtn = document.querySelector('.floting .close');
+var flotingBtn = document.querySelector('.floting:not([data-floating-menu]) .close');
 if(flotingBtn){
 	flotingBtn.addEventListener('click', function(e){
 		e.preventDefault();

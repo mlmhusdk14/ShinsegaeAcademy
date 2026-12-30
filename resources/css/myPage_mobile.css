@@ -642,6 +642,9 @@
 										border-color:#6A4F37;
 										background:#6A4F37 url(../images/arrow_right16w.svg) no-repeat right 12px center;
 									}
+									&.replay {
+										color:#6A4F37;
+									}
 									&.end {
 										color:#fff;
 									}
@@ -1086,4 +1089,10 @@
 		text-indent:-9999em;
 		background:url(../images/icon_xmark.png) no-repeat 50% 50%;
 	}
+}
+
+.myLearning .coming[hidden],
+.maInfo .lectureList > div[hidden],
+.maInfo .mySchedule p[hidden] {
+	display:none !important;
 }

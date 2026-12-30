@@ -1,0 +1,88 @@
+/* PC 플로팅 메뉴 */
+.floting {
+	position:fixed;
+	z-index:99;
+	right:max(65px, calc(50% - 895px));
+	bottom:48px;
+	display:flex;
+	flex-direction:column;
+	align-items:flex-end;
+	gap:16px;
+	pointer-events:none;
+}
+.floting > div {
+	display:flex;
+	flex-direction:column;
+	gap:4px;
+	margin-bottom:-8px;
+	pointer-events:auto;
+	max-height:calc(100dvh - 176px);
+	overflow-y:auto;
+}
+.floting.off > div {
+	display:none;
+}
+.floting a,
+.floting button {
+	display:block;
+	flex:none;
+	pointer-events:auto;
+	cursor:pointer;
+}
+.floting a {
+	width:120px;
+	height:52px;
+	border-radius:26px;
+}
+.floting a img {
+	display:block;
+	width:100%;
+	height:100%;
+}
+.floting a[aria-disabled] {
+	cursor:default;
+}
+.floting a:is(:hover, :focus-visible) {
+	filter:brightness(.96);
+}
+.floting a:focus-visible {
+	outline:2px solid #6A4F37;
+	outline-offset:-3px;
+}
+.floting button {
+	position:relative;
+	width:48px;
+	height:48px;
+	padding:0;
+	border:0;
+	border-radius:50%;
+	background:transparent;
+	text-indent:-9999px;
+}
+.floting .close {
+	background:url(../images/icon_float_close.png) no-repeat center top / 48px 49px;
+}
+.floting.off .close {
+	background-image:url(../images/icon_float_menu.svg);
+}
+.floting .top::before {
+	content:'';
+	position:absolute;
+	top:0;
+	left:-4px;
+	width:56px;
+	height:56px;
+	background:url(../images/icon_float_top.svg) no-repeat center / contain;
+	pointer-events:none;
+}
+.floting .top:is(:hover, :focus-visible)::before {
+	background-image:url(../images/icon_float_top_hover.png);
+}
+@media (max-height:292px) {
+	.floting {
+		bottom:8px;
+	}
+	.floting > div {
+		max-height:calc(100dvh - 136px);
+	}
+}
