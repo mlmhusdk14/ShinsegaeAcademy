@@ -36,7 +36,7 @@
 				div {
 					strong {
 						display:block;
-						color:#fff;
+						color:#EAE7E3;
 						font-size:12px;
 						font-weight:400;
 						line-height:18px;
@@ -44,7 +44,7 @@
 					}
 					em {
 						display:block;
-						color:#886D3A;
+						color:#D8B36F;
 						font-size:10px;
 						font-weight:400;
 						line-height:15px;
@@ -55,12 +55,12 @@
 					position:relative;
 					height:26px;
 					padding:0 8px 0 24px;
-					color:#A38348;
+					color:#D8B36F;
 					font-size:10px;
 					font-weight:400;
 					line-height:24px;
 					letter-spacing:3px;
-					border:1px solid #A38348;
+					border:1px solid #D8B36F;
 					&:before {
 						content:'';
 						position:absolute;
@@ -68,7 +68,7 @@
 						left:8px;
 						width:8px;
 						height:8px;
-						background:#A38348;
+						background:#D8B36F;
 					}
 				}
 			}
@@ -82,7 +82,7 @@
 				}
 				> em {
 					display:block;
-					color:#886D3A;
+					color:#D8B36F;
 					font-size:10px;
 					letter-spacing:3px;
 				}
@@ -93,9 +93,9 @@
 				align-items:center;
 				margin-top:auto;
 				padding-top:8px;
-				border-top:1px solid #886D3A;
+				border-top:1px solid #A38348;
 				dt {
-					color:#886D3A;
+					color:#D8B36F;
 					font-size:11px;
 				}
 				dd {
@@ -110,14 +110,6 @@
 						font-size:16px;
 						border:none;
 						background:none;
-						@supports (appearance: base-select) {
-							&::picker-icon {
-								background:url(../images/arrow_bottom24y.svg) no-repeat 50% 50%
-							}
-							option {
-								font-size:16px;
-							}
-						}
 					}
 				}
 			}

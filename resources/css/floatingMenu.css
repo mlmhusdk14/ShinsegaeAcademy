@@ -2,7 +2,8 @@
 .floting {
 	position:fixed;
 	z-index:99;
-	right:max(65px, calc(50% - 895px));
+	/* Keep the 56px TOP artwork in the outer gutter of the 1920px PC canvas. */
+	right:max(4px, calc((100% - 1920px) / 2 + 4px));
 	bottom:48px;
 	display:flex;
 	flex-direction:column;

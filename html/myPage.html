@@ -153,7 +153,7 @@
 						<li class="webHidden"><a href="#"><strong>로그인</strong></a></li>
 						<li><a href="#" class="login icon">마이페이지</a></li>
 						<li><a href="#" class="cart icon"><span>99</span></a></li>
-						<li class="webHidden"><a href="#" class="logout icon">로그아웃</a></li>
+						<li class="webHidden"><a href="index.html?auth=logged-out" class="logout icon">로그아웃</a></li>
 					</ul>
 				</div>
 				<p class="toggle">일상에<br>영감을 더하는 시간</p>
@@ -282,28 +282,28 @@
 							<h4>마이 콘텐츠</h4>
 							<ul>
 								<li class="on">
-									<a href="#">나의 현황</a>
+									<a href="myPage.html">나의 현황</a>
 								</li>
 								<li>
-									<a href="#">대기 내역<span>2</span></a>
+									<a href="myPageWaiting.html">대기 내역<span>2</span></a>
 								</li>
 								<li>
-									<a href="#">결제 내역<span>3</span></a>
+									<a href="myPagePayment.html">결제 내역<span>3</span></a>
 								</li>
 							</ul>
 							<h4>고객 지원</h4>
 							<ul>
 								<li>
-									<a href="#">고객정보 수정</a>
+									<a href="#" data-member-edit-link>고객정보 수정</a>
 								</li>
 								<li>
-									<a href="#">자녀고객 관리<span>99명</span></a>
+									<a href="myPageChildren.html">자녀고객 관리<span>99명</span></a>
 								</li>
 								<li>
-									<a href="#">로그인 보안설정</a>
+									<a href="myPagSecurity.html">로그인 보안설정</a>
 								</li>
 								<li>
-									<a href="#">로그아웃</a>
+									<a href="index.html?auth=logged-out">로그아웃</a>
 								</li>
 							</ul>
 						</div>
@@ -632,6 +632,7 @@
 	<script src="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.js"></script>
 	<script src="../resources/js/floatingMenu.js"></script>
 	<script src="../resources/js/common.js"></script>
+	<script src="../resources/js/myPage.js"></script>
 
 </body>
 

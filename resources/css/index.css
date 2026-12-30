@@ -2,6 +2,9 @@
 @import url("./floatingMenu.css");
 @import url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css");
 
+/* 로그아웃 메인에서는 회원 전용 정보와 게스트 정보의 표시 상태를 유지합니다. */
+#wrap [data-main-auth-only][hidden] { display:none !important; }
+
 html, body, div, span, applet, object, iframe,
 h1, h2, h3, h4, h5, h6, p, blockquote, pre,
 a, abbr, acronym, address, big, cite, code,
@@ -186,7 +189,6 @@ body, a {
 	position:relative;
 	width:100%;
 	min-width:1280px;
-	max-width:3440px;
 	margin:0 auto;
 	background:#FFFBF2;
 }
@@ -196,7 +198,6 @@ header {
 	position:relative;
 	width:100%;
 	min-width:1280px;
-	max-width:3440px;
 	height:100vh;
 	min-height:760px;
 	margin:0 auto;
@@ -231,6 +232,7 @@ header {
 	}
 	> div {
 		width:100%;
+		max-width:1920px;
 		margin:0 auto;
 		.nav {
 			display:flex;

@@ -6,13 +6,15 @@ main {
 .curation {
 	width:100%;
 	min-width:1280px;
-	max-width:1920px;
+	/* Full-width background; the inner content keeps the 1920px limit. */
+	max-width:none;
 	margin:56px auto 0;
 	padding:180px 0;
 	background:#FFFBF2;
 	transition:.5s;
 	> div {
 		width:100%;
+		max-width:1920px;
 		margin:0 auto;
 		> h3 {
 			font-size:64px;

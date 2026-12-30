@@ -1,0 +1,153 @@
+/* Authoritative mobile typography from Figma; loaded after page/layout styles. */
+body.mobileExperience, body.mobileExperience button, body.mobileExperience input, body.mobileExperience select, body.mobileExperience textarea {
+ font-family:"Pretendard Variable", Pretendard, "Helvetica Neue", "Malgun Gothic", sans-serif;
+ letter-spacing:-.2px;
+}
+#wrap.mobileExperience[data-mobile-page] .location h2 { font-size:16px; font-weight:600; line-height:23px; }
+#wrap.mobileExperience[data-mobile-page] .mobileBack { font-size:18px; font-weight:600; }
+#wrap.mobileExperience[data-mobile-page] .infoContent > h4,
+#wrap.mobileExperience[data-mobile-page] .checkoutListTitle h4,
+#wrap.mobileExperience[data-mobile-page] .refundLayout .listTitle h4,
+#wrap.mobileExperience[data-mobile-page] .paySearch .resid > h4 { font-size:18px; font-weight:600; line-height:23px; }
+#wrap.mobileExperience:is([data-mobile-page="paymentCheck"], [data-mobile-page="paymentInfo"]) .checkoutListTitle h4 { line-height:18px; }
+#wrap.mobileExperience:is([data-mobile-page="paymentCheck"], [data-mobile-page="paymentInfo"]) .checkoutListTitle h4 span { font-size:16px; font-weight:600; line-height:18px; }
+#wrap.mobileExperience[data-mobile-page="paymentComplete"] .checkoutListTitle h4 { line-height:18px; }
+#wrap.mobileExperience[data-mobile-page="paymentComplete"] .checkoutListTitle h4 span { font-size:16px; font-weight:600; line-height:18px; }
+#wrap.mobileExperience[data-mobile-page="paymentComplete"] .endTitle dt { font-size:18px; font-weight:600; line-height:25.2px; }
+#wrap.mobileExperience[data-mobile-page="paymentComplete"] .endTitle dd { font-size:14px; font-weight:400; line-height:19.6px; }
+#wrap.mobileExperience[data-mobile-page="paymentComplete"] .checkoutPaid { font-size:14px; font-weight:400; line-height:20px; }
+#wrap.mobileExperience[data-mobile-page="paymentComplete"] .checkoutPaid strong { font-size:20px; font-weight:600; line-height:22px; }
+#wrap.mobileExperience[data-mobile-page="paymentComplete"] .checkoutEndActions button { line-height:14px; }
+#wrap.mobileExperience[data-mobile-page] .lectureList .subject dt,
+#wrap.mobileExperience[data-mobile-page] .checkoutCourseInfo h5,
+#wrap.mobileExperience[data-mobile-page] .collection .bagList .subject dt,
+#wrap.mobileExperience[data-mobile-page] .courseHeader h5 { font-size:16px; font-weight:600; line-height:23px; }
+#wrap.mobileExperience[data-mobile-page] .lectureList .subject dd,
+#wrap.mobileExperience[data-mobile-page] .lectureList .subject dd span,
+#wrap.mobileExperience[data-mobile-page] .checkoutMeta,
+#wrap.mobileExperience[data-mobile-page] .courseMeta,
+#wrap.mobileExperience[data-mobile-page] .collection .bagList .subject dd span { font-size:12px; font-weight:400; line-height:17px; }
+#wrap.mobileExperience[data-mobile-page] .lectureList .subject > div > em,
+#wrap.mobileExperience[data-mobile-page] .checkoutBadges em,
+#wrap.mobileExperience[data-mobile-page] .courseBadges em { font-size:10px; font-weight:500; line-height:11px; }
+#wrap.mobileExperience[data-mobile-page] .lectureList .subject > div > em.online,
+#wrap.mobileExperience[data-mobile-page] .checkoutBadges em.online,
+#wrap.mobileExperience[data-mobile-page] .courseBadges em.online { font-weight:700; }
+#wrap.mobileExperience[data-mobile-page] .lectureList .btnWrap button,
+#wrap.mobileExperience[data-mobile-page] .collectionTop button,
+#wrap.mobileExperience[data-mobile-page] .chilList button,
+#wrap.mobileExperience[data-mobile-page] .collection .bagList .subject button,
+#wrap.mobileExperience[data-mobile-page] .collection .bagList .subject select,
+#wrap.mobileExperience[data-mobile-page] .checkoutEndActions button,
+#wrap.mobileExperience[data-mobile-page] .paySearch fieldset button { font-size:14px; font-weight:500; }
+#wrap.mobileExperience[data-mobile-page] .lectureList .btnWrap .price,
+#wrap.mobileExperience[data-mobile-page] .lectureList .btnWrap > dl > dt,
+#wrap.mobileExperience[data-mobile-page] .checkoutCoursePrice strong,
+#wrap.mobileExperience[data-mobile-page] .collection .bagList .price strong { font-size:16px; font-weight:600; line-height:23px; }
+#wrap.mobileExperience[data-mobile-page] .lectureList .btnWrap > dl > dd,
+#wrap.mobileExperience[data-mobile-page] .checkoutCoursePrice span { font-size:10px; font-weight:400; line-height:14px; }
+#wrap.mobileExperience[data-mobile-page] .collection .bagList .price span { font-size:10px; font-weight:400; line-height:12px; }
+#wrap.mobileExperience[data-mobile-page] .checkoutParticipants,
+#wrap.mobileExperience[data-mobile-page] .checkoutParticipants strong,
+#wrap.mobileExperience[data-mobile-page] .collection .bagList .subject > div span,
+#wrap.mobileExperience[data-mobile-page] .collection .bagList .subject > div strong,
+#wrap.mobileExperience[data-mobile-page] .collection .bagList .subject > div em { font-size:12px; line-height:17px; }
+#wrap.mobileExperience[data-mobile-page] .checkoutParticipants strong,
+#wrap.mobileExperience[data-mobile-page] .collection .bagList .subject > div strong,
+#wrap.mobileExperience[data-mobile-page] .collection .bagList .subject > div em { font-weight:600; }
+#wrap.mobileExperience[data-mobile-page] .collection .participantRow > strong,
+#wrap.mobileExperience[data-mobile-page] .collection .participantRow > em,
+#wrap.mobileExperience[data-mobile-page] .collection .participantRow > .participantHint { font-size:12px; font-weight:600; line-height:22px; }
+#wrap.mobileExperience[data-mobile-page] .collection .bagCheck label,
+#wrap.mobileExperience[data-mobile-page] .collection .bagCheck button { font-size:14px; font-weight:500; line-height:20px; }
+#wrap.mobileExperience[data-mobile-page] .guide li,
+#wrap.mobileExperience[data-mobile-page] .checkoutGuide li,
+#wrap.mobileExperience[data-mobile-page] .mobilePurchaseConsent .agree p { font-size:12px; font-weight:400; line-height:17px; }
+#wrap.mobileExperience[data-mobile-page] .mobilePurchaseConsent .agree label { font-size:14px; font-weight:500; line-height:20px; }
+#wrap.mobileExperience[data-mobile-page="paymentInfo"] .purchaseAgreementText strong { color:#222; font-weight:500; }
+#wrap.mobileExperience[data-mobile-page] .checkoutSummary .summarySpot,
+#wrap.mobileExperience[data-mobile-page] .lastPrice .spot { font-size:14px; font-weight:400; line-height:20px; }
+#wrap.mobileExperience[data-mobile-page] .checkoutSummary .total dt { font-size:16px; font-weight:600; line-height:23px; }
+#wrap.mobileExperience[data-mobile-page] .checkoutSummary .total dd { font-size:20px; font-weight:600; line-height:24px; }
+#wrap.mobileExperience[data-mobile-page] .checkoutSummary > button,
+#wrap.mobileExperience[data-mobile-page] .lastPrice > button { font-size:14px; font-weight:500; line-height:14px; }
+#wrap.mobileExperience[data-mobile-page] .checkoutSummary [data-selection-message] { font-size:12px; font-weight:400; line-height:17px; }
+#wrap.mobileExperience[data-mobile-page] #refundPayment .paymentHeading h4,
+#wrap.mobileExperience[data-mobile-page] #refundPayment .refundPoints h4 { font-size:16px; font-weight:600; line-height:23px; }
+#wrap.mobileExperience[data-mobile-page] #refundPayment .paymentHeading label { font-size:14px; font-weight:400; line-height:20px; }
+#wrap.mobileExperience[data-mobile-page] #refundPayment .paymentChoice small { font-size:12px; font-weight:400; line-height:17px; }
+#wrap.mobileExperience[data-mobile-page] #refundPayment .creditCardTitle { font-size:16px; font-weight:600; line-height:23px; }
+#wrap.mobileExperience[data-mobile-page] #refundPayment .paymentField > label { color:#888; font-size:14px; font-weight:600; line-height:17px; }
+#wrap.mobileExperience[data-mobile-page] #refundPayment .receiptSection > label,
+#wrap.mobileExperience[data-mobile-page] #refundPayment .useAllPoints { color:#222; font-size:14px; font-weight:400; line-height:20px; }
+#wrap.mobileExperience[data-mobile-page] #refundPayment input[type=text],
+#wrap.mobileExperience[data-mobile-page] #refundPayment select { font-size:14px; font-weight:500; line-height:15px; }
+#wrap.mobileExperience[data-mobile-page] #refundPayment button { font-size:14px; font-weight:500; line-height:14px; }
+#wrap.mobileExperience[data-mobile-page] #refundPayment .fieldHint { font-size:12px; font-weight:400; line-height:17px; }
+#wrap.mobileExperience[data-mobile-page] #refundPayment .pointsBalance { font-size:12px; font-weight:400; line-height:17px; }
+#wrap.mobileExperience[data-mobile-page] #refundPayment .pointsBalance strong { font-size:16px; font-weight:600; line-height:23px; }
+#wrap.mobileExperience[data-mobile-page="myPage"] .myLearning .member .rating strong { font-size:12px; font-weight:700; line-height:12px; letter-spacing:3px; }
+#wrap.mobileExperience[data-mobile-page="myPage"] .myLearning .member .rating em { margin-top:4px; font-size:10px; font-weight:400; line-height:10px; letter-spacing:3px; }
+#wrap.mobileExperience[data-mobile-page="myPage"] .myLearning .member .rating > span { font-size:10px; font-weight:400; line-height:12px; letter-spacing:3px; }
+#wrap.mobileExperience[data-mobile-page="myPage"] .myLearning .member > div:not(.rating) > strong { font-size:20px; font-weight:600; line-height:24px; }
+#wrap.mobileExperience[data-mobile-page="myPage"] .myLearning .member > dl dt { font-size:12px; font-weight:400; line-height:17px; }
+#wrap.mobileExperience[data-mobile-page="myPage"] .myLearning .member > dl select { font-size:16px; font-weight:600; line-height:23px; }
+#wrap.mobileExperience[data-mobile-page="myPage"] .state dl dt { font-size:14px; font-weight:400; line-height:17px; }
+#wrap.mobileExperience[data-mobile-page="myPage"] .state dl dd { display:flex; align-items:baseline; gap:2px; height:auto; font-size:12px; line-height:17px; }
+#wrap.mobileExperience[data-mobile-page="myPage"] .state dl dd strong { font-size:32px; font-weight:600; line-height:45px; }
+#wrap.mobileExperience[data-mobile-page="myPage"] .comingInfo dt,
+#wrap.mobileExperience[data-mobile-page="myPage"] .mySchedule li dt { font-size:16px; font-weight:600; line-height:23px; }
+#wrap.mobileExperience[data-mobile-page="myPage"] .mySchedule h5 { font-size:18px; font-weight:600; line-height:23px; }
+#wrap.mobileExperience[data-mobile-page="myPagSecurity"] .security h5 { font-size:18px; font-weight:600; line-height:18px; }
+#wrap.mobileExperience[data-mobile-page="myPagSecurity"] .security p { font-size:14px; font-weight:400; line-height:17px; }
+#wrap.mobileExperience[data-mobile-page="myPagSecurity"] .security > div > label { font-size:12px; font-weight:400; line-height:20px; }
+#wrap.mobileExperience[data-mobile-page="myPagQna"] .qna h5 { font-size:16px; font-weight:600; line-height:23px; }
+#wrap.mobileExperience[data-mobile-page="myPagQna"] .qna fieldset dt { font-size:14px; font-weight:600; line-height:20px; }
+#wrap.mobileExperience[data-mobile-page="myPagQna"] .qna fieldset input,
+#wrap.mobileExperience[data-mobile-page="myPagQna"] .qna fieldset select,
+#wrap.mobileExperience[data-mobile-page="myPagQna"] .qna fieldset textarea { font-size:14px; font-weight:500; line-height:20px; }
+#wrap.mobileExperience[data-mobile-page] footer .footMenu a { font-size:13px; font-weight:500; line-height:21px; }
+#wrap.mobileExperience[data-mobile-page] footer .copy li { font-size:11px; font-weight:500; line-height:18px; }
+body.mobileExperience .popup.historyPopup h5 { font-size:16px; font-weight:600; line-height:23px; }
+body.mobileExperience .popup.historyPopup.checkoutBenefitPopup .benefitIntro h6 { font-size:16px; font-weight:600; line-height:22.4px; }
+body.mobileExperience .popup.historyPopup.checkoutBenefitPopup .benefitDescription { font-size:12px; font-weight:400; line-height:16.8px; }
+body.mobileExperience .popup.historyPopup.checkoutBenefitPopup .benefitTiers dt,
+body.mobileExperience .popup.historyPopup.checkoutBenefitPopup .benefitCourses li { font-size:14px; font-weight:400; line-height:20px; }
+body.mobileExperience .popup.historyPopup.checkoutBenefitPopup .benefitTiers dd { font-size:15px; font-weight:500; line-height:20px; }
+body.mobileExperience .popup.historyPopup.checkoutBenefitPopup .popContents > .benefitNotice { font-size:11px; font-weight:400; line-height:15px; }
+body.mobileExperience .popup.historyPopup .popContents > p,
+body.mobileExperience .popup.historyPopup .consent li,
+body.mobileExperience .popup.historyPopup .consent p { font-size:12px; font-weight:400; line-height:17px; }
+body.mobileExperience .popup.historyPopup.childCustomerPopup .maxHeight > p { font-size:12px; font-weight:400; line-height:17px; }
+body.mobileExperience .popup.historyPopup th { font-size:12px; font-weight:400; line-height:17px; }
+body.mobileExperience .popup.historyPopup td { font-size:14px; font-weight:400; line-height:20px; }
+body.mobileExperience .popup.historyPopup .children dt { font-size:12px; font-weight:400; line-height:17px; }
+body.mobileExperience .popup.historyPopup .children label,
+body.mobileExperience .popup.historyPopup .children dd { font-size:14px; font-weight:400; line-height:20px; }
+body.mobileExperience .popup.historyPopup.childCustomerPopup .children dt { font-size:14px; font-weight:600; line-height:20px; }
+body.mobileExperience .popup.historyPopup.childCustomerPopup .children dd,
+body.mobileExperience .popup.historyPopup.childCustomerPopup .children label { font-size:15px; font-weight:500; line-height:20px; }
+body.mobileExperience .popup.historyPopup .radioWrap label { font-size:14px; font-weight:500; line-height:20px; }
+body.mobileExperience .popup.historyPopup .btnWrap button,
+body.mobileExperience .popup.historyPopup .children > button,
+body.mobileExperience .popup.historyPopup .chilAdd button { display:inline-flex; align-items:center; justify-content:center; font-size:14px; font-weight:500; line-height:14px; }
+body.mobileExperience .popup.historyPopup input[type=text],
+body.mobileExperience .popup.historyPopup input[type=password],
+body.mobileExperience .popup.historyPopup select { font-size:14px; font-weight:500; line-height:15px; }
+body.mobileExperience #refundPointPopup .point dt { font-size:14px; font-weight:600; line-height:17px; }
+body.mobileExperience #refundPointPopup #refundLookupCard,
+body.mobileExperience #refundPointPopup #refundPointPassword { font-size:14px; font-weight:500; line-height:15px; }
+body.mobileExperience #refundPointPopup #refundLookupPoints { font-size:14px; font-weight:500; line-height:14px; }
+body.mobileExperience #refundPointPopup .point dd { font-size:16px; font-weight:500; line-height:23px; }
+body.mobileExperience #refundPointPopup #refundLookupBalance { font-weight:600; }
+#wrap.mobileExperience[data-mobile-page] .lectureList .day strong { font-size:22px; font-weight:700; line-height:26px; }
+#wrap.mobileExperience[data-mobile-page] .lectureList .day em { font-size:10px; font-weight:400; line-height:10px; }
+#wrap.mobileExperience[data-mobile-page] .lectureList .day span { font-size:10px; font-weight:400; line-height:11px; }
+body.mobileExperience .popup.historyPopup .consent h5 { font-size:14px; font-weight:600; line-height:20px; }
+body.mobileExperience .popup.historyPopup .children dt { font-size:14px; font-weight:600; line-height:20px; }
+body.mobileExperience option { font-size:14px; font-weight:400; line-height:20px; }
+
+#wrap.mobileExperience[data-mobile-page] #refundPayment .pointsBalanceLabel { font-size:14px; font-weight:400; line-height:20px; }
+#wrap.mobileExperience[data-mobile-page] #refundPayment .pointsBalanceValue,
+#wrap.mobileExperience[data-mobile-page] #refundPayment .pointsBalanceValue strong { font-size:16px; line-height:20px; }
+#wrap.mobileExperience[data-mobile-page] #refundPayment .pointsBalanceValue { font-weight:500; }
