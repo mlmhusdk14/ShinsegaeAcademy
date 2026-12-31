@@ -1,27 +1,5 @@
 
-// 메인 메뉴
-var navBtn = document.querySelectorAll('header .activeSub > li > a');
-var navSub = document.querySelectorAll('header .activeSub > li > div');
-if(document.querySelector('header .nav').scrollWidth >= 1280){
-	navBtn.forEach(function(el, idx) {
-		el.addEventListener('mouseenter', function(e){
-			navSub.forEach(function(e,ix){
-				if(idx == ix) {
-					e.classList.add('on');
-				} else {
-					e.classList.remove('on');
-				}
-			});
-		});
-	});
-
-	document.querySelector('header').addEventListener('mouseleave', function(e){
-		console.log('a');
-		navSub.forEach(function(el){
-			el.classList.remove('on');
-		})
-	});
-};
+// GNB 메뉴 동작은 gnb.js에서 공통 처리합니다.
 
 //플로팅 메뉴
 var flotingBtn = document.querySelector('.floting:not([data-floating-menu]) .close');
