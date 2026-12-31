@@ -13,10 +13,14 @@
 	<link rel="stylesheet" href="../resources/css/paymentCheck_mobile.css" />
 
 	<title>신세계 아카데미</title>
+	<link rel="stylesheet" href="../resources/css/myPageHistoryPopups.css" />
+	<link rel="stylesheet" href="../resources/css/mobileExperience.css" />
+
+	<link rel="stylesheet" href="../resources/css/mobileTypography.css" />
 </head>
 
-<body>
-	<div id="wrap">
+<body class="mobileExperience">
+	<div id="wrap" class="mobileExperience mobileCheckout" data-mobile-page="paymentCheck">
 		<header>
 			<div>
 				<div class="nav">
@@ -211,116 +215,113 @@
 			</div>
 			<div class="paymentCheck">
 				<ul class="flow">
-					<li class="complete"><span>1</span>신청정보 확인</li>
-					<li><span>2</span>결제 정보 입력</li>
-					<li><span>3</span>신청완료</li>
+				<li class="complete"><span>1</span>신청 정보 확인</li>
+				<li><span>2</span>결제 정보 입력</li>
+				<li><span>3</span>신청 완료</li>
 				</ul>
-				<div>
-					<div class="list">
-						<div class="listTitle">
-							<h4>본점<span>겨울<em>99</em></span></h4>
-							<button type="button">마이컬렉션으로 돌아가기</button>
-						</div>
-						<ul>
-							<li>
-								<div class="subject">
-									<span><em>아카데미</em></span>
-									<dl>
-										<dt>내 몸과 가까워지는 클래식 매트 필라테스</dt>
-										<dd><span>12.02 − 01.20</span><span>수 10:32 − 02:00</span><span>8회</span><span>박지윤</span></dd>
-									</dl>
-								</div>
-								<div class="price">
-									<strong>45,000원</strong>
-									<span>참가비</span>
-								</div>
-							</li>
-							<li>
-								<div class="subject">
-									<span><em>아카데미</em></span>
-									<dl>
-										<dt>내 몸과 가까워지는 클래식 매트 필라테스</dt>
-										<dd><span>12.02 − 01.20</span><span>수 10:32 − 02:00</span><span>8회</span><span>박지윤</span></dd>
-									</dl>
-									<div>
-										<strong>참여하는 분</strong>
-										<div>
-											<span>본인</span>
-											<strong>이세계</strong>
-											<span>자녀</span>
-											<strong>2인</strong>
-										</div>
-									</div>
-								</div>
-								<div class="price">
-									<strong>45,000원</strong>
-									<span>수강료 300,000원+준비물 987,000원</span>
-								</div>
-							</li>
-							<li>
-								<div class="subject">
-									<span><em>아카데미</em></span>
-									<dl>
-										<dt>내 몸과 가까워지는 클래식 매트 필라테스</dt>
-										<dd><span>12.02 − 01.20</span><span>수 10:32 − 02:00</span><span>8회</span><span>박지윤</span></dd>
-									</dl>
-									<div>
-										<strong>참여하는 분</strong>
-										<div>
-											<span>본인</span>
-											<strong>이세계</strong>
-											<span>자녀</span>
-											<strong>홍마음(7세), 홍자녀(5세)</strong>
-										</div>
-									</div>
-								</div>
-								<div class="price">
-									<strong>45,000원</strong>
-									<span>수강료 300,000원+준비물 987,000원</span>
-								</div>
-							</li>
-							<li class="salon">
-								<div class="subject">
-									<span><em>살롱</em></span>
-									<dl>
-										<dt>내 몸과 가까워지는 클래식 매트 필라테스</dt>
-										<dd><span>12.02 − 01.20</span><span>수 10:32 − 02:00</span><span>8회</span><span>박지윤</span></dd>
-									</dl>
-								</div>
-								<div class="price">
-									<strong>45,000원</strong>
-									<span>참가비</span>
-								</div>
-							</li>
-						</ul>
-						<div class="guide">
-							<ul>
-								<li>참여하는 분을 바꾸려면 마이컬렉션으로 돌아가 다시 선택해 주십시오.</li>
-								<li>연락처가 틀리거나 문자 수신을 거부하면 휴강·변경 안내를 받지 못할 수 있습니다.</li>
-								<li>최소 정원에 못 미치거나 사정이 생기면 콘텐츠가 폐강될 수 있습니다.</li>
-							</ul>
-						</div>
-					</div>
-					<div class="lastPrice">
-						<h6>결제예정금액</h6>
-						<div>본점 겨울<span>3개</span></div>
-						<dl>
-							<dt>참가비</dt>
-							<dd>60,000원</dd>
-						</dl>
-						<dl>
-							<dt>재료비</dt>
-							<dd>30,000원</dd>
-						</dl>
-						<dl class="total">
-							<dt>총 결제예정 금액</dt>
-							<dd>90,000원</dd>
-						</dl>
-						<button type="button">결제하기</button>
-						<p>한 번에 하나의 점포 또는 시즌만 결제할 수 있습니다.</p>
-					</div>
+				<div class="checkoutLayout">
+				<div class="checkoutMain">
+				<div class="checkoutListTitle">
+				<h4>본점<span>겨울<em>5</em></span>
+				</h4><button type="button" data-go="collection_mobile.html">마이컬렉션으로 돌아가기</button>
 				</div>
-			</div>
+				<ul class="checkoutCourses">
+				<li class="academy">
+				<div class="checkoutCourseInfo">
+				<div class="checkoutBadges"><em>아카데미</em>
+				</div>
+				<h5>내 몸과 가까워지는 클래식 매트 필라테스</h5>
+				<div class="checkoutMeta"><span>12.02 − 01.20</span><span>수 10:30 − 12:00</span><span>8회</span><span>박지윤</span>
+				</div>
+				</div>
+				<div class="checkoutCoursePrice"><strong>87,000원</strong><span>참가비</span>
+				</div>
+				</li>
+				<li class="academy">
+				<div class="checkoutCourseInfo">
+				<div class="checkoutBadges"><em>아카데미</em>
+				</div>
+				<h5>프라이빗 와인 살롱 : 부르고뉴의 겨울</h5>
+				<div class="checkoutMeta"><span>12.02 − 01.20</span><span>수 10:30 − 12:00</span><span>8회</span><span>박지윤</span>
+				</div>
+				<div class="checkoutParticipants"><span>참여하는 분</span>
+				<div><span>본인</span><strong>이세계</strong><i aria-hidden="true"></i><span>동반</span><strong>2인</strong>
+				</div>
+				</div>
+				</div>
+				<div class="checkoutCoursePrice"><strong>87,000원</strong><span>참가비 300,000원 + 준비물 987,000원</span>
+				</div>
+				</li>
+				<li class="academy">
+				<div class="checkoutCourseInfo">
+				<div class="checkoutBadges"><em>아카데미</em>
+				</div>
+				<h5>아이와 함께 굽는 크리스마스 쿠키</h5>
+				<div class="checkoutMeta"><span>12.02 − 01.20</span><span>수 10:30 − 12:00</span><span>8회</span><span>박지윤</span>
+				</div>
+				<div class="checkoutParticipants"><span>참여하는 분</span>
+				<div><span>본인</span><strong>이세계</strong><i aria-hidden="true"></i><span>자녀</span><strong>홍마음(7세), 홍자녀(5세)</strong>
+				</div>
+				</div>
+				</div>
+				<div class="checkoutCoursePrice"><strong>87,000원</strong><span>참가비 300,000원 + 준비물 987,000원</span>
+				</div>
+				</li>
+				<li class="salon">
+				<div class="checkoutCourseInfo">
+				<div class="checkoutBadges"><em>살롱</em>
+				</div>
+				<h5>살롱 드 아트: 컬렉터와 함께 보는 동시대 회화</h5>
+				<div class="checkoutMeta"><span>12.02 − 01.20</span><span>수 10:30 − 12:00</span><span>8회</span><span>박지윤</span>
+				</div>
+				</div>
+				<div class="checkoutCoursePrice"><strong>87,000원</strong><span>참가비</span>
+				</div>
+				</li>
+				<li class="salon">
+				<div class="checkoutCourseInfo">
+				<div class="checkoutBadges"><em>살롱</em><em class="online">Online</em>
+				</div>
+				<h5>살롱 드 아트: 컬렉터와 함께 보는 동시대 회화</h5>
+				<div class="checkoutMeta"><span>abcde(******)</span><span>12.02 − 01.20</span><span>수 10:30 − 12:00</span><span>1회</span><span>박지윤</span>
+				</div>
+				</div>
+				<div class="checkoutCoursePrice"><strong>87,000원</strong><span>참가비</span>
+				</div>
+				</li>
+				</ul>
+				<div class="checkoutGuide">
+				<ul>
+				<li>참여하는 분을 바꾸려면 마이컬렉션으로 돌아가 다시 선택해 주세요.</li>
+				<li>연락처가 틀리거나 문자 수신을 거부하면 휴강·변경 안내를 받지 못할 수 있습니다.</li>
+				<li>최소 정원에 못 미치거나 사정이 생기면 콘텐츠가 폐강될 수 있습니다.</li>
+				</ul>
+				</div>
+				</div>
+				<aside class="checkoutSummary">
+				<h6>결제예정금액</h6>
+				<div class="summarySpot" data-summary-spot>본점 겨울<span>5개</span>
+				</div>
+				<dl>
+				<dt>참가비</dt>
+				<dd data-summary-fee>60,000원</dd>
+				</dl>
+				<dl>
+				<dt>재료비</dt>
+				<dd>30,000원</dd>
+				</dl>
+				<dl class="total">
+				<dt>총 결제예정 금액</dt>
+				<dd data-summary-total>90,000원</dd>
+				</dl><button type="button" data-go="paymentInfo_mobile.html">다음 단계</button>
+				<!-- [개발 시 삭제] 아래 checkoutBenefits 영역은 퍼블리싱 검수용 팝업 확인 버튼입니다. 실제 서비스 UI가 아니므로 팝업 호출 로직 연동 후 이 영역 전체를 삭제해 주세요. 팝업 본체는 유지합니다. -->
+				<div class="checkoutBenefits">
+					<button type="button" data-popup-open="checkoutVipPopup">[팝업확인] VIP 할인안내</button>
+					<button type="button" data-popup-open="checkoutVoucherPopup">[팝업확인] 무료수강권 사용안내</button>
+				</div>
+				</aside>
+				</div>
+				</div>
 			<div class="floting off">
 				<div>
 					<a href="#">수강신청 하기</a>
@@ -369,57 +370,72 @@
 		</footer>
 	</div>
 
-	<div class="popup style01">
-		<div>
-			<div class="popContents">
-				<h5>VIP 할인안내</h5>
-				<div class="content">
-					<h6>VIP 무료수강 혜택을 사용하시겠습니까?</h6>
-					<p>15만원 이하의 원데이 클래스에 적용되며,<br>재료·교재비는 별도입니다.</p>
-					<div class="vipInfo">
-						<dl>
-							<dt>레드, 에메랄드, 골드, 플래티넘, 다이아몬드</dt>
-							<dd>연 <span>1</span>회</dd>
-						</dl>
-						<dl>
-							<dt>블랙다이아몬드, 트리니티</dt>
-							<dd>연 <span>2</span>회</dd>
-						</dl>
-					</div>
-					<p class="small">본 강좌에 혜택 미사용 시, 다른 강좌 신청 시 적용 가능<br>사용 기간: 매년 2월 1일 ~ 12월 31일</p>
-				</div>
-			</div>
-			<div class="btnWrap line">
-				<button type="button" class="cancel">취소</button>
-				<button type="button">확인</button>
-			</div>
-			<button type="button">닫기</button>
-		</div>
-	</div>
-	
-	<div class="popup style01">
-		<div>
-			<div class="popContents">
-				<h5>무료수강권 이용안내</h5>
-				<div class="content">
-					<h6>VIP 무료수강 혜택적용대상 콘텐츠는<br><strong>개별신청</strong>만 가능합니다.</h6>
-					<p>VIP 무료수강 혜택 적용 대상 콘텐츠가 포함되어 있습니다.</p>
-					<ul>
-						<li>내몸과 가까워지는 필라테스</li>
-						<li>실전투자 100분 명강의</li>
-					</ul>
-					<p class="small">확인을 선택하시면 무료수강 대상 콘텐츠를 제외한<br>나머지 콘텐츠만 결제 진행합니다.</p>
-				</div>
-			</div>
-			<div class="btnWrap line">
-				<button type="button" class="cancel">취소</button>
-				<button type="button">확인</button>
-			</div>
-			<button type="button">닫기</button>
-		</div>
-	</div>
 
+
+
+
+<div id="checkoutVipPopup" class="popup style01 historyPopup checkoutBenefitPopup" style="width:330px; display:none;">
+		<div>
+			<div class="popupHeader">
+				<h5>무료수강권 사용 안내</h5>
+				<button type="button" data-popup-close aria-label="팝업 닫기">닫기</button>
+			</div>
+			<div class="popContents">
+				<div class="benefitIntro">
+					<h6>VIP 무료수강 혜택을 사용하시겠습니까?</h6>
+					<div class="benefitDescription">
+						<p>15만원 이하의 원데이 클래스에 사용 가능하며,<br>재료·교재비는 별도입니다.</p>
+						<p>해당 콘텐츠에 혜택 미사용 시,<br>다른 콘텐츠에 적용 가능합니다.<br>(사용 기간 : 매년 2월 1일 ~ 12월 31일)</p>
+					</div>
+				</div>
+				<div class="benefitTiers">
+					<dl>
+						<dt>트리니티 · 블랙다이아몬드</dt>
+						<dd>연 2회</dd>
+					</dl>
+					<dl>
+						<dt>다이아몬드 · 플래티넘 · 골드 ·<br>에메랄드 · 정규 레드</dt>
+						<dd>연 1회</dd>
+					</dl>
+				</div>
+				<p class="benefitNotice">확인 선택 시 무료수강권이 사용되며,<br>취소 선택 시 일반 결제로 진행됩니다.</p>
+			</div>
+			<div class="btnWrap line">
+				<button type="button" class="cancel">취소</button>
+				<button type="button">확인</button>
+			</div>
+		</div>
+	</div>
+<div id="checkoutVoucherPopup" class="popup style01 historyPopup checkoutBenefitPopup" style="width:330px; display:none;">
+		<div>
+			<div class="popupHeader">
+				<h5>무료수강권 사용 안내</h5>
+				<button type="button" data-popup-close aria-label="팝업 닫기">닫기</button>
+			</div>
+			<div class="popContents">
+				<div class="benefitIntro">
+					<h6>무료수강권 콘텐츠는 콘텐츠별<br><strong>개별신청</strong>만 가능합니다.</h6>
+					<div class="benefitDescription">
+						<p>선택하신 콘텐츠 중<br>무료수강권 사용 가능 콘텐츠가 있습니다.</p>
+					</div>
+				</div>
+				<ul class="benefitCourses">
+					<li>내몸과 가까워지는 필라테스</li>
+					<li>실전투자 100분 명강의</li>
+				</ul>
+				<p class="benefitNotice">확인 선택 시 전체 일반 결제로 진행됩니다.</p>
+			</div>
+			<div class="btnWrap line">
+				<button type="button" class="cancel">취소</button>
+				<button type="button">확인</button>
+			</div>
+		</div>
+	</div>
 	<script src="../resources/js/common_mobile.js"></script>
+
+	<script src="../resources/js/pcCheckout.js"></script>
+	<script src="../resources/js/mobileExperience.js"></script>
+	<script src="../resources/js/myPageHistory.js"></script>
 
 	<script src="../resources/js/mobileFloating.js"></script>
 

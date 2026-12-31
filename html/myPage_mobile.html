@@ -13,10 +13,14 @@
 	<link rel="stylesheet" href="../resources/css/myPage_mobile.css" />
 
 	<title>신세계 아카데미</title>
+	<link rel="stylesheet" href="../resources/css/myPageHistoryPopups.css" />
+	<link rel="stylesheet" href="../resources/css/mobileExperience.css" />
+
+	<link rel="stylesheet" href="../resources/css/mobileTypography.css" />
 </head>
 
-<body>
-	<div id="wrap">
+<body class="mobileExperience">
+	<div id="wrap" class="mobileExperience mobileCheckout" data-mobile-page="myPage">
 		<header>
 			<div>
 				<div class="nav">
@@ -234,7 +238,7 @@
 							</dd>
 						</dl>
 					</div>
-					<div class="learning"> 
+					<div class="learning">
 						<div class="state">
 							<dl>
 								<dt>신청 내역</dt>
@@ -249,6 +253,7 @@
 								<dd><strong>99</strong>개</dd>
 							</dl>
 						</div>
+						<!-- 상세보기: 현재는 공통 퍼블리싱 상세 화면으로 연결합니다. 개발 연동 시 각 버튼의 data-content-detail에 해당 콘텐츠의 실제 상세 URL을 설정하세요. -->
 						<div class="coming">
 							<div class="comingDay">
 								<span>다음 일정</span>
@@ -265,7 +270,7 @@
 									<strong>오늘 14:00</strong>
 									<span>시작</span>
 								</div>
-								<button type="button">상세 보기</button>
+								<button type="button" data-content-detail="classDetail_mobile.html">상세 보기</button>
 							</div>
 						</div>
 						<div class="coming none" hidden>
@@ -276,6 +281,17 @@
 					</div>
 				</div>
 			</div>
+			<ul class="mobileAccountTabs" aria-label="마이페이지 메뉴">
+							<li class="on">
+								<a href="myPage_mobile.html" aria-current="page">나의 현황</a>
+							</li>
+							<li>
+								<a href="myPageWaiting_mobile.html">대기 내역<span>2</span></a>
+							</li>
+							<li>
+								<a href="myPagePayment_mobile.html">결제 내역<span>3</span></a>
+							</li>
+						</ul>
 			<div class="maInfo">
 				<div>
 					<nav>
@@ -310,17 +326,7 @@
 						</div>
 					</nav>
 					<div class="infoContent">
-						<ul class="blind">
-							<li class="on">
-								<a href="#">나의 현황</a>
-							</li>
-							<li>
-								<a href="#">대기 내역<span>2</span></a>
-							</li>
-							<li>
-								<a href="#">결제 내역<span>3</span></a>
-							</li>
-						</ul>
+
 						<h4>신청 내역<span>99</span></h4>
 						<div class="lectureList">
 							<div hidden>
@@ -346,7 +352,7 @@
 									</div>
 									<div class="btnWrap">
 										<div>
-											<button type="button">상세 보기</button>
+											<button type="button" data-content-detail="classDetail_mobile.html">상세 보기</button>
 										</div>
 									</div>
 								</li>
@@ -426,7 +432,7 @@
 									</div>
 									<div class="btnWrap">
 										<div>
-											<button type="button">상세 보기</button>
+											<button type="button" data-content-detail="classDetail_mobile.html">상세 보기</button>
 										</div>
 									</div>
 								</li>
@@ -445,7 +451,7 @@
 									</div>
 									<div class="btnWrap">
 										<div>
-											<button type="button">상세 보기</button>
+											<button type="button" data-content-detail="classDetail_mobile.html">상세 보기</button>
 										</div>
 									</div>
 								</li>
@@ -575,9 +581,6 @@
 						<a href="#">로그인 보안설정</a>
 					</li>
 					<li>
-						<a href="#">문의하기</a>
-					</li>
-					<li>
 						<a href="#">로그아웃</a>
 					</li>
 				</ul>
@@ -629,10 +632,14 @@
 			<a href="#" class="blind">TOP</a>
 		</footer>
 	</div>
-	
+
 	<script src="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.js"></script>
 	<script src="../resources/js/common_mobile.js"></script>
 	<script src="../resources/js/myPage.js"></script>
+
+	<script src="../resources/js/pcCheckout.js"></script>
+	<script src="../resources/js/mobileExperience.js"></script>
+	<script src="../resources/js/myPageHistory.js"></script>
 
 	<script src="../resources/js/mobileFloating.js"></script>
 
