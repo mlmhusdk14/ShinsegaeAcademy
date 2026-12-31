@@ -120,6 +120,7 @@ select {
 			width:20px;
 			height:20px;
 			background:url(../images/icon_picker.png) no-repeat 50% 50%;
+			transform-origin:50% 11px;
 			transition:rotate 0.2s ease-out;
 		}
 		&:open::picker-icon {
@@ -698,9 +699,20 @@ main {
 						padding-right:22px;
 						font-size:15px;
 						color:#A8843C;
-						background:url(../images/arrow_bottom16y.svg) no-repeat 100% 50%;
-						&.on {
-							background:url(../images/arrow_top16y.svg) no-repeat 100% 50%;
+						&:after {
+							content:'';
+							position:absolute;
+							top:50%;
+							right:0;
+							width:16px;
+							height:16px;
+							margin-top:-8px;
+							background:url(../images/arrow_bottom16y.svg) no-repeat 50% 50%;
+							transform-origin:50% 8.5px;
+							transition:.5s;
+						}
+						&.on:after {
+							transform:rotate(180deg);
 						}
 					}
 					ul {
@@ -736,6 +748,7 @@ main {
 							width:16px;
 							height:16px;
 							background:url(../images/icon_picker.png) no-repeat 50% 50%;
+							transform-origin:50% 9px;
 							transition:rotate 0.2s ease-out;
 						}
 						&:open::picker-icon {

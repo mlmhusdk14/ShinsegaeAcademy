@@ -236,6 +236,7 @@
 							width:24px;
 							height:24px;
 							background:url(../images/arrow_bottom24g.svg) no-repeat 50% 50%;
+							transition:.5s;
 						}
 					}
 					&::details-content {
@@ -251,7 +252,7 @@
 						}
 						summary {
 							&:after {
-								background:url(../images/arrow_top24g.svg) no-repeat 50% 50%;
+								transform:translateY(-50%) rotate(180deg);
 							}
 						}
 					}

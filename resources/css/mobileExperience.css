@@ -49,7 +49,7 @@
 #wrap.mobileExperience .myLearning .member .rating span::before { top:50%; transform:translateY(-50%); background:#A38348; }
 #wrap.mobileExperience .myLearning .member > dl { border-color:#A38348; }
 #wrap.mobileExperience .myLearning .member > dl dd { position:relative; align-items:center; min-width:0; max-width:calc(100% - 100px); }
-#wrap.mobileExperience .myLearning .memberStoreArrow { position:absolute; top:50%; right:0; z-index:1; display:block; width:16px; height:16px; transform:translateY(-50%); transition:transform .2s ease-out; pointer-events:none; }
+#wrap.mobileExperience .myLearning .memberStoreArrow { position:absolute; top:50%; right:0; z-index:1; display:block; width:16px; height:16px; transform:translateY(-50%); transform-origin:50% 8.5px; transition:transform .2s ease-out; pointer-events:none; }
 #wrap.mobileExperience .myLearning .member > dl dd:has(select:open) > .memberStoreArrow { transform:translateY(-50%) rotate(180deg); }
 #wrap.mobileExperience .myLearning .member > dl select { display:block; max-width:100%; height:24px; padding:0 20px 0 0; color:#fff; background:none; border:0; border-radius:0; text-align:right; text-align-last:right; }
 #wrap.mobileExperience .myLearning .member > dl select::picker-icon { display:none; }

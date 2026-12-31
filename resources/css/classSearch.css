@@ -325,12 +325,12 @@
 					.fillterClose {
 						color:#666;
 						&:before {
-							background-image:url(../images/icon_fillter.svg);
+							background-image:url(../images/classSearch_fold16.svg);
 						}
 					}
 					.reset {
 						&:before {
-							background-image:url(../images/icon_reset.svg);
+							background-image:url(../images/classSearch_reset16.svg);
 						}
 						&:hover:before {
 							transform:rotate(180deg);
@@ -349,6 +349,7 @@
 						&::picker-icon {
 							width:24px;
 							height:24px;
+							transform-origin:50% 13px;
 						}
 						&:last-of-type {
 							flex:1;
@@ -600,7 +601,9 @@
 						width:16px;
 						height:16px;
 						background:url(../images/arrow_top16y.svg) no-repeat 50% 50%;
-						transform:rotate(180deg);
+						/* 화살표 회전 통일 : 열 때 시계, 닫을 때 반시계 방향 */
+						transform:rotate(-180deg);
+						transform-origin:50% 8.5px;
 						transition:.4s ease-in-out;
 					}
 				}
@@ -912,6 +915,7 @@
 							width:16px;
 							height:16px;
 							background:url(../images/icon_picker.png) no-repeat 50% 50%;
+							transform-origin:50% 9px;
 							transition:rotate 0.2s ease-out;
 						}
 						&:open::picker-icon {

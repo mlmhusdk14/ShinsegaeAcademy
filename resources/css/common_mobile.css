@@ -127,6 +127,7 @@ select {
 			width:20px;
 			height:20px;
 			background:url(../images/icon_picker.png) no-repeat 50% 50%;
+			transform-origin:50% 11px;
 			transition:rotate 0.2s ease-out;
 		}
 		&:open::picker-icon {
@@ -417,9 +418,14 @@ body, a {
 	display:none !important;
 }
 
+/* 내용이 짧아도 푸터는 화면 하단에 배치 */
 #wrap {
 	position:relative;
+	display:flex;
+	flex-direction:column;
 	width:100%;
+	min-height:100vh;
+	min-height:100dvh;
 	padding-bottom:49px;
 	overflow:hidden;
 }
@@ -565,11 +571,12 @@ header {
 								width:48px;
 								height:48px;
 								background:url(../images/mobile_arrow_top01.svg) no-repeat right 20px center;
+								transform-origin:20px 50%;
 								transition:.5s;
 							}
 							&.on {
 								&:after {
-									transform:translateX(-8px) rotate(180deg);
+									transform:rotate(180deg);
 								}
 							}
 						}
@@ -781,6 +788,7 @@ main {
 							width:16px;
 							height:16px;
 							background:url(../images/icon_picker.png) no-repeat 50% 50%;
+							transform-origin:50% 9px;
 							transition:rotate 0.2s ease-out;
 						}
 						&:open::picker-icon {
@@ -1093,6 +1101,7 @@ main {
 /**************************** footer ****************************/
 footer {
 	position:relative;
+	margin-top:auto;
 	background:#232323;
 	> div {
 		width:100vw;

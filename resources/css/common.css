@@ -125,6 +125,7 @@ select {
 			width:20px;
 			height:20px;
 			background:url(../images/select_picker24.svg) no-repeat 50% 50%;
+			transform-origin:50% 11px;
 			transition:rotate 0.2s ease-out;
 		}
 		&:open::picker-icon {
@@ -999,6 +1000,7 @@ main {
 						width:16px;
 						height:16px;
 						background:url(../images/icon_picker.png) no-repeat 50% 50%;
+						transform-origin:50% 9px;
 						transition:rotate 0.2s ease-out;
 					}
 					&:open::picker-icon {
@@ -1310,6 +1312,7 @@ main {
 				width:16px;
 				height:16px;
 				background:url(../images/icon_picker.png) no-repeat 50% 50%;
+				transform-origin:50% 9px;
 				transition:rotate 0.2s ease-out;
 			}
 			&:open::picker-icon {
@@ -2429,6 +2432,23 @@ footer {
 				border-radius:8px;
 				background:#222;
 			}
+		}
+	}
+}
+
+/* 마이페이지 회원카드 점포 선택 : 화살표 회전 통일 (열 때 시계, 닫을 때 반시계 방향) */
+.myLearning > div .member > dl dd {
+	&::after {
+		transition:transform .2s ease-out;
+	}
+	&:has(select:open)::after {
+		transform:rotate(90deg) scaleY(-1);
+	}
+	/* 화살표를 눌러도 열리도록 선택 영역 확장 */
+	&:has(> select) {
+		padding-right:0;
+		> select {
+			padding-right:28px;
 		}
 	}
 }

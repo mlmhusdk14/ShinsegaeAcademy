@@ -1,0 +1,189 @@
+/* 콘텐츠 좌우 여백 */
+main {
+	padding-bottom:140px;
+}
+.location {
+	@media (min-width:1600px) {
+		padding:0 160px;
+	}
+}
+
+/**************************** header ****************************/
+/* 서브 헤더 가이드 */
+header {
+	> div {
+		.nav {
+			h1 {
+				width:314px;
+			}
+			nav {
+				.navList {
+					> ul {
+						> li {
+							> a {
+								color:#222;
+								font-size:18px;
+								letter-spacing:-0.2px;
+							}
+							&:nth-child(1) {
+								> div {
+									div {
+										padding-right:418px;
+										@media (min-width:1600px) {
+											padding-right:598px;
+										}
+									}
+								}
+							}
+							&:nth-child(3) {
+								> div {
+									div {
+										padding-left:136px;
+										@media (min-width:1600px) {
+											padding-left:196px;
+										}
+									}
+								}
+							}
+							&:nth-child(4) {
+								> div {
+									div {
+										padding-left:434px;
+										@media (min-width:1600px) {
+											padding-left:614px;
+										}
+									}
+								}
+							}
+						}
+					}
+				}
+			}
+			> ul {
+				justify-content:flex-end;
+				width:314px;
+				li {
+					a {
+						color:#A38348;
+						font-size:16px;
+					}
+				}
+			}
+		}
+	}
+}
+
+/**************************** .noticeWrap ****************************/
+.noticeWrap {
+	width:100%;
+	min-width:1280px;
+	max-width:1920px;
+	margin:56px auto 0;
+	padding:0 60px;
+	letter-spacing:-0.2px;
+	transition:.5s;
+	@media (min-width:1600px) {
+		padding:0 160px;
+	}
+	.noticeDetail {
+		border-top:2px solid #222;
+		border-bottom:1px solid #222;
+	}
+	.title {
+		display:grid;
+		grid-template-columns:1fr auto;
+		align-items:center;
+		gap:16px;
+		padding:40px 20px 20px;
+		em {
+			grid-column:1 / -1;
+			width:60px;
+			height:22px;
+			color:#666;
+			font-size:12px;
+			font-weight:500;
+			line-height:22px;
+			text-align:center;
+			border-radius:4px;
+			background:#ECECEC;
+			&.academy {
+				color:#7A602F;
+				background:#F1E7D4;
+			}
+			&.salon {
+				color:#ECECEC;
+				background:#222;
+			}
+		}
+		h3 {
+			display:flex;
+			gap:0 4px;
+			color:#222;
+			font-size:27px;
+			font-weight:600;
+			line-height:20px;
+			strong {
+				flex:none;
+				color:#F22C2D;
+				font-size:10px;
+				font-weight:700;
+				line-height:22px;
+			}
+		}
+		p {
+			display:flex;
+			align-items:center;
+			color:#222;
+			font-size:16px;
+			font-weight:600;
+			line-height:20px;
+			span + span {
+				position:relative;
+				margin-left:16px;
+				padding-left:16px;
+				&:before {
+					content:'';
+					position:absolute;
+					top:50%;
+					left:0;
+					width:1px;
+					height:12px;
+					background:#ECECEC;
+					transform:translateY(-50%);
+				}
+			}
+		}
+	}
+	/* BO 등록 내용 영역 */
+	.cont {
+		min-height:748px;
+		padding:24px 20px 40px;
+		/* 임시 영역 : 개발에서 데이터 삽입 시 삭제 */
+		.boArea {
+			display:flex;
+			justify-content:center;
+			align-items:center;
+			height:684px;
+			color:#565D4B;
+			font-size:16px;
+			font-weight:700;
+			background:#DBDBDB;
+		}
+	}
+	.listBtn {
+		display:flex;
+		justify-content:center;
+		margin-top:24px;
+		a {
+			width:120px;
+			height:50px;
+			color:#fff;
+			font-size:15px;
+			font-weight:600;
+			line-height:50px;
+			text-align:center;
+			border-radius:8px;
+			background:#222;
+		}
+	}
+}
