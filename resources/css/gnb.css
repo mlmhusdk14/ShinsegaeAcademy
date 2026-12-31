@@ -109,8 +109,8 @@ header .siteGnb[data-gnb-device="mobile"] .gnbDrawerMeta .gnbAccount { color:#A3
 header .siteGnb[data-gnb-device="mobile"] .gnbDrawerMeta .gnbAccount strong { color:#A38348; }
 header .siteGnb[data-gnb-device="mobile"] .activeSub { display:block; margin:24px 0 0; }
 header .siteGnb[data-gnb-device="mobile"] .gnbTrigger { position:relative; display:block; height:auto; padding:14px 52px 14px 20px; border-bottom:1px solid #EEE6D8; color:#222; font-size:14px; font-weight:400; line-height:20px; }
-header .siteGnb[data-gnb-device="mobile"] .gnbTrigger::after { content:''; position:absolute; top:0; right:4px; width:48px; height:48px; background:url(../images/mobile_arrow_top01.svg) no-repeat right 20px center; }
-header .siteGnb[data-gnb-device="mobile"] .gnbTrigger[aria-expanded="true"]::after { transform:translateX(-8px) rotate(180deg); }
+header .siteGnb[data-gnb-device="mobile"] .gnbTrigger::after { content:''; position:absolute; top:0; right:4px; width:48px; height:48px; background:url(../images/mobile_arrow_top01.svg) no-repeat right 20px center; transform-origin:20px 50%; transition:.5s; }
+header .siteGnb[data-gnb-device="mobile"] .gnbTrigger[aria-expanded="true"]::after { transform:rotate(180deg); }
 header .siteGnb[data-gnb-device="mobile"] .gnbMenuOpen > .gnbTrigger,
 header .siteGnb[data-gnb-device="mobile"] .gnbMenuItem.active > .gnbTrigger { color:#F22C2D; }
 header .siteGnb[data-gnb-device="mobile"] .gnbSubmenu { position:static; min-width:0; background:#F0E9DC; }
