@@ -13,10 +13,14 @@
 	<link rel="stylesheet" href="../resources/css/myPageChildren_mobile.css" />
 
 	<title>신세계 아카데미</title>
+	<link rel="stylesheet" href="../resources/css/myPageHistoryPopups.css" />
+	<link rel="stylesheet" href="../resources/css/mobileExperience.css" />
+
+	<link rel="stylesheet" href="../resources/css/mobileTypography.css" />
 </head>
 
-<body>
-	<div id="wrap">
+<body class="mobileExperience">
+	<div id="wrap" class="mobileExperience mobileCheckout" data-mobile-page="myPageChildren">
 		<header>
 			<div>
 				<div class="nav">
@@ -233,7 +237,7 @@
 							</dd>
 						</dl>
 					</div>
-					<div class="learning"> 
+					<div class="learning">
 						<div class="state">
 							<dl>
 								<dt>신청 내역</dt>
@@ -303,21 +307,23 @@
 							</ul>
 						</div>
 					</nav>
-					<div class="infoContent">
-						<a href="#" class="blind">자녀고객 관리</a>
+					<div class="infoContent"><a class="mobileBack" href="myPage_mobile.html">자녀고객 관리</a>
+
 						<div class="collectionTop">
-							<button type="button">선택삭제</button>
-							<button type="button" class="add">신규등록</button>
+							<button type="button" data-child-delete data-popup-open="mobileChildDeletePopup" disabled>선택 삭제</button>
+							<button type="button" class="add" data-popup-open="childCreatePopup">신규 등록</button>
 						</div>
 						<div class="chilList">
 							<table>
 								<colgroup>
-									<col width="12%">
-									<col width="">
-									<col width="13%">
-									<col width="14%">
-									<col width="22%">
+									<col class="childSelectCol">
+									<col class="childNameCol">
+									<col class="childRelationCol">
+									<col class="childYearCol">
+									<col class="childActionCol">
 								</colgroup>
+
+
 								<thead>
 									<tr>
 										<th class="center">선택</th>
@@ -328,24 +334,24 @@
 									</tr>
 								</thead>
 								<tbody>
-									<tr>
+									<tr hidden>
 										<td colspan="5" class="nodata">
 											<p>등록된 자녀 고객이 없습니다</p>
 										</td>
 									</tr>
 									<tr>
-										<td class="center"><input type="checkbox" class="default" title="자녀회원 선택" checked></td>
+										<td class="center"><input type="checkbox" class="default" title="자녀회원 선택"></td>
 										<td>홍대한민국만세긴이름</td>
 										<td class="center">자녀</td>
 										<td class="center">2016년</td>
-										<td class="center"><button type="button" class="repair">수정</button></td>
+										<td class="center"><button type="button" class="repair" data-popup-open="childEditPopup">수정</button></td>
 									</tr>
 									<tr>
 										<td class="center"><input type="checkbox" class="default" title="자녀회원 선택" checked></td>
 										<td>홍자남</td>
 										<td class="center">자녀</td>
 										<td class="center">2016년</td>
-										<td class="center"><button type="button" class="repair">수정</button></td>
+										<td class="center"><button type="button" class="repair" data-popup-open="childEditPopup">수정</button></td>
 									</tr>
 								</tbody>
 							</table>
@@ -401,7 +407,11 @@
 		</footer>
 	</div>
 
-	<div class="popup style01" style="display:none;">
+
+
+
+
+<div id="childEditPopup" class="popup style01 historyPopup" style="width:528px; display:none;">
 		<div>
 			<div class="popContents">
 				<h5>자녀고객 정보 수정</h5>
@@ -414,25 +424,23 @@
 					<dl>
 						<dt>성별</dt>
 						<dd class="person">
-							<input type="radio" class="default" id="mm" name="person" checked="">
-							<label for="mm">남</label>
-							<input type="radio" class="default" id="ww" name="person">
-							<label for="ww">여</label>
+							<input type="radio" class="default" id="editChildMale" name="editChildGender" required checked="">
+							<label for="editChildMale">남</label>
+							<input type="radio" class="default" id="editChildFemale" name="editChildGender" required>
+							<label for="editChildFemale">여</label>
 						</dd>
 					</dl>
 					<dl>
 						<dt>이름</dt>
 						<dd>
-							<input type="text" placeholder="이름을 입력해 주세요.">
+							<input type="text" required placeholder="이름을 입력해 주세요.">
 						</dd>
 					</dl>
 					<dl>
 						<dt>출생년도</dt>
 						<dd>
-							<select>
-								<option>선택하세요.</option>
-								<option>선택하세요.</option>
-								<option>선택하세요.</option>
+							<select required aria-label="자녀 출생년도">
+								<option value="">선택하세요.</option>
 							</select>
 						</dd>
 					</dl>
@@ -440,13 +448,12 @@
 			</div>
 			<div class="btnWrap line">
 				<button type="button" class="cancel">취소</button>
-				<button type="button">저장</button>
+				<button type="button" data-popup-cta="childEditPopup" disabled>저장</button>
 			</div>
 			<button type="button">닫기</button>
 		</div>
 	</div>
-
-	<div class="popup style01" style="display:none;">
+<div id="childCreatePopup" class="popup style01 historyPopup" style="width:488px; display:none;">
 		<div>
 			<div class="popContents noPad">
 				<h5>자녀고객 등록하기</h5>
@@ -461,10 +468,10 @@
 						</ul>
 						<p>*개인정보 수집 동의에 거부 하실 수 있으며, 다만 이 경우 수강신청이 제한 됩니다.</p>
 						<div class="radioWrap">
-							<input type="radio" class="default" id="yes" name="consent" checked="">
-							<label for="yes">동의함</label>
+							<input type="radio" class="default" id="yes" data-required-consent name="consent" checked="">
+							<label for="yes">동의합니다.</label>
 							<input type="radio" class="default" id="no" name="consent">
-							<label for="no">동의안함</label>
+							<label for="no">동의하지 않습니다.</label>
 						</div>
 						<div class="children">
 							<dl>
@@ -474,25 +481,23 @@
 							<dl>
 								<dt>성별</dt>
 								<dd class="person">
-									<input type="radio" class="default" id="mm" name="person" checked="">
-									<label for="mm">남</label>
-									<input type="radio" class="default" id="ww" name="person">
-									<label for="ww">여</label>
+									<input type="radio" class="default" id="createChildMale" name="createChildGender" required checked="">
+									<label for="createChildMale">남</label>
+									<input type="radio" class="default" id="createChildFemale" name="createChildGender" required>
+									<label for="createChildFemale">여</label>
 								</dd>
 							</dl>
 							<dl>
 								<dt>이름</dt>
 								<dd>
-									<input type="text" placeholder="이름을 입력해 주세요.">
+									<input type="text" required placeholder="이름을 입력해 주세요.">
 								</dd>
 							</dl>
 							<dl>
 								<dt>출생년도</dt>
 								<dd>
-									<select>
-										<option>선택하세요.</option>
-										<option>선택하세요.</option>
-										<option>선택하세요.</option>
+									<select required aria-label="자녀 출생년도">
+										<option value="">선택하세요.</option>
 									</select>
 								</dd>
 							</dl>
@@ -502,15 +507,20 @@
 			</div>
 			<div class="btnWrap line">
 				<button type="button" class="cancel">취소</button>
-				<button type="button">확인</button>
+				<button type="button" data-popup-cta="childCreatePopup" disabled>저장</button>
 			</div>
 			<button type="button">닫기</button>
 		</div>
 	</div>
-
+<div class="popup historyPopup" id="mobileChildDeletePopup" style="display:none;"><div><div class="popContents"><h5>자녀고객 삭제</h5><p>선택한 자녀고객을 삭제하시겠습니까?</p></div><div class="btnWrap line"><button type="button" class="cancel">취소</button><button type="button" data-confirm-child-delete>확인</button></div><button type="button">닫기</button></div></div>
 	<script src="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.js"></script>
 	<script src="../resources/js/common_mobile.js"></script>
 	<script src="../resources/js/myPage.js"></script>
+
+	<script src="../resources/js/pcCheckout.js"></script>
+	<script src="../resources/js/myPageChildren.js"></script>
+	<script src="../resources/js/mobileExperience.js"></script>
+	<script src="../resources/js/myPageHistory.js"></script>
 
 	<script src="../resources/js/mobileFloating.js"></script>
 
