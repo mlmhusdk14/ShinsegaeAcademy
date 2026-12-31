@@ -95,6 +95,16 @@
 		justify-content:space-between;
 		margin-top:72px;
 		padding:0 36px;
+		a {
+			color:#333;
+			&.on,
+			&:hover {
+				color:#fff;
+			}
+			&.on {
+				font-weight:600;
+			}
+		}
 		div {
 			gap:0 8px;
 		}

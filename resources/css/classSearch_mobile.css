@@ -250,15 +250,12 @@
 						}
 					}
 				}
-				.fillterOpenMb:after {
-					width:14px;
-					height:14px;
-					margin-left:8px;
-					background:url(../images/arrow_bottom16y.svg) no-repeat 50% 50%;
-					background-size:100%;
-				}
+				/* 화살표 회전 통일 : 열 때 시계, 닫을 때 반시계 방향 */
 				.fillterCloseMb:after {
 					background-image:url(../images/mobile_arrow_top16br.svg);
+					@starting-style {
+						transform:rotate(-180deg);
+					}
 				}
 			}
 			.searchFixed {
@@ -301,7 +298,7 @@
 							left:0;
 							width:16px;
 							height:16px;
-							background:url(../images/icon_reset.svg) no-repeat 0 50%;
+							background:url(../images/classSearch_reset16.svg) no-repeat 0 50%;
 							background-size:100%;
 						}
 						&:hover:before {
@@ -321,6 +318,7 @@
 						&::picker-icon {
 							background:url(../images/select_picker24.svg) no-repeat 50% 50%;
 							background-size:20px;
+							transform-origin:50% 10.8px;
 						}
 						&:last-of-type {
 							flex:1;
@@ -354,7 +352,8 @@
 						height:14px;
 						background:url(../images/arrow_top16y.svg) no-repeat 50% 50%;
 						background-size:100%;
-						transform:rotate(180deg);
+						transform:rotate(-180deg);
+						transform-origin:50% 7.4px;
 						transition:.4s ease-in-out;
 					}
 				}
@@ -835,6 +834,7 @@
 							width:16px;
 							height:16px;
 							background:url(../images/icon_picker.png) no-repeat 50% 50%;
+							transform-origin:50% 9px;
 							transition:rotate 0.2s ease-out;
 						}
 						&:open::picker-icon {

@@ -13,7 +13,7 @@
    academy: ['academyIntro.html', 'academyIntro_mobile.html'],
    enrollment: ['guideEnrollment.html', 'guideEnrollment.html'],
    benefits: ['guideBoon.html', 'guideBoon.html'],
-   notice: ['notice.html', 'notice.html'],
+   notice: ['notice.html', 'notice_mobile.html'],
    mypage: ['myPage.html', 'myPage_mobile.html'],
    collection: ['collection.html', 'collection_mobile.html'],
    login: ['login.html', 'login_mobile.html'],
