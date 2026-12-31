@@ -1,0 +1,587 @@
+/* Mobile account and checkout screens. Do not load on PC pages. */
+#wrap.mobileExperience { min-width:0; max-width:none; width:100%; overflow:clip; --mobile-summary-height:0px; }
+.mobileExperience [hidden] { display:none !important; }
+#wrap.mobileExperience main { width:100%; min-width:0; max-width:none; padding-bottom:64px; }
+#wrap.mobileExperience header > div,
+#wrap.mobileExperience footer > div { width:100%; min-width:0; max-width:none; }
+#wrap.mobileExperience .location { width:auto; min-width:0; max-width:calc(100% - 112px); }
+#wrap.mobileExperience .location h2 { font-size:16px; line-height:24px; }
+#wrap.mobileExperience .maInfo > div,
+#wrap.mobileExperience .maInfo .infoContent { width:100%; min-width:0; }
+#wrap.mobileExperience .maInfo > div > nav { display:none; }
+#wrap.mobileExperience .mobileBack { display:block; padding-left:28px; font-size:18px; font-weight:600; line-height:66px; background:url(../images/mobile_arrow_left24br.svg) no-repeat left center; }
+#wrap.mobileExperience button:disabled { color:#888; border-color:#DBDBDB; background-color:#ECECEC; cursor:default; }
+#wrap.mobileExperience input[type=text], #wrap.mobileExperience select { min-width:0; }
+#wrap.mobileExperience .infoContent > ul.blind { display:flex !important; }
+#wrap.mobileExperience .infoContent > ul.blind li { flex:1; min-width:0; }
+#wrap.mobileExperience .lectureList .subject dt { height:auto; max-height:none; display:block; overflow:visible; text-overflow:clip; white-space:normal; -webkit-line-clamp:unset; overflow-wrap:anywhere; }
+#wrap.mobileExperience .lectureList .subject dd { flex-wrap:wrap; row-gap:4px; }
+#wrap.mobileExperience .lectureList .subject > div > em { display:inline-flex; align-items:center; justify-content:center; flex:none; box-sizing:border-box; height:18px; vertical-align:middle; }
+#wrap.mobileExperience .lectureList .btnWrap { min-width:0; }
+#wrap.mobileExperience .lectureList .btnWrap > div { display:flex; gap:8px; min-width:0; }
+#wrap.mobileExperience .lectureList .btnWrap button { min-width:0; font-size:13px; white-space:nowrap; }
+#wrap.mobileExperience .lectureList .salon input:checked { border-color:#222; }
+#wrap.mobileExperience .lectureList .salon input:checked::after { background-image:url(../images/checkbox_checked02.svg); }
+#wrap.mobileExperience .paySearch fieldset { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr) 80px; gap:8px; }
+#wrap.mobileExperience .paySearch fieldset label { display:none; }
+#wrap.mobileExperience .paySearch fieldset select { width:100%; height:44px; color:#222; white-space:nowrap; }
+#wrap.mobileExperience .paySearch fieldset button { height:44px; width:80px; }
+#wrap.mobileExperience .paySearch .current { display:flex; overflow-x:auto; white-space:nowrap; gap:8px; scrollbar-width:none; }
+#wrap.mobileExperience .paySearch .current label { flex:none; margin:0; }
+#wrap.mobileExperience .paySearch .resid { gap:12px; }
+#wrap.mobileExperience .paySearch .resid > h4 { display:block !important; font-size:18px; }
+#wrap.mobileExperience .payList .noSearch { display:none; }
+#wrap.mobileExperience .collectionTop button.add { background-color:#6A4F37; border-color:#6A4F37; color:#fff; }
+#wrap.mobileExperience .chilList table { width:100%; table-layout:fixed; }
+#wrap.mobileExperience .chilList col:nth-child(1) { width:30px; }
+#wrap.mobileExperience .chilList col:nth-child(2) { width:auto; }
+#wrap.mobileExperience .chilList col:nth-child(3) { width:34px; }
+#wrap.mobileExperience .chilList col:nth-child(4) { width:50px; }
+#wrap.mobileExperience .chilList col:nth-child(5) { width:60px; }
+#wrap.mobileExperience .chilList td { padding:12px 4px; overflow-wrap:anywhere; font-size:14px; }
+#wrap.mobileExperience .chilList button { min-width:56px; width:56px; padding:0; height:40px; }
+#wrap.mobileExperience .myLearning .member { background:#40321B; border:0; }
+#wrap.mobileExperience .myLearning .member .rating strong { color:#fff; font-size:12px; font-weight:600; letter-spacing:3px; }
+#wrap.mobileExperience .myLearning .member .rating em,
+#wrap.mobileExperience .myLearning .member .rating span,
+#wrap.mobileExperience .myLearning .member > dl dt { color:#A38348; border-color:#A38348; }
+#wrap.mobileExperience .myLearning .member .rating > span { display:inline-flex; align-items:center; justify-content:center; height:26px; padding:0 8px 0 24px; }
+#wrap.mobileExperience .myLearning .member .rating span::before { top:50%; transform:translateY(-50%); background:#A38348; }
+#wrap.mobileExperience .myLearning .member > dl { border-color:#A38348; }
+#wrap.mobileExperience .myLearning .member > dl dd { position:relative; align-items:center; min-width:0; max-width:calc(100% - 100px); }
+#wrap.mobileExperience .myLearning .memberStoreArrow { position:absolute; top:50%; right:0; z-index:1; display:block; width:16px; height:16px; transform:translateY(-50%); transition:transform .2s ease-out; pointer-events:none; }
+#wrap.mobileExperience .myLearning .member > dl dd:has(select:open) > .memberStoreArrow { transform:translateY(-50%) rotate(180deg); }
+#wrap.mobileExperience .myLearning .member > dl select { display:block; max-width:100%; height:24px; padding:0 20px 0 0; color:#fff; background:none; border:0; border-radius:0; text-align:right; text-align-last:right; }
+#wrap.mobileExperience .myLearning .member > dl select::picker-icon { display:none; }
+#wrap.mobileExperience .myLearning .member > dl select::picker(select) { color:#222; background:#fff; }
+#wrap.mobileExperience .myLearning .member > dl select option { color:#222; text-align:left; }
+#wrap.mobileExperience .otherMenu { margin:36px 0 0; padding:0 20px 36px; }
+#wrap.mobileExperience .otherMenu h4 { display:flex; align-items:center; height:67px; margin:0; padding:24px 0; border-bottom:2px solid #222; font-size:18px; font-weight:600; line-height:18px; }
+#wrap.mobileExperience .otherMenu li { height:auto; margin:0; padding:0; border-bottom:1px solid #ECECEC; }
+#wrap.mobileExperience .otherMenu li a { display:flex; align-items:center; justify-content:space-between; gap:8px; height:56px; padding:16px 22px 16px 0; border:0; font-size:16px; font-weight:600; line-height:23px; }
+#wrap.mobileExperience .otherMenu li a span { flex:none; font-size:12px; font-weight:400; line-height:17px; }
+#wrap.mobileExperience .security > div { gap:12px; }
+#wrap.mobileExperience .security h5 { font-size:18px; white-space:normal; }
+#wrap.mobileExperience footer { padding-bottom:calc(var(--mobile-summary-height) + 24px); }
+#wrap.mobileExperience .floting { right:12px; left:auto; bottom:calc(65px + var(--mobile-summary-height)); transform:none; gap:12px; }
+#wrap.mobileExperience .floting button { width:48px; height:48px; margin:0; box-shadow:none; }
+#wrap.mobileExperience .floting .close { background:url(../images/icon_float_close.png) no-repeat center / 48px; }
+#wrap.mobileExperience .floting.off .close { background-image:url(../images/icon_float_menu.svg); }
+#wrap.mobileExperience .floting .close::before, #wrap.mobileExperience .floting .close::after,
+#wrap.mobileExperience .floting .top::before, #wrap.mobileExperience .floting .top::after { display:none; }
+#wrap.mobileExperience .floting .top { background:url(../images/icon_float_top.svg) no-repeat center / contain; }
+/* Checkout cards: mobile typography and vertical layout. */
+#wrap.mobileExperience .paymentCheck { padding:56px 0 0; width:100%; min-width:0; }
+#wrap.mobileExperience .paymentCheck > .flow { position:static; display:flex; align-items:flex-start; justify-content:center; transform:none; width:100%; min-width:0; max-width:none; height:93px; padding:24px 20px; border-bottom:1px solid #DBDBDB; gap:40px; }
+#wrap.mobileExperience .paymentCheck > .flow li { display:flex; flex-direction:column; align-items:center; flex-wrap:nowrap; gap:8px; width:auto; min-width:0; color:#BDBDBD; font-size:12px; white-space:nowrap; }
+#wrap.mobileExperience .paymentCheck > .flow li span { width:24px; height:24px; line-height:22px; }
+#wrap.mobileExperience .paymentCheck > .flow li.complete { color:#6A4F37; }
+#wrap.mobileExperience .paymentCheck > .flow li.complete span { color:#fff; background:#6A4F37; border-color:#6A4F37; }
+#wrap.mobileExperience .paymentCheck > .flow li::before { top:12px; left:-34px; width:28px; background:#DBDBDB; }
+#wrap.mobileExperience .checkoutLayout { display:block; margin:0; padding:0 20px; width:100%; min-width:0; max-width:none; }
+#wrap.mobileExperience .checkoutMain { min-width:0; width:100%; }
+#wrap.mobileExperience .checkoutListTitle { display:flex; align-items:center; justify-content:space-between; gap:12px; }
+#wrap.mobileExperience .checkoutListTitle h4 { font-size:18px; font-weight:600; line-height:26px; }
+#wrap.mobileExperience .checkoutListTitle h4 span { margin-left:4px; color:#888; font-size:14px; font-weight:400; }
+#wrap.mobileExperience .checkoutListTitle h4 em { margin-left:4px; color:#F22C2D; }
+#wrap.mobileExperience .checkoutListTitle button { font-size:12px; color:#888; text-decoration:underline; }
+#wrap.mobileExperience:is([data-mobile-page="paymentCheck"], [data-mobile-page="paymentInfo"]) .checkoutListTitle { padding:24px 0 16px; }
+#wrap.mobileExperience .checkoutCourses { margin-top:16px; border-top:1px solid #222; }
+#wrap.mobileExperience:is([data-mobile-page="paymentCheck"], [data-mobile-page="paymentInfo"]) .checkoutCourses { margin-top:0; }
+#wrap.mobileExperience .checkoutCourses > li { display:flex; flex-direction:column; align-items:stretch; gap:16px; width:100%; padding:16px 12px; border-left:4px solid #E3DAC8; border-bottom:1px solid #ECECEC; }
+#wrap.mobileExperience .checkoutCourses > li.salon { border-left-color:#222; }
+#wrap.mobileExperience .checkoutCourseInfo { min-width:0; }
+#wrap.mobileExperience .checkoutBadges { display:flex; align-items:center; gap:8px; }
+#wrap.mobileExperience .checkoutBadges em { display:inline-flex; justify-content:center; align-items:center; height:18px; min-width:50px; padding:0 6px; border-radius:3px; color:#7A602F; background:#F1E7D4; font-size:10px; font-weight:500; }
+#wrap.mobileExperience .salon .checkoutBadges em { color:#ECECEC; background:#222; }
+#wrap.mobileExperience .checkoutBadges em.online { min-width:44px; color:#666; background:#fff; border:1px solid #DBDBDB; }
+#wrap.mobileExperience .checkoutCourseInfo h5 { margin-top:6px; font-size:14px; font-weight:600; line-height:20px; overflow-wrap:anywhere; }
+#wrap.mobileExperience .checkoutMeta { display:flex; flex-wrap:wrap; gap:4px 12px; margin-top:12px; font-size:12px; line-height:17px; color:#666; }
+#wrap.mobileExperience .checkoutMeta span { position:relative; }
+#wrap.mobileExperience .checkoutMeta span + span::before { content:''; position:absolute; left:-6px; top:3px; height:12px; width:1px; background:#ECECEC; }
+#wrap.mobileExperience .checkoutParticipants { display:flex; align-items:center; flex-wrap:wrap; gap:8px 16px; margin-top:16px; color:#888; font-size:12px; }
+#wrap.mobileExperience .checkoutParticipants > span { display:none; }
+#wrap.mobileExperience .checkoutParticipants > div { display:flex; align-items:center; flex-wrap:wrap; gap:4px; }
+#wrap.mobileExperience .checkoutParticipants strong { color:#222; font-weight:500; font-size:12px; }
+#wrap.mobileExperience .checkoutParticipants i { width:14px; height:14px; margin-inline:8px; background:url(../images/icon_plus16.svg) no-repeat center / 14px; }
+#wrap.mobileExperience .checkoutCoursePrice { display:flex; flex-direction:column; align-items:flex-end; gap:4px; padding-top:8px; border-top:1px solid #ECECEC; text-align:right; }
+#wrap.mobileExperience .checkoutCoursePrice strong { font-size:16px; font-weight:600; line-height:22px; }
+#wrap.mobileExperience .checkoutCoursePrice span { color:#888; font-size:10px; line-height:14px; }
+#wrap.mobileExperience .checkoutGuide { margin:24px -20px 0; padding:20px; color:#666; background:#F7F1E6; font-size:12px; line-height:19px; }
+#wrap.mobileExperience .checkoutGuide li + li { margin-top:8px; }
+#wrap.mobileExperience[data-mobile-page="paymentCheck"] .checkoutGuide { margin:20px 0 0; padding:20px 0 40px; background:transparent; }
+#wrap.mobileExperience[data-mobile-page="paymentCheck"] .checkoutGuide > ul { display:flex; flex-direction:column; gap:4px; margin:0; padding:16px; background:#F7F1E6; }
+#wrap.mobileExperience[data-mobile-page="paymentCheck"] .checkoutGuide li { position:relative; margin:0; padding-left:11px; }
+#wrap.mobileExperience[data-mobile-page="paymentCheck"] .checkoutGuide li::before { content:''; position:absolute; top:7px; left:0; width:3px; height:3px; background:url(../images/mobile_guide_dot3.svg) no-repeat center; }
+#wrap.mobileExperience .checkoutSummary,
+#wrap.mobileExperience[data-mobile-page="myPageRefund"] .lastPrice { position:fixed; z-index:1010; left:0; right:0; bottom:calc(49px + env(safe-area-inset-bottom, 0px)); width:100%; max-height:55dvh; overflow-y:auto; padding:12px 20px; border-top:1px solid #DBDBDB; background:#fff; }
+#wrap.mobileExperience .checkoutSummary h6,
+#wrap.mobileExperience[data-mobile-page="myPageRefund"] .lastPrice h6 { display:none; }
+#wrap.mobileExperience .summarySpot,
+#wrap.mobileExperience[data-mobile-page="myPageRefund"] .lastPrice .spot { margin:0 0 8px; font-size:12px; line-height:17px; }
+#wrap.mobileExperience .summarySpot span,
+#wrap.mobileExperience[data-mobile-page="myPageRefund"] .lastPrice .spot span { margin-left:4px; color:#888; }
+#wrap.mobileExperience .checkoutSummary > dl:not(.total) { display:none; }
+#wrap.mobileExperience .checkoutSummary .total,
+#wrap.mobileExperience[data-mobile-page="myPageRefund"] .lastPrice dl { display:flex; justify-content:space-between; align-items:center; gap:8px; height:auto; min-height:28px; margin:0; border:0; }
+#wrap.mobileExperience .checkoutSummary dt,
+#wrap.mobileExperience[data-mobile-page="myPageRefund"] .lastPrice dt { font-size:12px; color:#888; font-weight:400; }
+#wrap.mobileExperience .checkoutSummary dd,
+#wrap.mobileExperience[data-mobile-page="myPageRefund"] .lastPrice dd { font-size:14px; font-weight:600; }
+#wrap.mobileExperience .checkoutSummary .total dt,
+#wrap.mobileExperience[data-mobile-page="myPageRefund"] .lastPrice .total dt { color:#222; font-size:14px; font-weight:600; }
+#wrap.mobileExperience .checkoutSummary .total dd { font-size:20px; }
+#wrap.mobileExperience .checkoutSummary > button,
+#wrap.mobileExperience[data-mobile-page="myPageRefund"] .lastPrice > button { width:100%; height:40px; margin-top:12px; color:#fff; border:0; border-radius:8px; background:#F22C2D; font-size:14px; font-weight:500; }
+#wrap.mobileExperience .checkoutSummary > button:disabled,
+#wrap.mobileExperience[data-mobile-page="myPageRefund"] .lastPrice > button:disabled { color:#888; background:#ECECEC; }
+#wrap.mobileExperience .checkoutSummary [data-selection-message] { margin-top:8px; color:#F22C2D; font-size:12px; line-height:17px; }
+#wrap.mobileExperience .checkoutSummary > p:not([data-selection-message]) { margin-top:8px; font-size:12px; line-height:17px; color:#666; }
+#wrap.mobileExperience .checkoutBenefits { display:flex; flex-wrap:wrap; gap:8px; margin-top:8px; }
+#wrap.mobileExperience .checkoutBenefits button { color:#666; font-size:11px; text-decoration:underline; }
+#wrap.mobileExperience .mobilePurchaseConsent { clear:both; margin-top:24px; }
+#wrap.mobileExperience .mobilePurchaseConsent .agree { padding:16px 20px; background:#F8F7F5; }
+#wrap.mobileExperience .mobilePurchaseConsent .agree label { font-size:12px; margin-left:8px; }
+#wrap.mobileExperience .mobilePurchaseConsent .agree p { margin-top:12px; color:#666; font-size:12px; line-height:17px; }
+#wrap.mobileExperience[data-mobile-page="paymentInfo"] main { padding-bottom:0; }
+#wrap.mobileExperience[data-mobile-page="paymentInfo"] #refundPayment .refundPoints .pointsUse { padding-bottom:0; }
+#wrap.mobileExperience[data-mobile-page="paymentInfo"] .mobilePurchaseConsent { width:100%; margin:60px 0 0; padding:24px 20px; border-top:1px solid #DBDBDB; background:#F8F7F5; }
+#wrap.mobileExperience[data-mobile-page="paymentInfo"] .mobilePurchaseConsent .agree { display:flex; flex-direction:column; gap:16px; margin:0; padding:0; border:0; background:transparent; }
+#wrap.mobileExperience[data-mobile-page="paymentInfo"] .purchaseAgreementChoice { display:flex; align-items:center; gap:8px; }
+#wrap.mobileExperience[data-mobile-page="paymentInfo"] .purchaseAgreementChoice label { margin:0; padding:0; }
+#wrap.mobileExperience[data-mobile-page="paymentInfo"] .purchaseAgreementChoice input.default { position:relative; flex:0 0 18px; width:18px; height:18px; margin:0; border:1px solid #DBDBDB; }
+#wrap.mobileExperience[data-mobile-page="paymentInfo"] .purchaseAgreementChoice input.default:checked { border-color:#A38348; }
+#wrap.mobileExperience[data-mobile-page="paymentInfo"] .purchaseAgreementChoice input.default:checked::after { top:-1px; left:-1px; width:18px; height:18px; background:url(../images/mobile_checkbox_gold.svg) no-repeat center; }
+#wrap.mobileExperience[data-mobile-page="paymentInfo"] .purchaseAgreementText { display:flex; flex-direction:column; gap:14px; }
+#wrap.mobileExperience[data-mobile-page="paymentInfo"] .mobilePurchaseConsent .agree p { margin:0; }
+#wrap.mobileExperience[data-mobile-page="paymentComplete"] main { padding-bottom:0; }
+#wrap.mobileExperience .checkoutCompleteBody { display:block; width:100%; margin:0; padding:0; border:0; }
+#wrap.mobileExperience .checkoutCompleteBody .endTitle { margin:0; padding:24px 20px; border-bottom:1px solid #DBDBDB; text-align:center; }
+#wrap.mobileExperience .checkoutCompleteBody .endTitle dd { margin:16px 0 0; color:#666; }
+#wrap.mobileExperience .checkoutCompleteCourses { padding:0 20px 40px; }
+#wrap.mobileExperience .checkoutCompleteBody .checkoutListTitle { margin:0; padding:24px 0 16px; }
+#wrap.mobileExperience .checkoutCompleteBody .checkoutCourses { margin-top:0; }
+#wrap.mobileExperience .checkoutPaid { display:flex; justify-content:space-between; align-items:center; gap:12px; margin:0; padding:20px 0; color:#888; }
+#wrap.mobileExperience .checkoutPaid strong { color:#222; }
+#wrap.mobileExperience .checkoutEndActions { display:flex; gap:16px; margin:0; padding:24px 20px 36px; border-top:1px solid #DBDBDB; }
+#wrap.mobileExperience .checkoutEndActions button { display:flex; flex:1; align-items:center; justify-content:center; height:40px; border:1px solid #DBDBDB; border-radius:8px; }
+#wrap.mobileExperience .checkoutEndActions .active { color:#fff; border-color:#222; background:#222; }
+/* Mobile collection cards and selection controls, matched to Figma. */
+#wrap.mobileExperience .collection { padding-top:56px; padding-bottom:0; }
+#wrap.mobileExperience .collection > .checkoutLayout { padding:0 20px; }
+#wrap.mobileExperience .collection .infoContent { padding-top:0; }
+#wrap.mobileExperience .collectionGroup { margin-top:0; }
+#wrap.mobileExperience .collection .bagCheck { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:8px; margin:0; padding:24px 0 16px; border-bottom:1px solid #222; }
+#wrap.mobileExperience .collection .bagCheck h4 { display:flex; flex-wrap:wrap; align-items:baseline; gap:4px; flex:1; width:auto; min-width:0; margin:0; font-size:18px; font-weight:600; line-height:18px; }
+#wrap.mobileExperience .collection .bagCheck h4 span { display:inline-flex; align-items:baseline; gap:4px; margin:0; color:#666; font-size:16px; font-weight:600; line-height:18px; }
+#wrap.mobileExperience .collection .bagCheck h4 em { margin:0; font-size:inherit; font-weight:inherit; line-height:inherit; }
+#wrap.mobileExperience .collection .bagCheck [data-unavailable-count] { color:#888; }
+#wrap.mobileExperience .collection .collectionControls { display:flex; flex:none; align-items:center; gap:8px; }
+#wrap.mobileExperience .collection .bagCheck input { flex:none; margin:0; }
+#wrap.mobileExperience .collection .bagCheck label { margin:0; padding:0; white-space:nowrap; }
+#wrap.mobileExperience .collection .bagCheck button { margin:0; padding:0; border:0; background:transparent; white-space:nowrap; }
+#wrap.mobileExperience .collection .collectionControls [data-delete-selected] { padding-left:8px; }
+#wrap.mobileExperience .collection .collectionControls [data-delete-selected]::before { top:50%; left:0; width:1px; height:12px; transform:translateY(-50%); background:#ECECEC; }
+#wrap.mobileExperience .collection .bagCheck .clear { margin-left:auto; }
+#wrap.mobileExperience .collection .bagList { margin:0; padding:0; }
+#wrap.mobileExperience .collection .bagList > li { display:grid; grid-template-columns:18px minmax(0,1fr) 14px; column-gap:8px; row-gap:0; position:relative; margin:0; padding:16px 16px 17px; border-top:0; border-left:4px solid #E3DAC8; border-bottom:1px solid #ECECEC; }
+#wrap.mobileExperience .collection .bagList > li > input { position:relative; inset:auto; align-self:center; grid-column:1; grid-row:1; width:18px; height:18px; margin:0; }
+#wrap.mobileExperience .collection input[type=checkbox].default:checked { border:1px solid #A38348; }
+#wrap.mobileExperience .collection input[type=checkbox].default:checked::after { top:-1px; left:-1px; width:18px; height:18px; background-image:url(../images/mobile_checkbox_gold.svg); }
+#wrap.mobileExperience .collection .bagList .subject { display:contents; }
+#wrap.mobileExperience .collection .bagList .subject > span { grid-column:2; grid-row:1; display:flex; align-items:center; gap:8px; height:18px; margin:0; padding:0; font-size:12px; }
+#wrap.mobileExperience .collection .bagList .subject > span em { display:inline-flex; flex:none; align-items:center; justify-content:center; width:50px; min-width:50px; height:18px; margin:0; padding:0 6px; border:0; border-radius:4px; color:#7A602F; background:#F1E7D4; font-size:10px; font-weight:500; line-height:11px; }
+#wrap.mobileExperience .collection .bagList .salon { border-left-color:#222; }
+#wrap.mobileExperience .collection .bagList .salon .subject > span em { color:#fff; background:#222; }
+#wrap.mobileExperience .collection .bagList .subject > span em.online { width:46px; min-width:46px; color:#666; border:1px solid #DBDBDB; background:#fff; }
+#wrap.mobileExperience .collection .bagList .subject > dl { grid-column:1 / -1; margin:4px 0 0; }
+#wrap.mobileExperience .collection .bagList .subject dt { display:block; height:auto; overflow:visible; text-overflow:clip; white-space:normal; overflow-wrap:anywhere; }
+#wrap.mobileExperience .collection .bagList .subject dd { display:flex; flex-wrap:wrap; align-items:center; gap:4px 17px; margin-top:8px; padding:2px 0; color:#666; }
+#wrap.mobileExperience .collection .bagList .subject dd span::before { top:50%; height:12px; transform:translateY(-50%); }
+#wrap.mobileExperience .collection .bagList .subject > div { grid-column:1 / -1; display:flex; flex-direction:column; gap:0; margin:16px 0 0; padding:0 0 8px; border:0; white-space:normal; }
+#wrap.mobileExperience .collection .bagList .subject > div > strong { display:none; }
+#wrap.mobileExperience .collection .participantRow { position:static; display:flex; flex-wrap:wrap; align-items:center; gap:0 4px; width:100%; min-height:22px; margin:0; }
+#wrap.mobileExperience .collection .participantRow > strong:first-of-type { margin:0; }
+#wrap.mobileExperience .collection .participantRow > strong:first-of-type::after { content:none; }
+#wrap.mobileExperience .collection .participantPlus { display:block; flex:0 0 16px; width:16px; height:16px; margin:0 4px; background:none; }
+#wrap.mobileExperience .collection .participantHint { color:#F22C2D; }
+/* Align the 44px select's top with the 40px child-selection button. */
+#wrap.mobileExperience .collection .bagList .subject select { position:absolute; bottom:13px; left:16px; width:105px; min-width:105px; height:44px; margin:0; padding:0 8px 0 16px; }
+#wrap.mobileExperience .collection .bagList .subject button { position:absolute; bottom:17px; left:16px; display:flex; align-items:center; justify-content:center; width:80px; min-width:80px; height:40px; margin:0; padding:0 8px; border-color:#DBDBDB; line-height:14px; }
+#wrap.mobileExperience .collection .bagList .price { grid-column:1 / -1; display:flex; flex-direction:column; align-items:flex-end; gap:0; margin:8px 0 0; padding:12px 0 2px; border-top:1px solid #ECECEC; }
+#wrap.mobileExperience .collection .bagList > li:has(.collectionParticipants) .price { margin-top:0; }
+#wrap.mobileExperience .collection .bagList .price span { margin:0; padding:0; color:#888; text-align:right; white-space:nowrap; }
+#wrap.mobileExperience .collection .bagList > li > .delete { position:static; align-self:start; grid-column:3; grid-row:1; width:14px; height:14px; margin:0; padding:0; border:0; background:transparent url(../images/mobile_collection_close14.svg) no-repeat center / 14px 14px; text-indent:-9999px; }
+#wrap.mobileExperience .collection .bagList .impos > .delete { filter:brightness(1.5); }
+#wrap.mobileExperience .collection .bagList .salon input:checked { border-color:#222; }
+#wrap.mobileExperience .collection .bagList .salon input:checked::after { background-image:url(../images/mobile_checkbox_checked02.svg); }
+#wrap.mobileExperience .collection .bagList .impos { opacity:1; border-left-color:#ECECEC; }
+#wrap.mobileExperience .collection .bagList .impos .subject > span em { color:#fff; background:#DBDBDB; }
+#wrap.mobileExperience .collection .bagList .impos .subject > span em.online { color:#BDBDBD; border-color:#ECECEC; background:#fff; }
+#wrap.mobileExperience .collection .bagList .impos .subject dt,
+#wrap.mobileExperience .collection .bagList .impos .subject dd span,
+#wrap.mobileExperience .collection .bagList .impos .price strong,
+#wrap.mobileExperience .collection .bagList .impos .price span { color:#BDBDBD; }
+#wrap.mobileExperience .collection .bagList .impos[data-online] .subject dd span:first-child { flex-basis:100%; }
+#wrap.mobileExperience .collection .bagList .impos[data-online] .subject dd span:nth-child(2)::before { display:none; }
+#wrap.mobileExperience .collection .guide { margin:0; padding:20px 0 40px; background:transparent; color:#666; }
+#wrap.mobileExperience .collection .guide > ul { display:flex; flex-direction:column; gap:4px; margin:0; padding:16px; background:#F7F1E6; }
+#wrap.mobileExperience .collection .guide li { position:relative; margin:0; padding:0 0 0 11px; }
+#wrap.mobileExperience .collection .guide li::before { content:''; position:absolute; top:7px; left:0; width:3px; height:3px; background:url(../images/mobile_guide_dot3.svg) no-repeat center; }
+@media (max-width:374px) {
+ #wrap.mobileExperience .collection .bagList > li:has(.collectionParticipants) .price { padding-bottom:56px; }
+}
+/* Reviewed payment fields, adapted to a 320–430px mobile canvas. */
+.mobileExperience #refundPayment { margin-top:40px; min-width:0; }
+.mobileExperience #refundPayment .paymentHeading { gap:8px; }
+.mobileExperience #refundPayment .paymentHeading h4 { font-size:18px; line-height:26px; }
+.mobileExperience #refundPayment .paymentHeading label { display:inline-flex; align-items:center; gap:8px; margin:0; padding:0; }
+.mobileExperience #refundPayment .paymentChoices { flex-direction:column; gap:8px; }
+.mobileExperience #refundPayment .paymentChoice { flex:auto; height:76px; padding:16px; gap:16px; }
+.mobileExperience #refundPayment .paymentChoice img { width:112px; height:auto; }
+.mobileExperience #refundPayment .paymentChoice small { font-size:10px; margin-top:6px; }
+.mobileExperience #refundPayment .creditCardTitle { font-size:16px; }
+.mobileExperience #refundPayment .paymentField { display:block; }
+.mobileExperience #refundPayment .paymentField > label { display:block; margin-bottom:8px; font-size:10px; }
+.mobileExperience #refundPayment .paymentDetails { margin-top:24px; padding:0; }
+.mobileExperience #refundPayment .phoneField .inputRow { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:8px; }
+.mobileExperience #refundPayment #refundPhonePrefix,
+.mobileExperience #refundPayment .phoneField input[type=text] { min-width:0; width:100%; }
+.mobileExperience #refundPayment .phoneField button { grid-column:1 / -1; width:100%; height:40px; }
+.mobileExperience #refundPayment input[type=text], .mobileExperience #refundPayment select { height:44px; font-size:14px; padding-inline:12px; }
+.mobileExperience #refundPayment .fieldHint { font-size:10px; line-height:14px; }
+.mobileExperience #refundPayment .receiptSection { margin-top:16px; padding:24px 0 0; }
+.mobileExperience #refundPayment .receiptFields { gap:8px; }
+.mobileExperience #refundPayment #refundReceiptType { width:100%; }
+.mobileExperience #refundPayment .receiptNumbers { flex:1 1 100%; min-width:0; width:100%; }
+.mobileExperience #refundPayment .receiptNumbers input,
+.mobileExperience #refundPayment .receiptNumbers select { min-width:0; padding-inline:8px; }
+.mobileExperience #refundPayment .receiptNumbers[data-receipt-type="personal"] { grid-template-columns:repeat(3,minmax(0,1fr)); }
+.mobileExperience #refundPayment .receiptNumbers[data-receipt-type="business"] { flex-basis:100%; min-width:0; }
+.mobileExperience #refundPayment .refundPoints { padding-top:32px; margin-top:32px; border-top:1px solid #DBDBDB; }
+.mobileExperience #refundPayment .refundPoints h4 { flex-wrap:nowrap; gap:8px; font-size:14px; line-height:22px; }
+.mobileExperience #refundPayment .refundPoints h4 img { width:112px; height:auto; }
+.mobileExperience #refundPayment .refundPoints .paymentField { margin:0; padding-block:16px; }
+.mobileExperience #refundPayment #refundEarnCard { width:100%; }
+.mobileExperience #refundPayment .pointsEarn > .inputRow { flex-wrap:wrap; }
+.mobileExperience #refundPayment .pointCardDigits { flex:1 1 100%; min-width:0; width:100%; }
+.mobileExperience #refundPayment .pointCardDigits input { min-width:0; padding-inline:4px; }
+.mobileExperience #refundPayment .pointsUse input[type=text] { flex:1; min-width:0; width:0; }
+.mobileExperience #refundPayment .pointsUse > .inputRow { flex-wrap:wrap; }
+.mobileExperience #refundPayment .useAllPoints { display:flex; align-items:center; gap:8px; }
+.mobileExperience #refundPayment .cardFields .inputRow { flex-wrap:wrap; }
+.mobileExperience #refundPayment #refundCreditCard, .mobileExperience #refundPayment #refundInstallment { flex:1; width:0; min-width:130px; }
+/* Content cancellation: whole order preview and fixed summary. */
+#wrap.mobileExperience .refundLayout { display:block; }
+#wrap.mobileExperience .refundLayout > .list { min-width:0; width:100%; }
+#wrap.mobileExperience .refundLayout .listTitle { display:flex; justify-content:space-between; gap:8px; align-items:center; }
+#wrap.mobileExperience .refundLayout .listTitle h4 { font-size:18px; line-height:26px; }
+#wrap.mobileExperience .refundLayout .listTitle h4 span { margin-left:4px; font-size:14px; color:#888; }
+#wrap.mobileExperience .refundLayout .listTitle h4 em { color:#F22C2D; margin-left:4px; }
+#wrap.mobileExperience .backToPayment { font-size:10px; color:#888; text-decoration:underline; }
+#wrap.mobileExperience .refundCourses { margin-top:16px; border-top:1px solid #222; }
+#wrap.mobileExperience .refundCourses > li { display:block; padding:16px 12px; border-left:4px solid #E3DAC8; border-bottom:1px solid #ECECEC; }
+#wrap.mobileExperience .refundCourses > li.salon { border-left-color:#222; }
+#wrap.mobileExperience .paymentDate { margin-bottom:8px; font-size:10px; color:#888; }
+#wrap.mobileExperience .courseBadges em { display:inline-block; padding:2px 6px; border-radius:3px; color:#7A602F; background:#F1E7D4; font-size:10px; }
+#wrap.mobileExperience .salon .courseBadges em { color:#fff; background:#222; }
+#wrap.mobileExperience .courseHeader h5 { margin-top:6px; font-size:14px; font-weight:600; line-height:20px; overflow-wrap:anywhere; }
+#wrap.mobileExperience .courseMeta { display:flex; flex-wrap:wrap; gap:4px 12px; margin-top:8px; font-size:12px; color:#666; }
+#wrap.mobileExperience .courseParticipants { display:flex; gap:8px; margin-top:16px; font-size:12px; color:#888; }
+#wrap.mobileExperience .courseParticipants > span { display:none; }
+#wrap.mobileExperience .participantGroup { display:flex; align-items:center; flex-wrap:wrap; gap:4px; }
+#wrap.mobileExperience .participantGroup strong { color:#222; font-weight:500; }
+#wrap.mobileExperience .participantPlus { width:14px; height:14px; margin-inline:8px; background:url(../images/icon_plus16.svg) no-repeat center / contain; }
+#wrap.mobileExperience .refundCourses .price { margin-top:16px; padding-top:8px; border-top:1px solid #ECECEC; }
+#wrap.mobileExperience .refundCourses .price dl { display:flex; justify-content:space-between; gap:8px; margin-top:4px; color:#888; font-size:10px; }
+#wrap.mobileExperience .refundCourses .price .total { font-size:14px; font-weight:600; color:#F22C2D; }
+#wrap.mobileExperience .refundCourses .price .refund { font-size:14px; color:#222; }
+#wrap.mobileExperience .refundPointsAmount { color:#F22C2D; }
+#wrap.mobileExperience[data-mobile-page="myPageRefund"] .infoContent > .guide { display:block; margin:18px 20px; padding:16px; background:#F7F1E6; color:#666; }
+#wrap.mobileExperience[data-mobile-page="myPageRefund"] .infoContent > .guide > ul { display:flex; flex-direction:column; gap:4px; width:100%; margin:0; padding:0; border:0; background:transparent; }
+#wrap.mobileExperience[data-mobile-page="myPageRefund"] .infoContent > .guide li { position:relative; margin:0; padding:0 0 0 11px; }
+#wrap.mobileExperience[data-mobile-page="myPageRefund"] .infoContent > .guide li::before { content:'·'; position:absolute; top:0; left:0; width:auto; height:auto; background:none; }
+
+/* Same modal controller and validation as PC, with mobile geometry and tap targets. */
+.mobileExperience .historyPopupBackdrop { z-index:1900; }
+body.mobileExperience .popup.historyPopup { position:fixed; z-index:2000; top:50%; left:50%; width:calc(100% - 40px) !important; max-width:488px; height:auto; max-height:calc(100dvh - 32px); padding:0; transform:translate(-50%,-50%); border:0; border-radius:16px; background:#fff; box-shadow:none; }
+body.mobileExperience .popup.historyPopup > div { position:relative; display:flex; flex-direction:column; width:100%; max-height:calc(100dvh - 32px); padding:0; border-radius:16px; background:#fff; }
+body.mobileExperience .popup.historyPopup .popContents { flex:1; min-height:0; overflow-y:auto; margin:0; padding:24px 24px 16px; }
+body.mobileExperience .popup.historyPopup h5 { padding-right:24px; color:#222; font-size:16px; font-weight:600; line-height:24px; }
+body.mobileExperience .popup.historyPopup .popContents > p { margin-top:32px; color:#666; font-size:12px; line-height:19px; text-align:center; }
+body.mobileExperience .popup.historyPopup > div > button { position:absolute; top:24px; right:24px; width:24px; height:24px; border:0; text-indent:-9999px; background:url(../images/mobile_icon_close.svg) no-repeat center; }
+body.mobileExperience .popup.historyPopup .maxHeight { height:auto; max-height:none; margin-top:24px; overflow:visible; }
+body.mobileExperience .popup.historyPopup .maxHeight > p { color:#666; font-size:12px; text-align:center; }
+body.mobileExperience .popup.historyPopup .maxHeight .pad { padding:0; }
+body.mobileExperience .popup.historyPopup .table { margin-top:24px; border:1px solid #DBDBDB; border-radius:8px; overflow:hidden; }
+body.mobileExperience .popup.historyPopup table { width:100%; table-layout:fixed; border-collapse:collapse; }
+body.mobileExperience .popup.historyPopup th { padding:12px 4px; font-size:10px; font-weight:400; color:#888; background:#F8F7F5; text-align:center; }
+body.mobileExperience .popup.historyPopup td { padding:16px 4px; font-size:12px; line-height:17px; border:1px solid #ECECEC; text-align:center; overflow-wrap:anywhere; }
+body.mobileExperience .popup.historyPopup .chilAdd { margin-top:20px; }
+body.mobileExperience .popup.historyPopup .chilAdd button { width:100%; height:48px; border:1px dashed #DDD0BD; border-radius:8px; color:#6A4F37; background:#FCFAF6; font-size:12px; }
+body.mobileExperience .popup.historyPopup .consent { margin-top:24px; padding:20px; background:#F8F7F5; border-radius:8px; }
+body.mobileExperience .popup.historyPopup .consent h5 { padding:0 0 16px; color:#6A4F37; border-bottom:1px solid #ECECEC; font-size:12px; }
+body.mobileExperience .popup.historyPopup .consent ul { margin-top:16px; }
+body.mobileExperience .popup.historyPopup .consent li, body.mobileExperience .popup.historyPopup .consent p { color:#888; font-size:10px; line-height:16px; }
+body.mobileExperience .popup.historyPopup .consent li + li { margin-top:4px; }
+body.mobileExperience .popup.historyPopup .radioWrap { display:flex; align-items:center; flex-wrap:wrap; gap:8px; margin-top:16px; padding:0 0 20px; border-bottom:1px solid #ECECEC; }
+body.mobileExperience .popup.historyPopup .radioWrap label { margin:0 8px 0 0; font-size:10px; }
+body.mobileExperience .popup.historyPopup .children { margin-top:16px; padding:0; }
+body.mobileExperience .popup.historyPopup .children dl { display:grid; grid-template-columns:48px minmax(0,1fr); gap:8px; align-items:center; margin-top:16px; }
+body.mobileExperience .popup.historyPopup .children dt { font-size:10px; color:#888; }
+body.mobileExperience .popup.historyPopup .children dd { display:flex; align-items:center; gap:8px; min-width:0; font-size:12px; }
+body.mobileExperience .popup.historyPopup .children .person { flex-wrap:wrap; }
+body.mobileExperience .popup.historyPopup .children label { margin:0 8px 0 0; font-size:12px; }
+body.mobileExperience .popup.historyPopup input[type=text], body.mobileExperience .popup.historyPopup input[type=password], body.mobileExperience .popup.historyPopup select { width:100%; min-width:0; height:40px; padding:0 12px; border:1px solid #DBDBDB; border-radius:8px; color:#222; background-color:#fff; font-size:12px; }
+body.mobileExperience .popup.historyPopup .children > button { width:100%; height:40px; margin-top:24px; color:#fff; border:0; border-radius:8px; background:#6A4F37; font-size:12px; }
+body.mobileExperience .popup.historyPopup > div > .btnWrap { display:flex; flex:none; gap:8px; padding:24px; border:0; }
+body.mobileExperience .popup.historyPopup .btnWrap button { flex:1; width:auto; height:40px; padding:0 8px; border:1px solid #222; border-radius:8px; color:#fff; background:#222; font-size:12px; }
+body.mobileExperience .popup.historyPopup .btnWrap button.cancel { color:#222; border-color:#DBDBDB; background:#fff; }
+body.mobileExperience .popup.historyPopup [data-popup-cta]:disabled { color:#888; border-color:#ECECEC; background:#ECECEC; }
+/* Child selection: keep the white header outside the scrolling form body. */
+body.mobileExperience .popup.historyPopup .popupHeader { position:sticky; top:0; z-index:3; display:flex; flex:0 0 72px; align-items:center; gap:16px; width:100%; height:72px; margin:0; padding:24px; border-radius:16px 16px 0 0; background:#fff; }
+body.mobileExperience .popup.historyPopup .popupHeader h5 { flex:1; min-width:0; margin:0; padding:0; text-align:left; }
+body.mobileExperience .popup.historyPopup .popupHeader > button { position:static; display:block; flex:0 0 14px; width:14px; height:14px; margin:0; padding:0; border:0; background:transparent url(../images/mobile_child_popup_close14.svg) no-repeat center; text-indent:-9999px; }
+body.mobileExperience .popup.historyPopup.childCustomerPopup .popContents { padding:16px 24px; border-radius:0; }
+body.mobileExperience .popup.historyPopup.childCustomerPopup .popContents > p,
+body.mobileExperience .popup.historyPopup.childCustomerPopup .maxHeight > p { margin:0; }
+body.mobileExperience .popup.historyPopup.childCustomerPopup .maxHeight { margin:0; }
+body.mobileExperience .popup.historyPopup.childCustomerPopup .table { margin-top:20px; }
+body.mobileExperience .popup.historyPopup.childCustomerPopup .consent { margin-top:20px; padding:16px; }
+body.mobileExperience .popup.historyPopup.childCustomerPopup .consent > h5 { display:flex; align-items:center; height:29px; margin:0; padding:0; border:0; }
+body.mobileExperience .popup.historyPopup.childCustomerPopup .childRegistrationConsent { margin-top:6px; padding:16px 0; border-top:1px solid #DBDBDB; border-bottom:1px solid #DBDBDB; }
+body.mobileExperience .popup.historyPopup.childCustomerPopup .childRegistrationConsent > ul { margin:0; }
+body.mobileExperience .popup.historyPopup.childCustomerPopup .childRegistrationConsent li { position:relative; margin:0; padding-left:11px; color:#666; }
+body.mobileExperience .popup.historyPopup.childCustomerPopup .childRegistrationConsent li::before { content:''; position:absolute; top:7px; left:0; width:3px; height:3px; background:url(../images/mobile_guide_dot3.svg) no-repeat center; }
+body.mobileExperience .popup.historyPopup.childCustomerPopup .childRegistrationConsent li.small { padding-left:26px; }
+body.mobileExperience .popup.historyPopup.childCustomerPopup .childRegistrationConsent li.small::before { left:16px; width:2px; height:2px; background-image:url(../images/mobile_guide_dot2.svg); }
+body.mobileExperience .popup.historyPopup.childCustomerPopup .childRegistrationConsent li + li { margin-top:4px; }
+body.mobileExperience .popup.historyPopup.childCustomerPopup .childRegistrationConsent > p { margin-top:4px; color:#666; }
+body.mobileExperience .popup.historyPopup.childCustomerPopup .radioWrap { justify-content:center; gap:8px 16px; margin:8px 0 0; padding:8px 0; border:0; }
+body.mobileExperience .popup.historyPopup.childCustomerPopup .radioWrap label { margin:0; }
+body.mobileExperience .popup.historyPopup.childCustomerPopup .children { display:flex; flex-direction:column; gap:16px; margin-top:20px; padding:0 0 8px; border:0; background:transparent; }
+body.mobileExperience .popup.historyPopup.childCustomerPopup .children dl { display:grid; grid-template-columns:48px minmax(0,1fr); align-items:center; gap:12px; min-height:0; margin:0; padding:0; }
+body.mobileExperience .popup.historyPopup.childCustomerPopup .children dt { width:auto; min-width:0; white-space:nowrap; }
+body.mobileExperience .popup.historyPopup.childCustomerPopup .children dd { min-width:0; margin:0; padding:0; }
+body.mobileExperience .popup.historyPopup.childCustomerPopup .children .person { justify-content:flex-start; gap:8px 40px; padding:8px 0; }
+body.mobileExperience .popup.historyPopup.childCustomerPopup .children .person label { height:20px; margin:0; padding-left:26px; }
+body.mobileExperience .popup.historyPopup.childCustomerPopup .children .person label::before { top:1px; left:0; box-sizing:border-box; width:18px; height:18px; }
+body.mobileExperience .popup.historyPopup.childCustomerPopup .children .person input:checked + label::after { top:5px; left:4px; width:10px; height:10px; }
+body.mobileExperience .popup.historyPopup.childCustomerPopup .children input[type=text],
+body.mobileExperience .popup.historyPopup.childCustomerPopup .children select { height:44px; padding-inline:16px; }
+body.mobileExperience .popup.historyPopup.childCustomerPopup .consent > [data-child-register] { display:flex; align-items:center; justify-content:center; width:100%; height:40px; margin:20px 0 0; padding:0 16px; border:0; border-radius:8px; color:#fff; background:#6A4F37; font-size:14px; font-weight:500; line-height:14px; }
+body.mobileExperience .popup.historyPopup.childCustomerPopup .consent > [data-child-register]:disabled { color:#888; background:#ECECEC; }
+body.mobileExperience .popup.historyPopup.childCustomerPopup > div > .btnWrap { gap:12px; padding:32px 24px 24px; }
+/* Checkout benefits use the revised free-course voucher designs. */
+body.mobileExperience .popup.historyPopup.checkoutBenefitPopup { max-width:330px; }
+body.mobileExperience .popup.historyPopup.checkoutBenefitPopup .popContents { display:flex; flex-direction:column; align-items:stretch; gap:16px; padding:16px 24px; border-radius:0; }
+body.mobileExperience .popup.historyPopup.checkoutBenefitPopup .benefitIntro { display:flex; flex-direction:column; gap:16px; margin:0; padding-bottom:16px; text-align:center; }
+body.mobileExperience .popup.historyPopup.checkoutBenefitPopup .benefitIntro h6 { margin:0; color:#222; }
+body.mobileExperience .popup.historyPopup.checkoutBenefitPopup .benefitIntro h6 strong { color:#F22C2D; font:inherit; }
+body.mobileExperience .popup.historyPopup.checkoutBenefitPopup .benefitDescription { display:flex; flex-direction:column; gap:8px; color:#666; }
+body.mobileExperience .popup.historyPopup.checkoutBenefitPopup .benefitDescription p { margin:0; }
+body.mobileExperience .popup.historyPopup.checkoutBenefitPopup .benefitTiers,
+body.mobileExperience .popup.historyPopup.checkoutBenefitPopup .benefitCourses { margin:0; padding:12px 14px; border-radius:8px; background:#F8F7F5; }
+body.mobileExperience .popup.historyPopup.checkoutBenefitPopup .benefitTiers dl { display:flex; align-items:center; justify-content:space-between; gap:8px; margin:0; padding:0 0 8px; border-bottom:1px solid #ECECEC; }
+body.mobileExperience .popup.historyPopup.checkoutBenefitPopup .benefitTiers dl + dl { padding:8px 0 0; border:0; }
+body.mobileExperience .popup.historyPopup.checkoutBenefitPopup .benefitTiers dt { min-width:0; color:#222; }
+body.mobileExperience .popup.historyPopup.checkoutBenefitPopup .benefitTiers dl + dl dt { flex:1; max-width:160px; }
+body.mobileExperience .popup.historyPopup.checkoutBenefitPopup .benefitTiers dd { flex:none; margin:0; color:#A38348; white-space:nowrap; }
+body.mobileExperience .popup.historyPopup.checkoutBenefitPopup .benefitCourses li { display:flex; align-items:center; gap:8px; margin:0; padding:1px 0 8px; border-bottom:1px solid #ECECEC; color:#222; }
+body.mobileExperience .popup.historyPopup.checkoutBenefitPopup .benefitCourses li + li { padding:8px 0 1px; border:0; }
+body.mobileExperience .popup.historyPopup.checkoutBenefitPopup .benefitCourses li::before { content:''; display:block; flex:0 0 3px; width:3px; height:3px; border-radius:50%; background:#222; }
+body.mobileExperience .popup.historyPopup.checkoutBenefitPopup .popContents > .benefitNotice { margin:0; color:#666; text-align:center; }
+body.mobileExperience .popup.historyPopup.checkoutBenefitPopup > div > .btnWrap { gap:12px; padding:32px 24px 24px; }
+body.mobileExperience .popup.historyPopup .receiverInfo dl { display:block; margin-top:16px; }
+body.mobileExperience .popup.historyPopup .receiverInfo dt { margin-bottom:8px; color:#888; font-size:12px; }
+body.mobileExperience .popup.historyPopup .receiverInfo dd { display:flex; flex-wrap:wrap; gap:8px; }
+body.mobileExperience .popup.historyPopup .receiverInfo dd input { flex:1; min-width:0; width:0; }
+body.mobileExperience .popup.historyPopup .receiverInfo .address input { flex:1 1 100%; width:100%; }
+body.mobileExperience .popup.historyPopup .receiverInfo button { min-height:40px; padding:0 12px; border:1px solid #DBDBDB; border-radius:8px; font-size:12px; }
+@media (max-width:359px) {
+ #wrap.mobileExperience .paymentCheck > .flow { gap:24px; padding-inline:12px; }
+ #wrap.mobileExperience .paymentCheck > .flow li::before { width:16px; left:-20px; }
+ body.mobileExperience .popup.historyPopup .popContents, body.mobileExperience .popup.historyPopup > div > .btnWrap { padding-inline:16px; }
+ body.mobileExperience .popup.historyPopup .consent { padding:16px; }
+ body.mobileExperience .popup.historyPopup .popupHeader,
+ body.mobileExperience .popup.historyPopup.childCustomerPopup .popContents,
+ body.mobileExperience .popup.historyPopup.childCustomerPopup > div > .btnWrap,
+ body.mobileExperience .popup.historyPopup.checkoutBenefitPopup .popContents,
+ body.mobileExperience .popup.historyPopup.checkoutBenefitPopup > div > .btnWrap { padding-inline:16px; }
+}
+#wrap.mobileExperience { padding-bottom:calc(49px + env(safe-area-inset-bottom, 0px)); }
+#wrap.mobileExperience header .navigat { height:calc(49px + env(safe-area-inset-bottom, 0px)); padding-bottom:env(safe-area-inset-bottom, 0px); }
+#wrap.mobileExperience .myLearning .member { padding:16px; }
+#wrap.mobileExperience .myLearning .member > div > strong { font-size:20px; line-height:24px; }
+body.mobileExperience .popup.historyPopup .address h6,
+body.mobileExperience .popup.historyPopup .recipi h6 { margin-bottom:16px; font-size:14px; font-weight:600; }
+body.mobileExperience .popup.historyPopup .address .agree { padding:16px; border:1px solid #ECECEC; background:#F8F7F5; }
+body.mobileExperience .popup.historyPopup .address dl { display:grid; grid-template-columns:52px minmax(0,1fr); gap:8px; margin-bottom:8px; font-size:12px; line-height:17px; }
+body.mobileExperience .popup.historyPopup .address dt { color:#888; }
+body.mobileExperience .popup.historyPopup .address .check { display:flex; align-items:center; flex-wrap:wrap; gap:8px; margin-top:16px; font-size:10px; }
+body.mobileExperience .popup.historyPopup .recipi { margin-top:24px; }
+body.mobileExperience .popup.historyPopup .recipi dl { display:block; margin-top:16px; }
+body.mobileExperience .popup.historyPopup .recipi dt { margin-bottom:8px; font-size:12px; color:#888; }
+body.mobileExperience .popup.historyPopup .recipi dd { display:flex; flex-wrap:wrap; gap:8px; }
+body.mobileExperience .popup.historyPopup .recipi input { flex:1; min-width:0; width:100%; }
+body.mobileExperience .popup.historyPopup .recipi select, body.mobileExperience .popup.historyPopup .recipi input.half { flex:1 1 0; width:0; min-width:0; }
+body.mobileExperience .popup.historyPopup .recipi input.pers { flex:1 1 calc(100% - 100px); width:0; }
+body.mobileExperience .popup.historyPopup .recipi button { flex:none; height:40px; padding:0 12px; border:1px solid #DBDBDB; border-radius:8px; font-size:12px; }
+body.mobileExperience .popup.historyPopup .recipi p { margin-top:12px; color:#F22C2D; font-size:10px; line-height:16px; }
+.mobileExperience #refundPointPopup #refundPointPassword { height:40px; font-size:12px; }
+
+/* Mobile review corrections: preserve component-specific disabled and row styles. */
+#wrap.mobileExperience .lectureList .btnWrap .connect:disabled { color:#fff !important; }
+#wrap.mobileExperience[data-mobile-page="myPageWaiting"] .lectureList .btnWrap > button { flex:0 0 87px; width:87px; min-width:87px; max-width:87px; height:40px; padding:0 12px; font-size:14px; }
+#wrap.mobileExperience .collection .bagCheck [data-delete-selected]:disabled { color:#BDBDBD; background:transparent; }
+#wrap.mobileExperience[data-mobile-page="myPagePayment"] .lectureList .subject > div:first-child { display:flex; align-items:center; flex-wrap:wrap; gap:8px; }
+#wrap.mobileExperience[data-mobile-page="myPagePayment"] .lectureList .subject > div:first-child em.online { display:inline-flex; align-items:center; justify-content:center; align-self:center; height:18px; line-height:1; vertical-align:middle; }
+#wrap.mobileExperience[data-mobile-page="myPagePayment"] .lectureList li[data-online-course] .subject dl > dd:first-of-type { display:flex; align-items:center; flex-wrap:wrap; gap:4px 8px; }
+#wrap.mobileExperience[data-mobile-page="myPagePayment"] .lectureList li[data-online-course] .subject dl > dd:first-of-type span { margin:0; white-space:nowrap; }
+#wrap.mobileExperience[data-mobile-page="myPagePayment"] .lectureList li[data-online-course] .subject dl > dd:first-of-type span:first-child { flex-basis:100%; }
+#wrap.mobileExperience[data-mobile-page="myPagePayment"] .lectureList li[data-online-course] .subject dl > dd:first-of-type span::before { display:none; }
+#wrap.mobileExperience[data-mobile-page="myPagePayment"] .lectureList li[data-online-course] .subject dl > dd:first-of-type span:not(:first-child):not(:last-child)::after { content:''; display:inline-block; width:1px; height:12px; margin-left:8px; background:#ECECEC; vertical-align:-2px; }
+#wrap.mobileExperience[data-mobile-page="myPagePayment"] .lectureList .btnWrap > div:has(.onlineActions) { flex-direction:column; align-items:stretch; }
+#wrap.mobileExperience[data-mobile-page="myPagePayment"] .lectureList .onlineActions { border-bottom:0; padding-bottom:0; margin-bottom:0; }
+#wrap.mobileExperience[data-mobile-page="myPagePayment"] .payList .listTile > div:first-child { width:auto; min-width:0; flex:1; align-self:flex-start; }
+#wrap.mobileExperience[data-mobile-page="myPagePayment"] .payList .listTile > div:first-child > span:first-child { display:inline-flex; align-items:center; gap:4px; flex:0 0 100%; width:auto; white-space:nowrap; }
+
+#wrap.mobileExperience .collection .bagCheck input + label { margin:0; line-height:20px; }
+
+/* Payment-history header and action rows share the same mobile alignment grid. */
+#wrap.mobileExperience[data-mobile-page="myPagePayment"] .lectureList .btnWrap > div > div { border-bottom:0; padding-bottom:0; margin-bottom:0; }
+#wrap.mobileExperience[data-mobile-page="myPagePayment"] .payList .listTile { align-items:flex-start; }
+#wrap.mobileExperience[data-mobile-page="myPagePayment"] .payList .listTile > div:first-child { display:grid; grid-template-columns:max-content minmax(0,1fr); grid-template-rows:23px 23px; gap:4px 0; align-items:center; }
+#wrap.mobileExperience[data-mobile-page="myPagePayment"] .payList .listTile .paymentDate { grid-column:1 / -1; grid-row:1; align-items:center; height:23px; line-height:23px; }
+#wrap.mobileExperience[data-mobile-page="myPagePayment"] .payList .listTile .paymentDate strong { display:block; line-height:23px; }
+#wrap.mobileExperience[data-mobile-page="myPagePayment"] .payList .listTile .paymentWeekday { flex:none; margin:0; padding:0; font-size:12px; font-weight:400; line-height:17px; }
+#wrap.mobileExperience[data-mobile-page="myPagePayment"] .payList .listTile .paymentWeekday::after { content:none; }
+#wrap.mobileExperience[data-mobile-page="myPagePayment"] .payList .listTile > div:last-child { display:grid; grid-template-columns:auto auto; grid-template-rows:23px 23px; gap:4px; flex:none; width:auto; align-items:center; justify-content:end; }
+#wrap.mobileExperience[data-mobile-page="myPagePayment"] .payList .listTile > div:last-child > button { grid-column:1 / -1; grid-row:1; justify-self:end; width:auto; height:17px; margin:0; padding:0 0 0 18px; line-height:17px; background-position:left center; }
+#wrap.mobileExperience[data-mobile-page="myPagePayment"] .payList .listTile > div:last-child > em { grid-column:1; grid-row:2; order:initial; line-height:17px; }
+#wrap.mobileExperience[data-mobile-page="myPagePayment"] .payList .listTile > div:last-child > dl { grid-column:2; grid-row:2; order:initial; margin:0; line-height:23px; }
+body.mobileExperience #paymentCancelPopup .btnWrap button { display:flex; align-items:center; justify-content:center; height:40px; padding:0 8px; line-height:17px; }
+
+#wrap.mobileExperience[data-mobile-page="myPagePayment"] .payList .listTile > div:first-child > em { grid-column:1; grid-row:2; line-height:17px; }
+#wrap.mobileExperience[data-mobile-page="myPagePayment"] .payList .listTile > div:first-child > span:not(.paymentDate) { grid-column:2; grid-row:2; line-height:17px; }
+/* Mobile my-page follow-up: sticky account tabs use main as their scroll boundary. */
+#wrap.mobileExperience[data-mobile-page="myPage"] > main > .mobileAccountTabs { position:sticky; top:56px; z-index:10; display:flex; align-items:stretch; height:61px; margin-top:36px; padding:8px 20px 0; border-bottom:1px solid #E3DAC8; background:#fff; }
+#wrap.mobileExperience .mobileAccountTabs li { flex:1; min-width:0; }
+#wrap.mobileExperience .mobileAccountTabs a { display:flex; align-items:center; justify-content:center; height:52px; color:#888; font-size:14px; line-height:20px; white-space:nowrap; }
+#wrap.mobileExperience .mobileAccountTabs a span { margin-left:3px; color:#666; }
+#wrap.mobileExperience .mobileAccountTabs li.on { border-bottom:2px solid #A38348; }
+#wrap.mobileExperience .mobileAccountTabs li.on a { color:#222; font-weight:600; }
+#wrap.mobileExperience[data-mobile-page="myPage"] .maInfo .infoContent { margin-top:0; }
+/* Child management uses the mobile design's 66px title, 40px actions and 58px rows. */
+#wrap.mobileExperience[data-mobile-page="myPageChildren"] .maInfo,
+#wrap.mobileExperience[data-mobile-page="myPagSecurity"] .maInfo { margin-top:56px; }
+#wrap.mobileExperience[data-mobile-page="myPageChildren"] .infoContent { padding:0 20px 16px; }
+#wrap.mobileExperience[data-mobile-page="myPageChildren"] .mobileBack { display:flex; align-items:center; height:66px; padding-left:28px; line-height:23px; }
+#wrap.mobileExperience[data-mobile-page="myPageChildren"] .collectionTop { height:72px; margin:0; padding:16px 0; }
+#wrap.mobileExperience[data-mobile-page="myPageChildren"] .collectionTop button { display:inline-flex; align-items:center; justify-content:center; min-width:80px; height:40px; padding:0 16px; font-size:14px; line-height:17px; }
+#wrap.mobileExperience[data-mobile-page="myPageChildren"] .collectionTop button.add { padding-left:34px; border-color:#6A4F37; }
+#wrap.mobileExperience[data-mobile-page="myPageChildren"] .chilList { margin:0; }
+#wrap.mobileExperience[data-mobile-page="myPageChildren"] .chilList col.childSelectCol { width:38px; }
+#wrap.mobileExperience[data-mobile-page="myPageChildren"] .chilList col.childNameCol { width:auto; }
+#wrap.mobileExperience[data-mobile-page="myPageChildren"] .chilList col.childRelationCol { width:34px; }
+#wrap.mobileExperience[data-mobile-page="myPageChildren"] .chilList col.childYearCol { width:53px; }
+#wrap.mobileExperience[data-mobile-page="myPageChildren"] .chilList col.childActionCol { width:66px; }
+#wrap.mobileExperience[data-mobile-page="myPageChildren"] .chilList th { height:36px; padding:0; font-size:12px; font-weight:400; line-height:17px; vertical-align:middle; }
+#wrap.mobileExperience[data-mobile-page="myPageChildren"] .chilList td { height:58px; padding:9px 4px; border-top:0; border-bottom:1px solid #ECECEC; background:#fff; font-size:14px; line-height:20px; vertical-align:middle; }
+#wrap.mobileExperience[data-mobile-page="myPageChildren"] .chilList tr:has(input:checked) td { background:#FFFBF2; }
+#wrap.mobileExperience[data-mobile-page="myPageChildren"] .chilList button.repair { display:inline-flex; align-items:center; justify-content:center; width:56px; height:40px; padding:0; line-height:17px; }
+#wrap.mobileExperience[data-mobile-page="myPageChildren"] .chilList td.nodata { padding:0; border:0; }
+#wrap.mobileExperience[data-mobile-page="myPageChildren"] .chilList .nodata p { height:179px; gap:16px; font-size:12px; line-height:17px; color:#999; }
+#wrap.mobileExperience[data-mobile-page="myPageChildren"] .chilList .nodata p::before { width:50px; height:50px; background-size:50px; }
+#wrap.mobileExperience[data-mobile-page="myPageChildren"] .infoContent:has(tr:not([hidden]) > .nodata) { padding-bottom:0; }
+/* Cancellation page: full mobile sections, legible refund amounts and visible notices. */
+#wrap.mobileExperience[data-mobile-page="myPageRefund"] .maInfo { margin-top:56px; }
+#wrap.mobileExperience[data-mobile-page="myPageRefund"] .mobileBack { display:flex; align-items:center; height:66px; padding-left:48px; line-height:23px; background-position:20px center; }
+#wrap.mobileExperience[data-mobile-page="myPageRefund"] .refundLayout .listTitle { min-height:50px; padding:16px 20px; }
+#wrap.mobileExperience[data-mobile-page="myPageRefund"] .refundLayout .listTitle h4 span { color:#666; font-size:16px; font-weight:600; }
+#wrap.mobileExperience[data-mobile-page="myPageRefund"] .refundCourses { margin:0 20px; border-top:1px solid #222; }
+#wrap.mobileExperience[data-mobile-page="myPageRefund"] .refundCourses > li { padding:16px; background:#fff; }
+#wrap.mobileExperience[data-mobile-page="myPageRefund"] .paymentDate { margin-bottom:8px; color:#666; font-size:12px; line-height:17px; }
+#wrap.mobileExperience[data-mobile-page="myPageRefund"] .courseBadges { display:flex; align-items:center; gap:8px; }
+#wrap.mobileExperience[data-mobile-page="myPageRefund"] .courseBadges em { display:inline-flex; align-items:center; justify-content:center; min-width:50px; height:18px; padding:0 6px; font-size:10px; line-height:11px; }
+#wrap.mobileExperience[data-mobile-page="myPageRefund"] .courseBadges em.online { min-width:46px; color:#666; background:#fff; border:1px solid #DBDBDB; }
+#wrap.mobileExperience[data-mobile-page="myPageRefund"] .courseHeader h5 { margin-top:4px; font-size:16px; font-weight:600; line-height:23px; }
+#wrap.mobileExperience[data-mobile-page="myPageRefund"] .courseMeta { column-gap:8px; font-size:12px; line-height:17px; }
+#wrap.mobileExperience[data-mobile-page="myPageRefund"] .courseMeta .onlineCode { flex-basis:100%; }
+#wrap.mobileExperience[data-mobile-page="myPageRefund"] .courseMeta span:not(:last-child):not(.onlineCode)::after { content:''; display:inline-block; width:1px; height:12px; margin-left:8px; background:#ECECEC; vertical-align:-2px; }
+#wrap.mobileExperience[data-mobile-page="myPageRefund"] .courseParticipants { padding-top:8px; font-size:12px; line-height:17px; }
+#wrap.mobileExperience[data-mobile-page="myPageRefund"] .refundCourses .price { padding-top:8px; margin-top:16px; }
+#wrap.mobileExperience[data-mobile-page="myPageRefund"] .refundCourses .price dt,
+#wrap.mobileExperience[data-mobile-page="myPageRefund"] .refundCourses .price dd { font-size:10px; line-height:14px; }
+#wrap.mobileExperience[data-mobile-page="myPageRefund"] .refundCourses .price .total dt,
+#wrap.mobileExperience[data-mobile-page="myPageRefund"] .refundCourses .price .refund dt { font-size:12px; line-height:20px; }
+#wrap.mobileExperience[data-mobile-page="myPageRefund"] .refundCourses .price .total dd,
+#wrap.mobileExperience[data-mobile-page="myPageRefund"] .refundCourses .price .refund dd { font-size:16px; line-height:20px; }
+#wrap.mobileExperience[data-mobile-page="myPageRefund"] #refundPayment { margin:40px 0 0; padding:40px 20px 0; border-top:1px solid #DBDBDB; }
+#wrap.mobileExperience[data-mobile-page="myPageRefund"] #refundPayment .paymentHeading h4 { font-size:16px; line-height:23px; }
+#wrap.mobileExperience[data-mobile-page="myPageRefund"] #refundPayment .paymentHeading label { font-size:12px; }
+#wrap.mobileExperience[data-mobile-page="myPageRefund"] #refundPayment .paymentChoice { height:76px; }
+#wrap.mobileExperience[data-mobile-page="myPageRefund"] #refundPayment .paymentChoice img { width:81px; height:18px; object-fit:contain; }
+#wrap.mobileExperience[data-mobile-page="myPageRefund"] #refundPayment .paymentChoice small { margin-top:4px; font-size:12px; line-height:17px; }
+
+
+#wrap.mobileExperience[data-mobile-page="myPageRefund"] .mobilePurchaseConsent { display:block; margin:24px 20px 0; }
+#wrap.mobileExperience[data-mobile-page="myPageRefund"] .mobilePurchaseConsent .agree { padding:16px; }
+#wrap.mobileExperience[data-mobile-page="myPageRefund"] .lastPrice { padding:12px 20px; }
+#wrap.mobileExperience[data-mobile-page="myPageRefund"] .lastPrice dl { min-height:36px; }
+#wrap.mobileExperience[data-mobile-page="myPageRefund"] .lastPrice dt { font-size:14px; line-height:20px; }
+#wrap.mobileExperience[data-mobile-page="myPageRefund"] .lastPrice dd { font-size:18px; line-height:20px; }
+#wrap.mobileExperience[data-mobile-page="myPageRefund"] .lastPrice .total { min-height:55px; border-top:1px solid #DBDBDB; }
+#wrap.mobileExperience[data-mobile-page="myPageRefund"] .lastPrice .total dt { font-size:16px; line-height:23px; }
+#wrap.mobileExperience[data-mobile-page="myPageRefund"] .lastPrice .total dd { font-size:20px; }
+/* Payment-field geometry audit (shared by mobile entry and cancellation). */
+#wrap.mobileExperience #refundPayment .paymentDetails { border-bottom:0; }
+#wrap.mobileExperience #refundPayment .receiptSection > label,
+#wrap.mobileExperience #refundPayment .useAllPoints { display:inline-flex; align-items:center; gap:8px; margin:0; padding:0; border:0; }
+#wrap.mobileExperience #refundPayment input[type=checkbox].default { flex:0 0 18px; width:18px; height:18px; margin:0; border:1px solid #DBDBDB; border-radius:3px; background:#fff; }
+#wrap.mobileExperience #refundPayment input[type=checkbox].default:checked { border:1px solid #A38348; }
+#wrap.mobileExperience #refundPayment input[type=checkbox].default:checked::after { top:-1px; left:-1px; width:18px; height:18px; background:url(../images/mobile_checkbox_gold.svg) no-repeat center / 18px 18px; opacity:1; }
+#wrap.mobileExperience #refundPayment .pointsUse > div { min-width:0; width:100%; }
+#wrap.mobileExperience #refundPayment .pointsUse > div > .inputRow { display:grid; grid-template-columns:minmax(0,1fr) max-content 80px; gap:8px; width:100%; }
+#wrap.mobileExperience #refundPayment #refundPointsInput { width:100%; min-width:0; max-width:none; height:44px; padding:0 12px; text-align:right; }
+#wrap.mobileExperience #refundPayment .pointsUse .inputRow > button { width:80px; height:44px; margin:0; padding:0 16px; line-height:14px; }
+#wrap.mobileExperience #refundPayment .pointsOptions { display:flex; align-items:flex-end; justify-content:space-between; gap:8px; padding-top:4px; }
+#wrap.mobileExperience #refundPayment .pointsOptions > .useAllPoints { flex:0 0 auto; white-space:nowrap; }
+#wrap.mobileExperience #refundPayment .pointsUse .pointsBalance { display:flex; align-items:baseline; justify-content:flex-end; flex:0 0 auto; gap:8px; width:auto; margin:0; }
+#wrap.mobileExperience #refundPayment .pointsBalanceValue { display:inline-flex; align-items:baseline; gap:0; }
+#wrap.mobileExperience #refundPayment .pointsBalance strong { margin:0; }
+#wrap.mobileExperience[data-mobile-page="myPageRefund"] .lastPrice .total { min-height:0; padding:16px 0; margin:0; }
+#wrap.mobileExperience[data-mobile-page="myPageRefund"] .lastPrice > button { display:flex; align-items:center; justify-content:center; margin-top:0; padding:0 16px; line-height:14px; }
+
+
+
+
+/* Same palette as the reviewed PC member card; retain mobile dimensions. */
+#wrap.mobileExperience .myLearning .member { background:#40321B; color:#fff; }
+#wrap.mobileExperience .myLearning .member .rating strong { color:#EAE7E3; }
+#wrap.mobileExperience .myLearning .member .rating em,
+#wrap.mobileExperience .myLearning .member .rating span,
+#wrap.mobileExperience .myLearning .member > dl dt { color:#D8B36F; }
+#wrap.mobileExperience .myLearning .member .rating span { border-color:#D8B36F; }
+#wrap.mobileExperience .myLearning .member .rating span::before { background:#D8B36F; }
+#wrap.mobileExperience .myLearning .member > dl { border-color:#A38348; }
+/* Point lookup follows the 330px modal, 24px gutters and 44px field rows in Figma. */
+body.mobileExperience #refundPointPopup { width:calc(100% - 40px) !important; max-width:330px; }
+body.mobileExperience #refundPointPopup .popContents { padding:0; margin:0; }
+body.mobileExperience #refundPointPopup h5 { display:flex; align-items:center; min-height:72px; padding:24px 56px 24px 24px; }
+body.mobileExperience #refundPointPopup .point { display:flex; flex-direction:column; gap:24px; margin:0; padding:16px 24px; }
+body.mobileExperience #refundPointPopup .point dl { display:block; width:100%; margin:0; padding:0; border:0; }
+body.mobileExperience #refundPointPopup .point dt { width:auto; margin:0 0 8px; padding:0; color:#888; }
+body.mobileExperience #refundPointPopup .point dd { display:flex; align-items:center; gap:10px; width:100%; margin:0; padding:0; }
+body.mobileExperience #refundPointPopup #refundLookupCard { width:100%; height:44px; padding-left:16px; }
+body.mobileExperience #refundPointPopup #refundPointPassword { flex:1; width:0; min-width:0; height:44px; padding:0 16px; }
+body.mobileExperience #refundPointPopup #refundLookupPoints { flex:0 0 80px; width:80px; height:44px; margin:0; padding:0 16px; border:0; border-radius:8px; color:#fff; background:#222; }
+body.mobileExperience #refundPointPopup #refundLookupPoints:disabled { color:#888; background:#ECECEC; }
+body.mobileExperience #refundPointPopup #refundLookupBalance { color:#F22C2D; }
+body.mobileExperience #refundPointPopup .consent.type01 { margin:16px 0; padding:16px 24px; border-radius:0; background:#F2F2F2; }
+body.mobileExperience #refundPointPopup .consent.type01 ul { margin:0; padding:0; }
+body.mobileExperience #refundPointPopup .consent.type01 li { position:relative; margin:0; padding:0 0 0 11px; color:#666; }
+body.mobileExperience #refundPointPopup .consent.type01 li::before { content:'·'; position:absolute; top:0; left:0; width:auto; height:auto; background:none; }
+body.mobileExperience #refundPointPopup .consent.type01 li + li { margin-top:4px; }
+body.mobileExperience #refundPointPopup > div > .btnWrap { gap:12px; padding:32px 24px 24px; }
+#wrap.mobileExperience #refundPayment .refundPoints h4 { flex-wrap:wrap; }

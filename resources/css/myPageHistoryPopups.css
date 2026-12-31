@@ -1,0 +1,31 @@
+/* 대기·결제 내역 화면에서만 사용하는 팝업 레이어 */
+.historyPopupBackdrop {
+	position:fixed;
+	inset:0;
+	z-index:999;
+	background:rgba(0, 0, 0, .45);
+}
+.historyPopup {
+	z-index:1000;
+	transform:translate(-50%, -50%);
+	max-width:calc(100vw - 32px);
+}
+.historyPopup > div {
+	display:flex;
+	flex-direction:column;
+	max-height:calc(100dvh - 32px);
+}
+.historyPopup > div > .popContents {
+	min-height:0;
+	overflow-y:auto;
+	overscroll-behavior:contain;
+}
+.historyPopup > div > .btnWrap {
+	flex:none;
+}
+
+.historyPopup [data-popup-cta]:disabled {
+	color:#888;
+	background:#ececec;
+	cursor:default;
+}
