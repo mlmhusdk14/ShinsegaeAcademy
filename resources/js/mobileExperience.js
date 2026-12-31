@@ -13,14 +13,7 @@
   const text = link.textContent.replace(/\s/g,'').replace(/\d+(?:명|개)?$/,'');
   if (routes[text]) link.href = routes[text];
  });
- root.querySelectorAll('header .login').forEach(link => { link.href='myPage_mobile.html'; });
- root.querySelectorAll('header .cart').forEach(link => { link.href='collection_mobile.html'; });
- root.querySelectorAll('header .navigat .home').forEach(button => button.addEventListener('click', () => window.location.assign('index_mobile.html')));
- root.querySelectorAll('header .navigat .his').forEach(button => button.addEventListener('click', () => window.location.assign('myPagePayment_mobile.html')));
- root.querySelectorAll('header .navigat > a').forEach(link => link.addEventListener('click', event => {
-  event.preventDefault();
-  if (window.history.length > 1) window.history.back(); else window.location.assign('myPage_mobile.html');
- }));
+ // GNB 링크와 하단 내비게이션은 gnb.js에서 공통 처리합니다.
  root.querySelectorAll('footer > a').forEach(button => button.addEventListener('click', event => {
   event.preventDefault(); window.scrollTo({top:0,behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});
  }));

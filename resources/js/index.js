@@ -44,68 +44,7 @@ var swiper2 = new Swiper('.moment', {
 	},
 });
 
-// 스크롤 시
-var widthChk = document.querySelector('header');
-var nav = document.querySelector('.nav');
-window.addEventListener('scroll', function() {
-	var scrollTop = window.scrollY;
-	console.log(scrollTop);
-	if (scrollTop > 100) {
-		nav.classList.add('on');
-	} else {
-		nav.classList.remove('on');
-	}
-});
-
-// 메인 메뉴
-var navBtn = document.querySelectorAll('header .activeSub > li > a');
-var navSub = document.querySelectorAll('header .activeSub > li > div');
-if(document.querySelector('header .nav').scrollWidth >= 1280){
-	navBtn.forEach(function(el, idx) {
-		el.addEventListener('mouseenter', function(e){
-			navSub.forEach(function(e,ix){
-				if(idx == ix) {
-					e.classList.add('on');
-				} else {
-					e.classList.remove('on');
-				}
-			});
-		});
-	});
-
-	document.querySelector('.nav').addEventListener('mouseleave', function(e){
-		console.log('a');
-		navSub.forEach(function(el){
-			el.classList.remove('on');
-		})
-	});
-};
-
-// 띠배너 여부
-var lineBtn = document.querySelector('.line-btn');
-if (lineBtn) {
-	navSub.forEach(function(el) {
-		if (lineBtn) {
-			el.classList.add('interval');
-		} else {
-			el.classList.remove('interval');
-		}
-	});
-};
-
-// 검색창
-var searchBox = document.querySelector('.searchBox');
-var header = document.querySelector('header');
-var ranking = document.querySelector('.ranking');
-searchBox.addEventListener('focus', function() {
-	header.classList.add('hide');
-	ranking.classList.add('on');
-});
-searchBox.addEventListener('blur', function() {
-	header.classList.remove('hide');
-	ranking.classList.remove('on');
-});
-
+// GNB 스크롤·메뉴·검색 동작은 gnb.js에서 공통 처리합니다.
 
 //플로팅 메뉴
 var flotingBtn = document.querySelector('.floting:not([data-floating-menu]) .close');
