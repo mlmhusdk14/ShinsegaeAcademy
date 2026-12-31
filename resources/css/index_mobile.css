@@ -194,22 +194,41 @@ body, a {
 header {
 	position:relative;
 	width:100vw;
-	height:calc(100vh - 49px);
-	background:url(../images/sample_index.png) no-repeat 50% 50%;
-	background-size:cover;
-	&:after {
+	height:var(--main-hero-height,calc(40px + 162.933333vw));
+	background:#EADFCD url(../images/main_visual_mobile.png) no-repeat 50% var(--main-visual-top,40px);
+	background-size:var(--main-visual-size,100% auto);
+	&:before {
 		content:'';
 		position:absolute;
 		z-index:10;
-		bottom:17px;
+		top:var(--main-scroll-y,calc(40px + 149.866667vw));
+		left:50%;
+		transform:translateX(-50%) scaleY(-1);
+		width:7px;
+		height:7px;
+		background:url(../images/main_scroll_arrow_mobile.svg) no-repeat center;
+	}
+	&:after {
+		content:'SCROLL';
+		position:absolute;
+		z-index:10;
+		top:var(--main-scroll-label-y,calc(40px + 152.533333vw));
 		left:50%;
 		transform:translateX(-50%);
 		width:29px;
-		height:24px;
-		background:url(../images/icon_scroll_mobile.png) no-repeat 50% 0;
+		height:14px;
+		color:#6A4F37;
+		font-size:6px;
+		font-weight:500;
+		line-height:14px;
+		letter-spacing:1.2px;
+		text-align:center;
 		/*animation: fadeIn 1s ease-in-out infinite alternate;*/
 	}
 	&.hide {
+		&:before {
+			opacity:0;
+		}
 		&:after {
 			opacity:0;
 		}
@@ -228,10 +247,11 @@ header {
 
 		> p {
 			position:absolute;
-			bottom:316px;
+			top:var(--main-title-y,calc(40px + 68.533333vw));
 			left:0;
 			width:100%;
 			color:#fff;
+			transform:translateY(-50%);
 			font-size:32px;
 			font-weight:600;
 			line-height:38px;
@@ -242,14 +262,14 @@ header {
 		}
 		fieldset {
 			position:absolute;
-			top:70%;
+			top:var(--main-search-y,calc(40px + 106.933333vw));
 			left:50%;
 			transform:translateX(-50%);
-			width:327px;
+			width:min(327px,calc(100% - 48px));
 			height:48px;
 			border:1px solid rgba(227, 218, 200, 0.5);
 			border-radius:24px;
-			background:rgba(0, 0, 0, 0.6);
+			background:#381615B3;
 			transition:.5s;
 			&.on {
 				top:15%;
@@ -260,11 +280,13 @@ header {
 				padding:0 44px 0 16px;
 				color:#fff;
 				font-size:14px;
+				font-family:inherit;
+				font-weight:400;
 				line-height:46px;
 				background:none;
 				outline:none;
 				&::placeholder {
-					color:rgba(255, 255, 255, 0.4);
+					color:#999;
 				}
 			}
 			button {
@@ -274,8 +296,8 @@ header {
 				width:24px;
 				height:24px;
 				text-indent:-9999px;
-				background:url(../images/btn_serch.png) no-repeat 50% 50%;
-				background-size:16px;
+				background:url(../images/main_search_mobile.svg) no-repeat 50% 50%;
+				filter:brightness(0) invert(1);
 			}
 			> div {
 				position:absolute;

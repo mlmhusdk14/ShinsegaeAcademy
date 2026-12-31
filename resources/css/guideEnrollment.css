@@ -1,385 +1,66 @@
-
-main {
-	padding-bottom:0;
-}
-/**************************** .guide ****************************/
-.guideWrap {
-	margin-top:40px;
-	padding-top:40px;
-	padding-bottom:120px;
-	background:#FFFBF2;
-	> div {
-		width:1600px;
-		margin:0 auto;
-		.courseCard {
-			display:flex;
-			justify-content:space-between;
-			gap:0 24px;
-			> li {
-				display:flex;
-				flex-direction:column;
-				width:calc(100% / 3);
-				height:264px;
-				padding:24px 24px 0;
-				border:1px solid #ECECEC;
-				background:#fff;
-				h4 {
-					color:#A38348;
-					font-size:12px;
-					line-height:12px;
-					font-weight:400;
-					letter-spacing:3px;
-				}
-				dl {
-					margin-top:16px;
-					dt {
-						font-family:"Noto Serif KR";;
-						font-size:24px;
-						line-height:34px;
-						font-weight:600;
-					}
-					dd {
-						margin-top:16px;
-						color:#666;
-						font-size:14px;
-						line-height:17px;
-					}
-				}
-				a {
-					position:relative;
-					display:block;
-					height:66px;
-					margin-top:auto;
-					font-size:14px;
-					font-weight:600;
-					line-height:66px;
-					border-top:1px solid #ECECEC;
-					background:url(../images/arrow_right01.png) no-repeat 100% 50%;
-				}
-			}
-		}
-		.enrollment {
-			display:flex;
-			justify-content:space-between;
-			margin-top:40px;
-			.webHidden {
-				width:248px;
-				li {
-					padding:16px;
-					border-bottom:1px solid #ECECEC;
-					cursor:pointer;
-					strong {
-						display:block;
-						font-size:14px;
-						font-weight:500;
-						line-height:24px;
-						span {
-							margin-right:8px;
-							font-family: "Noto Serif KR";
-							color:#A38348;
-							font-size:15px;
-							font-weight:600;
-							line-height:24px;
-						}
-					}
-					p {
-						padding-left:26px;
-						color:#666;
-						font-size:11px;
-						font-weight:400;
-						line-height:19px;
-					}
-					&.on {
-						border-bottom:2px solid #F22C2D;
-						background:#F7F1E6;
-						strong {
-							color:#F22C2D;
-						}
-					}
-				}
-			}
-			.accordion {
-				width:1288px;
-				details {
-					&:first-of-type {
-						> div {
-							padding-top:0;
-							border-top:none;
-						}
-					}
-					summary {
-						display:none;
-					}
-					> div {
-						padding:40px 0;
-						border-top:1px solid #ECECEC;
-						h6 {
-							font-family: "Noto Serif KR";
-							font-size:26px;
-							font-weight:600;
-							line-height:42px;
-							&+ p {
-								margin-top:24px;
-							}
-						}
-						> ol {
-							display:flex;
-							flex-direction:column;
-							gap:24px 0;
-							margin-top:24px;
-							> li {
-								position:relative;
-								padding-left:33px;
-								> p {
-									margin-top:8px;
-									font-size:15px;
-									font-weight:400;
-									line-height:21px;
-									&:first-of-type {
-										margin-top:0;
-									}
-								}
-								> span {
-									position:absolute;
-									top:0;
-									left:0;
-									font-family: "Noto Serif KR";
-									color:#A38348;
-									font-size:15px;
-									font-weight:600;
-									line-height:18px;
-								}
-								.locate {
-									display:flex;
-									flex-direction:column;
-									gap:12px;
-									margin:12px 0;
-									> li {
-										color:#666;
-										font-size:14px;
-										font-weight:400;
-										line-height:20px;
-										span {
-											color:#A38348;
-											font-size:15px;
-											font-weight:500;
-											line-height:20px;
-											text-decoration:underline;
-										}
-										&:before {
-											content:'ㆍ ';
-										}
-									}
-								}
-							}
-						}
-						p {
-							margin-top:8px;
-							font-size:15px;
-							font-weight:400;
-							line-height:21px;
-							&.iconBook {
-								padding-left:26px;
-								color:#666;
-								font-size:14px;
-								font-weight:400;
-								line-height:27px;
-								background:url(../images/icon_book.png) no-repeat 0 50%;
-								strong {
-									color:#222;
-								}
-							}
-						}
-						p.import {
-							color:#666;
-							font-size:13px;
-							font-weight:400;
-							line-height:25px;
-						}
-						dl.blockList {
-							margin-top:16px;
-							padding:16px;
-							border-left:2px solid #A38348;
-							background:#F7F1E6;
-							dt {
-								font-size:14px;
-								font-weight:500;
-								line-height:26px;
-							}
-							dd {
-								margin-top:4px;
-								color:#666;
-								font-size:14px;
-								font-weight:400;
-								line-height:27px;
-							}
-						}
-						ul.blockList {
-							margin-top:16px;
-							padding:16px;
-							border-left:2px solid #A38348;
-							background:#F7F1E6;
-							> li {
-								margin-top:4px;
-								color:#666;
-								font-size:14px;
-								font-weight:400;
-								line-height:27px;
-								strong {
-									color:#222;
-								}
-								&:before {
-									content:'ㆍ ';
-								}
-								&.inquiry {
-									padding-left:28px;
-									background:url(../images/icon_inquiry02.png) no-repeat 3px 50%;
-									&:before {
-										display:none;
-									}
-								}
-							}
-						}
-						p.blockList {
-							margin-top:24px;
-							padding:16px;
-							border-left:2px solid #A38348;
-							background:#F7F1E6;
-							color:#666;
-							font-size:14px;
-							font-weight:400;
-							line-height:27px;
-							strong {
-								color:#222;
-							}
-						}
-						.schedule {
-							display:flex;
-							justify-content:space-between;
-							align-items:center;
-							margin-top:24px;
-							margin-bottom:24px;
-							padding:20px 18px;
-							border:1px solid #DBDBDB;
-							border-radius:5px;
-							li {
-								width:calc((100% - 88px) / 12);
-								height:73px;
-								padding-top:10px;
-								text-align:center;
-								span {
-									display:block;
-									font-size:18px;
-									font-weight:400;
-									line-height:29px;
-								}
-								strong {
-									display:block;
-									margin-top:2px;
-									color:#666;
-									font-size:11px;
-									font-weight:400;
-									line-height:20px;
-								}
-								&.appli {
-									border:1px solid #DBDBDB;
-									border-radius:3px;
-								}
-								&.term {
-									border:1px solid #A38348;
-									border-radius:3px;
-									background:#F7F1E6;
-									span {
-										color:#A38348;
-									}
-									strong {
-										color:#A38348;
-									}
-								}
-							}
-						}
-						> div {
-							&:last-of-type {
-								margin-top:57px;
-							}
-						}
-						table {
-							margin-top:16px;
-							border-top:1px solid #222;
-							tr {
-								th {
-									padding:16px 18px;
-									font-size:14px;
-									font-weight:500;
-									line-height:28px;
-									text-align:left;
-									vertical-align:top;
-									border-bottom:1px solid #DBDBDB;
-									background:#F7F1E6;
-								}
-								td {
-									padding:16px 18px;
-									font-size:14px;
-									font-weight:400;
-									line-height:28px;
-									vertical-align:top;
-									border-top:none;
-									border-bottom:1px solid #DBDBDB;
-									background:none;
-								}
-							}
-						}
-						.cardBox {
-							display:flex;
-							justify-content:space-between;
-							margin-top:18px;
-							> li {
-								display:flex;
-								flex-direction:column;
-								justify-content:space-between;
-								width:303px;
-								height:150px;
-								padding:20px 18px;
-								border:1px solid #DBDBDB;
-								border-radius:5px;
-								background:#fff;
-								div {
-									display:flex;
-									align-items:end;
-									font-size:11px;
-									font-weight:400;
-									line-height:17px;
-									&:first-of-type {
-										color:#666;
-										font-size:12px;
-										font-weight:400;
-										line-height:22px;
-									}
-									strong {
-										margin-right:5px;
-										color:#A38348;
-										font-size:28px;
-										font-weight:500;
-										line-height:28px;
-									}
-									span {
-										color:#F22C2D;
-										font-size:20px;
-										font-weight:500;
-										line-height:32px;
-									}
-									em {
-										color:#A38348;
-										font-size:13px;
-										font-weight:500;
-										line-height:25px;
-									}
-								}
-							}
-						}
-					}
-				}
-			}
-		}
-	}
+/* PC 신청 안내 — Figma 3795:138480. 공통 GNB/CSS와 분리해 관리합니다. */
+body.enrollmentPage { --enrollment-gnb-height:101px; --enrollment-sticky-offset:calc(var(--enrollment-gnb-height) + 40px); }
+.enrollmentPage .enrollmentContent { display:flex; flex-direction:column; gap:56px; padding-top:40px; }
+.enrollmentPage .enrollmentOverview { width:100%; }
+.enrollmentPage .enrollmentSectionHeading { margin:0 0 32px; font-size:32px; font-weight:600; line-height:38px; letter-spacing:-.002em; }
+.enrollmentPage .enrollmentAnnualSchedule { padding:58px 44px 40px; border:1px solid #EEE5D6; background:#FFFBF2; }
+.enrollmentPage .enrollmentMonths { display:grid; grid-template-columns:repeat(12,minmax(0,1fr)); }
+.enrollmentPage .enrollmentMonths li { min-width:0; min-height:94px; padding-bottom:30px; color:#999; }
+.enrollmentPage .enrollmentMonth { display:block; padding-left:2px; padding-bottom:10px; font-size:16px; line-height:23px; letter-spacing:-.2px; }
+.enrollmentPage .enrollmentMonthBar { display:block; height:6px; background:#E6DCCD; }
+.enrollmentPage .enrollmentMonths li:first-child .enrollmentMonthBar { border-radius:3px 0 0 3px; }
+.enrollmentPage .enrollmentMonths li:last-child .enrollmentMonthBar { border-radius:0 3px 3px 0; }
+.enrollmentPage .enrollmentMonthEvent { display:block; padding:10px 0 0 2px; font-size:15px; line-height:15px; letter-spacing:-.2px; white-space:nowrap; }
+.enrollmentPage .enrollmentMonths .application { color:#222; }
+.enrollmentPage .application .enrollmentMonthBar { background:#D9C4AE; }
+.enrollmentPage .enrollmentMonths .opening { color:#6A4F37; font-weight:600; }
+.enrollmentPage .opening .enrollmentMonthBar { background:#6A4F37; }
+.enrollmentPage .enrollmentStepCards { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); align-items:stretch; gap:24px; }
+.enrollmentPage .enrollmentStepCards > li { display:flex; flex-direction:column; min-width:0; min-height:230px; padding:24px; border:1px solid #ECECEC; background:#fff; }
+.enrollmentPage .enrollmentStepNumber { margin-bottom:16px; color:#A38348; font-size:12px; font-weight:400; line-height:12px; letter-spacing:3px; }
+.enrollmentPage .enrollmentStepCards h3 { margin-bottom:16px; font-size:24px; font-weight:500; line-height:29px; letter-spacing:-.2px; }
+.enrollmentPage .enrollmentStepCards p { color:#666; font-size:14px; line-height:17px; letter-spacing:-.2px; word-break:keep-all; overflow-wrap:anywhere; }
+.enrollmentPage .enrollmentStepCards a { display:flex; align-items:center; justify-content:space-between; gap:12px; margin-top:auto; padding-top:24px; border-top:1px solid #ECECEC; font-size:14px; font-weight:600; line-height:17px; letter-spacing:-.2px; }
+.enrollmentPage .enrollmentStepCards a img { display:block; flex:none; }
+.enrollmentPage .enrollmentDetails { display:grid; grid-template-columns:200px minmax(0,1fr); align-items:start; gap:40px; padding-bottom:72px; }
+/* #wrap은 overflow:visible이어야 목차의 sticky 기준이 문서 스크롤이 됩니다. */
+.enrollmentPage .enrollmentToc { position:sticky; top:var(--enrollment-sticky-offset); align-self:start; max-height:calc(100dvh - var(--enrollment-sticky-offset)); overflow-y:auto; border-top:2px solid #222; background:#fff; }
+.enrollmentPage .enrollmentToc a { display:block; padding:16px; border-bottom:1px solid #ECECEC; font-size:16px; font-weight:500; line-height:24px; letter-spacing:-.2px; }
+.enrollmentPage .enrollmentToc a:hover,
+.enrollmentPage .enrollmentToc a[aria-current="location"] { color:#A38348; border-bottom-color:#A38348; }
+.enrollmentPage .enrollmentSections { display:flex; flex-direction:column; gap:32px; min-width:0; padding-top:40px; border-top:2px solid #222; }
+.enrollmentPage .enrollmentGuideSection { display:grid; grid-template-columns:180px minmax(0,1fr); align-items:start; gap:24px; min-width:0; padding-bottom:40px; border-bottom:1px solid #ECECEC; scroll-margin-top:var(--enrollment-sticky-offset); }
+.enrollmentPage .enrollmentGuideSection:last-child { border-bottom:0; }
+.enrollmentPage .enrollmentGuideSection:focus { outline:none; }
+.enrollmentPage .enrollmentGuideSection > h3 { font-size:24px; font-weight:500; line-height:29px; letter-spacing:-.2px; word-break:keep-all; }
+.enrollmentPage .enrollmentSectionBody { display:flex; flex-direction:column; gap:20px; min-width:0; font-size:16px; line-height:22.5px; letter-spacing:-.2px; word-break:keep-all; overflow-wrap:anywhere; }
+.enrollmentPage .enrollmentSectionBody strong { color:#6A4F37; font-weight:600; vertical-align:baseline; }
+.enrollmentPage .enrollmentBullets { display:flex; flex-direction:column; gap:8px; }
+.enrollmentPage .enrollmentBullets > li { position:relative; min-height:23px; padding-left:16px; }
+.enrollmentPage .enrollmentBullets > li::before { content:''; position:absolute; left:2px; top:9px; width:5px; height:5px; border-radius:50%; background:#666; }
+.enrollmentPage .enrollmentInlineNote { display:inline-block; margin-left:8px; color:#666; font-size:12px; font-weight:400; line-height:17px; letter-spacing:-.2px; vertical-align:baseline; }
+.enrollmentPage .enrollmentNotice { padding:16px; color:#222; background:#FFFBF2; font-size:14px; font-weight:500; line-height:17px; letter-spacing:-.2px; }
+.enrollmentPage .enrollmentMemberNotice { display:flex; flex-direction:column; gap:4px; }
+.enrollmentPage .enrollmentMemberNotice > p { padding-block:2px; }
+.enrollmentPage .enrollmentMemberNotice li { position:relative; min-height:28px; padding-left:12px; font-weight:400; line-height:27.3px; }
+.enrollmentPage .enrollmentMemberNotice li::before { content:''; position:absolute; left:0; top:12.89px; width:3px; height:3px; border-radius:50%; background:#666; }
+.enrollmentPage .enrollmentMemberNotice b { font-weight:600; vertical-align:baseline; }
+.enrollmentPage .enrollmentSubsection { display:flex; flex-direction:column; gap:12px; min-width:0; }
+.enrollmentPage .enrollmentSubsection h4 { padding-block:12px; font-size:18px; font-weight:600; line-height:22px; }
+.enrollmentPage .enrollmentPaymentCards { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); align-items:stretch; gap:12px; }
+.enrollmentPage .enrollmentPaymentCards article { min-width:0; min-height:161.09px; padding:19.09px 18px 20.01px; border:1px solid #DBDBDB; border-radius:5px; }
+.enrollmentPage .enrollmentPaymentCards h4 { margin-bottom:21.99px; font-size:18px; font-weight:600; line-height:22px; }
+.enrollmentPage .enrollmentPaymentMethods { display:flex; flex-wrap:wrap; align-content:flex-start; gap:12px; }
+.enrollmentPage .enrollmentPaymentMethods li { display:flex; align-items:center; min-height:34px; padding:4px 12px; border:1px solid #EEE6D8; border-radius:8px; color:#6A4F37; background:#FFFBF2; font-size:14px; line-height:17px; letter-spacing:-.2px; }
+.enrollmentPage .enrollmentRefundHeading { display:flex; flex-wrap:wrap; align-items:baseline; gap:0 12px; }
+.enrollmentPage .enrollmentRefundHeading small { color:#666; font-size:12px; line-height:17px; }
+.enrollmentPage .enrollmentRefundTable { width:100%; table-layout:fixed; border-collapse:collapse; border-top:1px solid #6A4F37; border-bottom:1px solid #E3DAC8; }
+.enrollmentPage .enrollmentRefundTable :is(th,td) { height:auto; padding:14px 16px; border:0; border-bottom:1px solid #E3DAC8; text-align:center; vertical-align:middle; font-size:16px; font-weight:400; line-height:22.5px; letter-spacing:-.2px; background:#fff; }
+.enrollmentPage .enrollmentRefundTable thead th { background:#FFFBF2; font-size:14px; font-weight:500; line-height:27.3px; letter-spacing:-.375px; }
+.enrollmentPage .enrollmentRefundTable tbody th { font-size:14px; font-weight:500; line-height:27.3px; letter-spacing:-.375px; }
+.enrollmentPage .enrollmentRefundTable tbody tr:last-child :is(th,td) { border-bottom:0; }
+.enrollmentPage .enrollmentRefundTable strong { font-weight:700; }
+@media (min-width:1600px) {
+ .enrollmentPage .enrollmentDetails { grid-template-columns:248px minmax(0,1fr); gap:64px; }
+ .enrollmentPage .enrollmentGuideSection { grid-template-columns:246px minmax(0,1fr); }
 }

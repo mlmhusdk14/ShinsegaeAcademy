@@ -199,21 +199,40 @@ header {
 	height:100vh;
 	min-height:760px;
 	margin:0 auto;
-	background:url(../images/sample_index.png) no-repeat 50% 50%;
-	background-size:cover;
-	&:after {
+	background:#EADFCD url(../images/main_visual_pc.png) no-repeat 50% var(--main-visual-top,60px);
+	background-size:var(--main-visual-size,100% auto);
+	&:before {
 		content:'';
+		position:absolute;
+		z-index:10;
+		bottom:65px;
+		left:50%;
+		transform:translateX(-50%) scaleY(-1);
+		width:11px;
+		height:11px;
+		background:url(../images/main_scroll_arrow_pc.svg) no-repeat center;
+	}
+	&:after {
+		content:'SCROLL';
 		position:absolute;
 		z-index:10;
 		bottom:35px;
 		left:50%;
 		transform:translateX(-50%);
 		width:211px;
-		height:40px;
-		background:url(../images/icon_scroll.svg) no-repeat 50% 0;
+		height:14px;
+		color:#6A4F37;
+		font-size:12px;
+		font-weight:500;
+		line-height:14px;
+		letter-spacing:2.4px;
+		text-align:center;
 		/*animation: fadeIn 1s ease-in-out infinite alternate;*/
 	}
 	&.hide {
+		&:before {
+			opacity:0;
+		}
 		&:after {
 			opacity:0;
 		}
@@ -253,18 +272,20 @@ header {
 			height:80px;
 			border:1px solid #E3DAC8;
 			border-radius:40px;
-			background:rgba(0, 0, 0, 0.6);
+			background:#381615B3;
 			input[type=text] {
 				width:100%;
 				height:80px;
 				padding:0 70px 0 40px;
 				color:#fff;
 				font-size:24px;
+				font-family:inherit;
+				font-weight:500;
 				line-height:78px;
 				background:none;
 				outline:none;
 				&::placeholder {
-					color:rgba(255, 255, 255, 0.4);
+					color:#999;
 				}
 			}
 			button {
@@ -274,7 +295,8 @@ header {
 				width:32px;
 				height:32px;
 				text-indent:-9999px;
-				background:url(../images/btn_serch32w.svg) no-repeat 50% 50%;
+				background:url(../images/main_search_pc.svg) no-repeat 50% 50%;
+				filter:brightness(0) invert(1);
 			}
 			> div {
 				position:absolute;
